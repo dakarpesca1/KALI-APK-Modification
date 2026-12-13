@@ -20,6 +20,8 @@ jobs:
       # 1. Download repository
       - name: Checkout repository
         uses: actions/checkout@v4
+        with:
+          lfs: false
 
       # 2. Install Java
       - name: Set up Java
@@ -28,7 +30,7 @@ jobs:
           distribution: temurin
           java-version: "17"
 
-      # 3. Install required tools
+      # 3. Install tools
       - name: Install tools
         run: |
           sudo apt-get update
@@ -50,24 +52,34 @@ jobs:
           echo "Selected APK: $APK"
           echo "APK_PATH=$APK" >> "$GITHUB_ENV"
 
-      # 5. Validate APK
-      - name: Validate APK archive
+      # 5. Inspect uploaded file
+      - name: Inspect uploaded file
         run: |
-          echo "Checking APK file..."
+          echo "File information:"
           file "$APK_PATH"
 
+          echo "File size:"
+          wc -c "$APK_PATH"
+
+          echo "First 200 bytes:"
+          head -c 200 "$APK_PATH"
+          echo ""
+
+      # 6. Validate APK
+      - name: Validate APK archive
+        run: |
           echo "Checking ZIP integrity..."
           unzip -t "$APK_PATH"
 
           echo "Calculating SHA256..."
           sha256sum "$APK_PATH"
 
-      # 6. Decode APK
+      # 7. Decode APK
       - name: Decode APK
         run: |
           apktool d -f "$APK_PATH" -o decoded
 
-      # 7. List decoded files
+      # 8. Inspect decoded files
       - name: Inspect decoded files
         run: |
           echo "Decoded application structure:"
@@ -76,7 +88,7 @@ jobs:
           echo "Manifest:"
           ls -lh decoded/AndroidManifest.xml
 
-      # 8. Upload inspection results
+      # 9. Upload results
       - name: Upload decoded APK
         uses: actions/upload-artifact@v4
         with:
