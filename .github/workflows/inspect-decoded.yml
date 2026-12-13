@@ -1,11 +1,16 @@
 
-name: Inspect Decoded KALI Files
+name: Inspect KALI APK
 
 on:
   workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - "*.apk"
 
 permissions:
-  contents: write
+  contents: read
 
 jobs:
   inspect:
@@ -14,106 +19,84 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
-
-      - name: Set up Python
-        uses: actions/setup-python@v5
         with:
-          python-version: "3.12"
+          lfs: false
 
-      - name: Install 7z reader
-        run: pip install py7zr
+      - name: Set up Java
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
 
-      - name: Extract decoded archive
+      - name: Install tools
         run: |
-          python - <<'PY'
-          import py7zr
-          import os
+          sudo apt-get update
+          sudo apt-get install -y apktool unzip
 
-          archive = "KALI-decoded-files.7z"
-
-          if not os.path.exists(archive):
-              raise SystemExit("ERROR: Archive not found!")
-
-          with py7zr.SevenZipFile(archive, mode="r") as z:
-              z.extractall(path="decoded")
-
-          print("Archive extracted successfully.")
-          PY
-
-      - name: Generate inspection report
+      - name: Find APK
         run: |
-          python - <<'PY'
-          import os
+          echo "Repository files:"
+          ls -lah
 
-          root = "decoded"
-          output = ["KALI APK INSPECTION REPORT\n"]
+          APK=$(find . -maxdepth 1 -type f -iname "*.apk" | head -n 1)
 
-          keywords = [
-              "access", "code", "password", "pin",
-              "login", "auth", "verify", "dialog",
-              "sharedpreferences", "firebase"
-          ]
+          if [ -z "$APK" ]; then
+            echo "ERROR: No APK found!"
+            exit 1
+          fi
 
-          files = []
-          for base, dirs, names in os.walk(root):
-              for name in names:
-                  files.append(os.path.join(base, name))
+          echo "Selected APK: $APK"
+          echo "APK_PATH=$APK" >> "$GITHUB_ENV"
 
-          output.append("\nFILE LIST:\n")
-          for path in files[:500]:
-              output.append(path + "\n")
-
-          output.append("\nANDROID MANIFEST:\n")
-          for path in files:
-              if path.endswith("AndroidManifest.xml"):
-                  with open(path, errors="replace") as f:
-                      output.append(f.read()[:15000])
-                  break
-
-          output.append("\nRELEVANT CODE MATCHES:\n")
-          count = 0
-
-          for path in files:
-              if not path.endswith((".smali", ".xml")):
-                  continue
-
-              try:
-                  with open(path, errors="replace") as f:
-                      lines = f.readlines()
-
-                  matches = [
-                      i for i, line in enumerate(lines)
-                      if any(k in line.lower() for k in keywords)
-                  ]
-
-                  if matches:
-                      output.append("\nFILE: " + path + "\n")
-
-                      for i in matches[:15]:
-                          start = max(0, i - 3)
-                          end = min(len(lines), i + 4)
-                          output.extend(lines[start:end])
-                          output.append("\n")
-
-                      count += 1
-
-                  if count >= 60:
-                      break
-
-              except Exception:
-                  pass
-
-          report = "".join(output)[:100000]
-          with open("inspection-report.txt", "w") as f:
-              f.write(report)
-
-          print("Inspection report generated.")
-          PY
-
-      - name: Publish report
+      - name: Inspect uploaded file
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add inspection-report.txt
-          git commit -m "Add KALI inspection report" || echo "No changes"
-          git push
+          echo "File information:"
+          file "$APK_PATH"
+
+          echo "File size:"
+          wc -c "$APK_PATH"
+
+          echo "First 200 bytes:"
+          head -c 200 "$APK_PATH"
+          echo ""
+
+      - name: Validate APK archive
+        run: |
+          echo "Checking ZIP integrity..."
+          unzip -t "$APK_PATH"
+
+          echo "Calculating SHA256..."
+          sha256sum "$APK_PATH"
+
+      - name: Decode APK
+        run: |
+          apktool d -f "$APK_PATH" -o decoded
+
+      - name: Find access prompt code
+        run: |
+          echo "========== ANDROID MANIFEST =========="
+          cat decoded/AndroidManifest.xml
+
+          echo ""
+          echo "========== ACCESS RELATED FILES =========="
+          grep -RilE "access code|access denied|blocked access|enter code|password|pin" decoded/smali* 2>/dev/null | head -100 || true
+
+          echo ""
+          echo "========== RELATED TEXT IN SMALI =========="
+          grep -RinE "access code|access denied|blocked access|enter code|password|pin" decoded/smali* 2>/dev/null | head -200 || true
+
+      - name: Inspect decoded files
+        run: |
+          echo "Decoded application structure:"
+          find decoded -maxdepth 3 -type f | head -200
+
+          echo ""
+          echo "Manifest file:"
+          ls -lh decoded/AndroidManifest.xml
+
+      - name: Upload decoded APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: KALI-decoded-files
+          path: decoded/
+          retention-days: 7
