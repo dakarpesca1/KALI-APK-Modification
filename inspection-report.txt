@@ -1,0 +1,1314 @@
+KALI APK INSPECTION REPORT
+
+FILE LIST:
+decoded/KALI-decoded-files/apktool.yml
+decoded/KALI-decoded-files/AndroidManifest.xml
+decoded/KALI-decoded-files/assets/7fonts.ru_DS-DIGII.TTF
+decoded/KALI-decoded-files/assets/pmic_database.json
+decoded/KALI-decoded-files/assets/consentform.html
+decoded/KALI-decoded-files/assets/7fonts.ru_DS-DIGI.TTF
+decoded/KALI-decoded-files/assets/7fonts.ru_DS-DIGIB.TTF
+decoded/KALI-decoded-files/assets/7fonts.ru_DS-DIGIT.TTF
+decoded/KALI-decoded-files/assets/dexopt/baseline.profm
+decoded/KALI-decoded-files/assets/dexopt/baseline.prof
+decoded/KALI-decoded-files/assets/firmware/RECOVERY.UART.V9.oled.1.3.bin
+decoded/KALI-decoded-files/assets/firmware/RECOVERY.UART.V9.oled.0.96.bin
+decoded/KALI-decoded-files/assets/firmware/samsung_nutu/app.bin
+decoded/KALI-decoded-files/assets/firmware/samsung_nutu/boot_app0.bin
+decoded/KALI-decoded-files/assets/firmware/samsung_nutu/bootloader.bin
+decoded/KALI-decoded-files/assets/firmware/samsung_nutu/merged.bin
+decoded/KALI-decoded-files/assets/firmware/samsung_nutu/partitions.bin
+decoded/KALI-decoded-files/res/values-ky/strings.xml
+decoded/KALI-decoded-files/res/values-as/strings.xml
+decoded/KALI-decoded-files/res/layout-v26/abc_screen_toolbar.xml
+decoded/KALI-decoded-files/res/values-az/strings.xml
+decoded/KALI-decoded-files/res/values-es/strings.xml
+decoded/KALI-decoded-files/res/values-af/strings.xml
+decoded/KALI-decoded-files/res/xml/backup_rules.xml
+decoded/KALI-decoded-files/res/xml/sdrplay_device_filter.xml
+decoded/KALI-decoded-files/res/xml/hackrf_device_filter.xml
+decoded/KALI-decoded-files/res/xml/device_filter.xml
+decoded/KALI-decoded-files/res/xml/main_preferences.xml
+decoded/KALI-decoded-files/res/xml/rtl_sdr_device_filter.xml
+decoded/KALI-decoded-files/res/xml/data_extraction_rules.xml
+decoded/KALI-decoded-files/res/values-pa/strings.xml
+decoded/KALI-decoded-files/res/values-tr/strings.xml
+decoded/KALI-decoded-files/res/values-am/strings.xml
+decoded/KALI-decoded-files/res/drawable-xxhdpi/abc_textfield_activated_mtrl_alpha.9.png
+decoded/KALI-decoded-files/res/drawable-xxhdpi/abc_scrubber_control_to_pressed_mtrl_005.png
+decoded/KALI-decoded-files/res/drawable-xxhdpi/abc_btn_switch_to_on_mtrl_00001.9.png
+decoded/KALI-decoded-files/res/drawable-xxhdpi/abc_menu_hardkey_panel_mtrl_mult.9.png
+decoded/KALI-decoded-files/res/drawable-xxhdpi/abc_list_focused_holo.9.png
+decoded/KALI-decoded-files/res/drawable-xxhdpi/abc_list_pressed_holo_light.9.png
+decoded/KALI-decoded-files/res/drawable-xxhdpi/abc_ab_share_pack_mtrl_alpha.9.png
+decoded/KALI-decoded-files/res/drawable-xxhdpi/abc_textfield_default_mtrl_alpha.9.png
+decoded/KALI-decoded-files/res/drawable-xxhdpi/abc_list_selector_disabled_holo_light.9.png
+decoded/KALI-decoded-files/res/drawable-xxhdpi/abc_btn_radio_to_on_mtrl_000.png
+decoded/KALI-decoded-files/res/drawable-xxhdpi/abc_list_longpressed_holo.9.png
+decoded/KALI-decoded-files/res/drawable-xxhdpi/abc_cab_background_top_mtrl_alpha.9.png
+decoded/KALI-decoded-files/res/drawable-xxhdpi/abc_scrubber_control_off_mtrl_alpha.png
+decoded/KALI-decoded-files/res/drawable-xxhdpi/abc_btn_radio_to_on_mtrl_015.png
+decoded/KALI-decoded-files/res/drawable-xxhdpi/abc_textfield_search_activated_mtrl_alpha.9.png
+decoded/KALI-decoded-files/res/drawable-xxhdpi/abc_spinner_mtrl_am_alpha.9.png
+decoded/KALI-decoded-files/res/drawable-xxhdpi/abc_tab_indicator_mtrl_alpha.9.png
+decoded/KALI-decoded-files/res/drawable-xxhdpi/abc_switch_track_mtrl_alpha.9.png
+decoded/KALI-decoded-files/res/drawable-xxhdpi/abc_text_select_handle_right_mtrl.png
+decoded/KALI-decoded-files/res/drawable-xxhdpi/abc_btn_check_to_on_mtrl_000.png
+decoded/KALI-decoded-files/res/drawable-xxhdpi/abc_scrubber_control_to_pressed_mtrl_000.png
+decoded/KALI-decoded-files/res/drawable-xxhdpi/abc_scrubber_primary_mtrl_alpha.9.png
+decoded/KALI-decoded-files/res/drawable-xxhdpi/abc_list_selector_disabled_holo_dark.9.png
+decoded/KALI-decoded-files/res/drawable-xxhdpi/abc_scrubber_track_mtrl_alpha.9.png
+decoded/KALI-decoded-files/res/drawable-xxhdpi/abc_text_select_handle_middle_mtrl.png
+decoded/KALI-decoded-files/res/drawable-xxhdpi/abc_textfield_search_default_mtrl_alpha.9.png
+decoded/KALI-decoded-files/res/drawable-xxhdpi/abc_ic_commit_search_api_mtrl_alpha.png
+decoded/KALI-decoded-files/res/drawable-xxhdpi/abc_btn_switch_to_on_mtrl_00012.9.png
+decoded/KALI-decoded-files/res/drawable-xxhdpi/abc_list_divider_mtrl_alpha.9.png
+decoded/KALI-decoded-files/res/drawable-xxhdpi/abc_btn_check_to_on_mtrl_015.png
+decoded/KALI-decoded-files/res/drawable-xxhdpi/abc_list_pressed_holo_dark.9.png
+decoded/KALI-decoded-files/res/drawable-xxhdpi/abc_popup_background_mtrl_mult.9.png
+decoded/KALI-decoded-files/res/drawable-xxhdpi/abc_text_select_handle_left_mtrl.png
+decoded/KALI-decoded-files/res/values-vi/strings.xml
+decoded/KALI-decoded-files/res/values-sq/strings.xml
+decoded/KALI-decoded-files/res/values-ar/strings.xml
+decoded/KALI-decoded-files/res/values-pl/strings.xml
+decoded/KALI-decoded-files/res/values-ja/strings.xml
+decoded/KALI-decoded-files/res/values-zh-rCN/strings.xml
+decoded/KALI-decoded-files/res/animator/mtrl_fab_hide_motion_spec.xml
+decoded/KALI-decoded-files/res/animator/design_fab_show_motion_spec.xml
+decoded/KALI-decoded-files/res/animator/mtrl_card_state_list_anim.xml
+decoded/KALI-decoded-files/res/animator/mtrl_btn_unelevated_state_list_anim.xml
+decoded/KALI-decoded-files/res/animator/fragment_close_exit.xml
+decoded/KALI-decoded-files/res/animator/fragment_open_enter.xml
+decoded/KALI-decoded-files/res/animator/fragment_close_enter.xml
+decoded/KALI-decoded-files/res/animator/fragment_fade_enter.xml
+decoded/KALI-decoded-files/res/animator/fragment_open_exit.xml
+decoded/KALI-decoded-files/res/animator/fragment_fade_exit.xml
+decoded/KALI-decoded-files/res/animator/mtrl_btn_state_list_anim.xml
+decoded/KALI-decoded-files/res/animator/design_appbar_state_list_animator.xml
+decoded/KALI-decoded-files/res/animator/mtrl_fab_show_motion_spec.xml
+decoded/KALI-decoded-files/res/animator/mtrl_chip_state_list_anim.xml
+decoded/KALI-decoded-files/res/animator/mtrl_extended_fab_state_list_animator.xml
+decoded/KALI-decoded-files/res/animator/design_fab_hide_motion_spec.xml
+decoded/KALI-decoded-files/res/values-xlarge/dimens.xml
+decoded/KALI-decoded-files/res/values-v31/dimens.xml
+decoded/KALI-decoded-files/res/layout-watch/abc_alert_dialog_title_material.xml
+decoded/KALI-decoded-files/res/layout-watch/abc_alert_dialog_button_bar_material.xml
+decoded/KALI-decoded-files/res/values-be/strings.xml
+decoded/KALI-decoded-files/res/values-lt/strings.xml
+decoded/KALI-decoded-files/res/values-w360dp-port/dimens.xml
+decoded/KALI-decoded-files/res/values-ro/strings.xml
+decoded/KALI-decoded-files/res/drawable-ldrtl-xxxhdpi/abc_spinner_mtrl_am_alpha.9.png
+decoded/KALI-decoded-files/res/values-ru/strings.xml
+decoded/KALI-decoded-files/res/values-en-rIN/strings.xml
+decoded/KALI-decoded-files/res/values-is/strings.xml
+decoded/KALI-decoded-files/res/values-bg/strings.xml
+decoded/KALI-decoded-files/res/values-ka/strings.xml
+decoded/KALI-decoded-files/res/drawable-watch/abc_dialog_material_background.xml
+decoded/KALI-decoded-files/res/values-nb/strings.xml
+decoded/KALI-decoded-files/res/values-night/styles.xml
+decoded/KALI-decoded-files/res/drawable-ldrtl-mdpi/abc_spinner_mtrl_am_alpha.9.png
+decoded/KALI-decoded-files/res/values-lv/strings.xml
+decoded/KALI-decoded-files/res/values-hdpi/styles.xml
+decoded/KALI-decoded-files/res/interpolator/mtrl_fast_out_slow_in.xml
+decoded/KALI-decoded-files/res/interpolator/btn_checkbox_checked_mtrl_animation_interpolator_0.xml
+decoded/KALI-decoded-files/res/interpolator/btn_checkbox_checked_mtrl_animation_interpolator_1.xml
+decoded/KALI-decoded-files/res/interpolator/btn_radio_to_off_mtrl_animation_interpolator_0.xml
+decoded/KALI-decoded-files/res/interpolator/btn_checkbox_unchecked_mtrl_animation_interpolator_1.xml
+decoded/KALI-decoded-files/res/interpolator/btn_radio_to_on_mtrl_animation_interpolator_0.xml
+decoded/KALI-decoded-files/res/interpolator/mtrl_fast_out_linear_in.xml
+decoded/KALI-decoded-files/res/interpolator/mtrl_linear.xml
+decoded/KALI-decoded-files/res/interpolator/fast_out_slow_in.xml
+decoded/KALI-decoded-files/res/interpolator/btn_checkbox_unchecked_mtrl_animation_interpolator_0.xml
+decoded/KALI-decoded-files/res/interpolator/mtrl_linear_out_slow_in.xml
+decoded/KALI-decoded-files/res/layout/abc_action_menu_item_layout.xml
+decoded/KALI-decoded-files/res/layout/agc_diag.xml
+decoded/KALI-decoded-files/res/layout/mtrl_alert_select_dialog_item.xml
+decoded/KALI-decoded-files/res/layout/mtrl_alert_dialog.xml
+decoded/KALI-decoded-files/res/layout/dialog_recovery_v3_manual.xml
+decoded/KALI-decoded-files/res/layout/dialog_spi_editor_manual.xml
+decoded/KALI-decoded-files/res/layout/mtrl_alert_dialog_actions.xml
+decoded/KALI-decoded-files/res/layout/preset_button_template.xml
+decoded/KALI-decoded-files/res/layout/activity_uart_recovery.xml
+decoded/KALI-decoded-files/res/layout/activity_sdrtouch_main.xml
+decoded/KALI-decoded-files/res/layout/activity_recovery_v3.xml
+decoded/KALI-decoded-files/res/layout/dialog_add_chip.xml
+decoded/KALI-decoded-files/res/layout/abc_select_dialog_material.xml
+decoded/KALI-decoded-files/res/layout/abc_list_menu_item_icon.xml
+decoded/KALI-decoded-files/res/layout/abc_action_menu_layout.xml
+decoded/KALI-decoded-files/res/layout/layout_bindiff.xml
+decoded/KALI-decoded-files/res/layout/dialog_edit_byte.xml
+decoded/KALI-decoded-files/res/layout/abc_search_dropdown_item_icons_2line.xml
+decoded/KALI-decoded-files/res/layout/select_dialog_multichoice_material.xml
+decoded/KALI-decoded-files/res/layout/abc_expanded_menu_layout.xml
+decoded/KALI-decoded-files/res/layout/dialog_samsung_live_manual.xml
+decoded/KALI-decoded-files/res/layout/abc_screen_content_include.xml
+decoded/KALI-decoded-files/res/layout/activity_generic_ir.xml
+decoded/KALI-decoded-files/res/layout/layout_recovery_v9_pro.xml
+decoded/KALI-decoded-files/res/layout/abc_list_menu_item_layout.xml
+decoded/KALI-decoded-files/res/layout/item_hex_row.xml
+decoded/KALI-decoded-files/res/layout/activity_sharp.xml
+decoded/KALI-decoded-files/res/layout/rc_gridview_layout.xml
+decoded/KALI-decoded-files/res/layout/labelview_layout.xml
+decoded/KALI-decoded-files/res/layout/mtrl_alert_select_dialog_multichoice.xml
+decoded/KALI-decoded-files/res/layout/abc_popup_menu_item_layout.xml
+decoded/KALI-decoded-files/res/layout/rc_start_activity.xml
+decoded/KALI-decoded-files/res/layout/mtrl_auto_complete_simple_item.xml
+decoded/KALI-decoded-files/res/layout/activity_stream.xml
+decoded/KALI-decoded-files/res/layout/design_text_input_end_icon.xml
+decoded/KALI-decoded-files/res/layout/layout_pmic_database.xml
+decoded/KALI-decoded-files/res/layout/abc_list_menu_item_checkbox.xml
+decoded/KALI-decoded-files/res/layout/abc_list_menu_item_radio.xml
+decoded/KALI-decoded-files/res/layout/abc_screen_toolbar.xml
+decoded/KALI-decoded-files/res/layout/layout_adb_tools.xml
+decoded/KALI-decoded-files/res/layout/abc_alert_dialog_title_material.xml
+decoded/KALI-decoded-files/res/layout/activity_main.xml
+decoded/KALI-decoded-files/res/layout/layout_programador.xml
+decoded/KALI-decoded-files/res/layout/dialog_save_bin_v2.xml
+decoded/KALI-decoded-files/res/layout/abc_search_view.xml
+decoded/KALI-decoded-files/res/layout/design_text_input_start_icon.xml
+decoded/KALI-decoded-files/res/layout/custom_toast.xml
+decoded/KALI-decoded-files/res/layout/layout_hex_editor_v2.xml
+decoded/KALI-decoded-files/res/layout/dialog_programador_manual.xml
+decoded/KALI-decoded-files/res/layout/abc_popup_menu_header_item_layout.xml
+decoded/KALI-decoded-files/res/layout/activity_samsung_service.xml
+decoded/KALI-decoded-files/res/layout/abc_tooltip.xml
+decoded/KALI-decoded-files/res/layout/activity_lg.xml
+decoded/KALI-decoded-files/res/layout/select_dialog_item_material.xml
+decoded/KALI-decoded-files/res/layout/abc_screen_simple.xml
+decoded/KALI-decoded-files/res/layout/dialog_manage_chips.xml
+decoded/KALI-decoded-files/res/layout/activity_samsung.xml
+decoded/KALI-decoded-files/res/layout/freq_sel_diag.xml
+decoded/KALI-decoded-files/res/layout/spinner_item_v9.xml
+decoded/KALI-decoded-files/res/layout/rc_activity_main_new.xml
+decoded/KALI-decoded-files/res/layout/layout_reverse_engineering.xml
+decoded/KALI-decoded-files/res/layout/dialog_hex_editor.xml
+decoded/KALI-decoded-files/res/layout/abc_screen_simple_overlay_action_mode.xml
+decoded/KALI-decoded-files/res/layout/item_user_chip.xml
+decoded/KALI-decoded-files/res/layout/abc_action_mode_close_item_material.xml
+decoded/KALI-decoded-files/res/layout/abc_action_bar_title_item.xml
+decoded/KALI-decoded-files/res/layout/abc_action_mode_bar.xml
+decoded/KALI-decoded-files/res/layout/activity_samsung_v2.xml
+decoded/KALI-decoded-files/res/layout/dialog_bindiff_manual.xml
+decoded/KALI-decoded-files/res/layout/dialog_edit_byte_v2.xml
+decoded/KALI-decoded-files/res/layout/progress.xml
+decoded/KALI-decoded-files/res/layout/dialog_multi_editor_manual.xml
+decoded/KALI-decoded-files/res/layout/mtrl_alert_select_dialog_singlechoice.xml
+decoded/KALI-decoded-files/res/layout/spinner_item_yellow.xml
+decoded/KALI-decoded-files/res/layout/mtrl_alert_dialog_title.xml
+decoded/KALI-decoded-files/res/layout/dialog_spi_supported_models.xml
+decoded/KALI-decoded-files/res/layout/rds_diag.xml
+decoded/KALI-decoded-files/res/layout/abc_alert_dialog_button_bar_material.xml
+decoded/KALI-decoded-files/res/layout/dialog_admin_licenses.xml
+decoded/KALI-decoded-files/res/layout/activity_home.xml
+decoded/KALI-decoded-files/res/layout/abc_cascading_menu_item_layout.xml
+decoded/KALI-decoded-files/res/layout/rc_list_item_base_adapter.xml
+decoded/KALI-decoded-files/res/layout/dialog_uart_recovery_manual.xml
+decoded/KALI-decoded-files/res/layout/activity_hisense.xml
+decoded/KALI-decoded-files/res/layout/rc_activity_capacitor.xml
+decoded/KALI-decoded-files/res/layout/support_simple_spinner_dropdown_item.xml
+decoded/KALI-decoded-files/res/layout/layout_firmware_downloads.xml
+decoded/KALI-decoded-files/res/layout/abc_alert_dialog_material.xml
+decoded/KALI-decoded-files/res/layout/select_dialog_singlechoice_material.xml
+decoded/KALI-decoded-files/res/layout/button_template.xml
+decoded/KALI-decoded-files/res/layout/item_pmic_db.xml
+decoded/KALI-decoded-files/res/layout/dialog_blocked_access.xml
+decoded/KALI-decoded-files/res/layout/dialog_division_repair_manual.xml
+decoded/KALI-decoded-files/res/layout/rc_activity_smd_resistors.xml
+decoded/KALI-decoded-files/res/layout/spinner_dropdown_item_v9.xml
+decoded/KALI-decoded-files/res/layout/item_reverse_candidate.xml
+decoded/KALI-decoded-files/res/layout/layout_division_repair.xml
+decoded/KALI-decoded-files/res/layout/abc_dialog_title_material.xml
+decoded/KALI-decoded-files/res/layout/item_admin_license.xml
+decoded/KALI-decoded-files/res/layout/dialog_hex_editor_v2_manual.xml
+decoded/KALI-decoded-files/res/values-mn/strings.xml
+decoded/KALI-decoded-files/res/values-h480dp-land/dimens.xml
+decoded/KALI-decoded-files/res/values-et/strings.xml
+decoded/KALI-decoded-files/res/raw/license.txt
+decoded/KALI-decoded-files/res/raw/links.json
+decoded/KALI-decoded-files/res/values-pt-rBR/strings.xml
+decoded/KALI-decoded-files/res/values-ta/strings.xml
+decoded/KALI-decoded-files/res/values-hy/strings.xml
+decoded/KALI-decoded-files/res/values-zu/strings.xml
+decoded/KALI-decoded-files/res/values-port/bools.xml
+decoded/KALI-decoded-files/res/values-zh-rTW/strings.xml
+decoded/KALI-decoded-files/res/drawable-hdpi/abc_textfield_activated_mtrl_alpha.9.png
+decoded/KALI-decoded-files/res/drawable-hdpi/clear.png
+decoded/KALI-decoded-files/res/drawable-hdpi/abc_scrubber_control_to_pressed_mtrl_005.png
+decoded/KALI-decoded-files/res/drawable-hdpi/y.png
+decoded/KALI-decoded-files/res/drawable-hdpi/abc_btn_switch_to_on_mtrl_00001.9.png
+decoded/KALI-decoded-files/res/drawable-hdpi/abc_menu_hardkey_panel_mtrl_mult.9.png
+decoded/KALI-decoded-files/res/drawable-hdpi/design_ic_visibility.png
+decoded/KALI-decoded-files/res/drawable-hdpi/abc_list_focused_holo.9.png
+decoded/KALI-decoded-files/res/drawable-hdpi/abc_list_pressed_holo_light.9.png
+decoded/KALI-decoded-files/res/drawable-hdpi/apptheme_btn_radio_on_pressed_holo_light.png
+decoded/KALI-decoded-files/res/drawable-hdpi/abc_ab_share_pack_mtrl_alpha.9.png
+decoded/KALI-decoded-files/res/drawable-hdpi/abc_textfield_default_mtrl_alpha.9.png
+decoded/KALI-decoded-files/res/drawable-hdpi/i_gold.png
+decoded/KALI-decoded-files/res/drawable-hdpi/abc_list_selector_disabled_holo_light.9.png
+decoded/KALI-decoded-files/res/drawable-hdpi/c.png
+decoded/KALI-decoded-files/res/drawable-hdpi/three.png
+decoded/KALI-decoded-files/res/drawable-hdpi/l_perp.png
+decoded/KALI-decoded-files/res/drawable-hdpi/apptheme_btn_radio_on_holo_light.png
+decoded/KALI-decoded-files/res/drawable-hdpi/res_color.png
+decoded/KALI-decoded-files/res/drawable-hdpi/d.png
+decoded/KALI-decoded-files/res/drawable-hdpi/l_orang.png
+decoded/KALI-decoded-files/res/drawable-hdpi/abc_btn_radio_to_on_mtrl_000.png
+decoded/KALI-decoded-files/res/drawable-hdpi/resistor_null.png
+decoded/KALI-decoded-files/res/drawable-hdpi/abc_list_longpressed_holo.9.png
+decoded/KALI-decoded-files/res/drawable-hdpi/l_white.png
+decoded/KALI-decoded-files/res/drawable-hdpi/green.png
+decoded/KALI-decoded-files/res/drawable-hdpi/abc_cab_background_top_mtrl_alpha.9.png
+decoded/KALI-decoded-files/res/drawable-hdpi/one.png
+decoded/KALI-decoded-files/res/drawable-hdpi/button.xml
+decoded/KALI-decoded-files/res/drawable-hdpi/abc_scrubber_control_off_mtrl_alpha.png
+decoded/KALI-decoded-files/res/drawable-hdpi/e.png
+decoded/KALI-decoded-files/res/drawable-hdpi/l_girld.png
+decoded/KALI-decoded-files/res/drawable-hdpi/a.png
+decoded/KALI-decoded-files/res/drawable-hdpi/c_girld.png
+decoded/KALI-decoded-files/res/drawable-hdpi/history.png
+decoded/KALI-decoded-files/res/drawable-hdpi/abc_btn_radio_to_on_mtrl_015.png
+decoded/KALI-decoded-files/res/drawable-hdpi/abc_textfield_search_activated_mtrl_alpha.9.png
+decoded/KALI-decoded-files/res/drawable-hdpi/l.png
+decoded/KALI-decoded-files/res/drawable-hdpi/ic_launcher.png
+decoded/KALI-decoded-files/res/drawable-hdpi/zero.png
+decoded/KALI-decoded-files/res/drawable-hdpi/abc_spinner_mtrl_am_alpha.9.png
+decoded/KALI-decoded-files/res/drawable-hdpi/design_ic_visibility_off.png
+decoded/KALI-decoded-files/res/drawable-hdpi/b.png
+decoded/KALI-decoded-files/res/drawable-hdpi/l_yelow.png
+decoded/KALI-decoded-files/res/drawable-hdpi/r.png
+decoded/KALI-decoded-files/res/drawable-hdpi/seven.png
+decoded/KALI-decoded-files/res/drawable-hdpi/apptheme_btn_radio_off_holo_light.png
+decoded/KALI-decoded-files/res/drawable-hdpi/f.png
+decoded/KALI-decoded-files/res/drawable-hdpi/abc_tab_indicator_mtrl_alpha.9.png
+decoded/KALI-decoded-files/res/drawable-hdpi/del.png
+decoded/KALI-decoded-files/res/drawable-hdpi/five.png
+decoded/KALI-decoded-files/res/drawable-hdpi/r_smd.png
+decoded/KALI-decoded-files/res/drawable-hdpi/common_full_open_on_phone.png
+decoded/KALI-decoded-files/res/drawable-hdpi/s.png
+decoded/KALI-decoded-files/res/drawable-hdpi/l_braun.png
+decoded/KALI-decoded-files/res/drawable-hdpi/nine.png
+decoded/KALI-decoded-files/res/drawable-hdpi/abc_switch_track_mtrl_alpha.9.png
+decoded/KALI-decoded-files/res/drawable-hdpi/l_blu.png
+decoded/KALI-decoded-files/res/drawable-hdpi/l_back.png
+decoded/KALI-decoded-files/res/drawable-hdpi/abc_text_select_handle_right_mtrl.png
+decoded/KALI-decoded-files/res/drawable-hdpi/abc_btn_check_to_on_mtrl_000.png
+decoded/KALI-decoded-files/res/drawable-hdpi/abc_scrubber_control_to_pressed_mtrl_000.png
+decoded/KALI-decoded-files/res/drawable-hdpi/two.png
+decoded/KALI-decoded-files/res/drawable-hdpi/abc_scrubber_primary_mtrl_alpha.9.png
+decoded/KALI-decoded-files/res/drawable-hdpi/apptheme_btn_radio_off_pressed_holo_light.png
+decoded/KALI-decoded-files/res/drawable-hdpi/six.png
+decoded/KALI-decoded-files/res/drawable-hdpi/abc_list_selector_disabled_holo_dark.9.png
+decoded/KALI-decoded-files/res/drawable-hdpi/abc_scrubber_track_mtrl_alpha.9.png
+decoded/KALI-decoded-files/res/drawable-hdpi/x.png
+decoded/KALI-decoded-files/res/drawable-hdpi/eight.png
+decoded/KALI-decoded-files/res/drawable-hdpi/abc_text_select_handle_middle_mtrl.png
+decoded/KALI-decoded-files/res/drawable-hdpi/l_serebro.png
+decoded/KALI-decoded-files/res/drawable-hdpi/abc_textfield_search_default_mtrl_alpha.9.png
+decoded/KALI-decoded-files/res/drawable-hdpi/ic_close_black_24dp.png
+decoded/KALI-decoded-files/res/drawable-hdpi/abc_ic_commit_search_api_mtrl_alpha.png
+decoded/KALI-decoded-files/res/drawable-hdpi/four.png
+decoded/KALI-decoded-files/res/drawable-hdpi/abc_btn_switch_to_on_mtrl_00012.9.png
+decoded/KALI-decoded-files/res/drawable-hdpi/ok.png
+decoded/KALI-decoded-files/res/drawable-hdpi/abc_list_divider_mtrl_alpha.9.png
+decoded/KALI-decoded-files/res/drawable-hdpi/abc_btn_check_to_on_mtrl_015.png
+decoded/KALI-decoded-files/res/drawable-hdpi/l_red.png
+decoded/KALI-decoded-files/res/drawable-hdpi/abc_list_pressed_holo_dark.9.png
+decoded/KALI-decoded-files/res/drawable-hdpi/abc_popup_background_mtrl_mult.9.png
+decoded/KALI-decoded-files/res/drawable-hdpi/z.png
+decoded/KALI-decoded-files/res/drawable-hdpi/l_ser.png
+decoded/KALI-decoded-files/res/drawable-hdpi/abc_text_select_handle_left_mtrl.png
+decoded/KALI-decoded-files/res/values-v34/dimens.xml
+decoded/KALI-decoded-files/res/values-ko/strings.xml
+decoded/KALI-decoded-files/res/values-km/strings.xml
+decoded/KALI-decoded-files/res/values-da/strings.xml
+decoded/KALI-decoded-files/res/values-bs/strings.xml
+decoded/KALI-decoded-files/res/drawable-ldrtl-xxhdpi/abc_spinner_mtrl_am_alpha.9.png
+decoded/KALI-decoded-files/res/values-si/strings.xml
+decoded/KALI-decoded-files/res/drawable-mdpi/abc_textfield_activated_mtrl_alpha.9.png
+decoded/KALI-decoded-files/res/drawable-mdpi/abc_scrubber_control_to_pressed_mtrl_005.png
+decoded/KALI-decoded-files/res/drawable-mdpi/abc_btn_switch_to_on_mtrl_00001.9.png
+decoded/KALI-decoded-files/res/drawable-mdpi/abc_menu_hardkey_panel_mtrl_mult.9.png
+decoded/KALI-decoded-files/res/drawable-mdpi/abc_list_focused_holo.9.png
+decoded/KALI-decoded-files/res/drawable-mdpi/abc_list_pressed_holo_light.9.png
+decoded/KALI-decoded-files/res/drawable-mdpi/abc_ab_share_pack_mtrl_alpha.9.png
+decoded/KALI-decoded-files/res/drawable-mdpi/abc_textfield_default_mtrl_alpha.9.png
+decoded/KALI-decoded-files/res/drawable-mdpi/abc_list_selector_disabled_holo_light.9.png
+decoded/KALI-decoded-files/res/drawable-mdpi/abc_btn_radio_to_on_mtrl_000.png
+decoded/KALI-decoded-files/res/drawable-mdpi/abc_list_longpressed_holo.9.png
+decoded/KALI-decoded-files/res/drawable-mdpi/abc_cab_background_top_mtrl_alpha.9.png
+decoded/KALI-decoded-files/res/drawable-mdpi/abc_scrubber_control_off_mtrl_alpha.png
+decoded/KALI-decoded-files/res/drawable-mdpi/abc_btn_radio_to_on_mtrl_015.png
+decoded/KALI-decoded-files/res/drawable-mdpi/abc_textfield_search_activated_mtrl_alpha.9.png
+decoded/KALI-decoded-files/res/drawable-mdpi/ic_launcher.png
+decoded/KALI-decoded-files/res/drawable-mdpi/abc_spinner_mtrl_am_alpha.9.png
+decoded/KALI-decoded-files/res/drawable-mdpi/abc_tab_indicator_mtrl_alpha.9.png
+decoded/KALI-decoded-files/res/drawable-mdpi/abc_switch_track_mtrl_alpha.9.png
+decoded/KALI-decoded-files/res/drawable-mdpi/abc_text_select_handle_right_mtrl.png
+decoded/KALI-decoded-files/res/drawable-mdpi/abc_btn_check_to_on_mtrl_000.png
+decoded/KALI-decoded-files/res/drawable-mdpi/abc_scrubber_control_to_pressed_mtrl_000.png
+decoded/KALI-decoded-files/res/drawable-mdpi/abc_scrubber_primary_mtrl_alpha.9.png
+decoded/KALI-decoded-files/res/drawable-mdpi/abc_list_selector_disabled_holo_dark.9.png
+decoded/KALI-decoded-files/res/drawable-mdpi/abc_scrubber_track_mtrl_alpha.9.png
+decoded/KALI-decoded-files/res/drawable-mdpi/abc_text_select_handle_middle_mtrl.png
+decoded/KALI-decoded-files/res/drawable-mdpi/abc_textfield_search_default_mtrl_alpha.9.png
+decoded/KALI-decoded-files/res/drawable-mdpi/abc_ic_commit_search_api_mtrl_alpha.png
+decoded/KALI-decoded-files/res/drawable-mdpi/abc_btn_switch_to_on_mtrl_00012.9.png
+decoded/KALI-decoded-files/res/drawable-mdpi/abc_list_divider_mtrl_alpha.9.png
+decoded/KALI-decoded-files/res/drawable-mdpi/abc_btn_check_to_on_mtrl_015.png
+decoded/KALI-decoded-files/res/drawable-mdpi/abc_list_pressed_holo_dark.9.png
+decoded/KALI-decoded-files/res/drawable-mdpi/abc_popup_background_mtrl_mult.9.png
+decoded/KALI-decoded-files/res/drawable-mdpi/abc_text_select_handle_left_mtrl.png
+decoded/KALI-decoded-files/res/values-v25/styles.xml
+decoded/KALI-decoded-files/res/values-cs/strings.xml
+decoded/KALI-decoded-files/res/color/material_slider_thumb_color.xml
+decoded/KALI-decoded-files/res/color/abc_tint_seek_thumb.xml
+decoded/KALI-decoded-files/res/color/mtrl_btn_bg_color_selector.xml
+decoded/KALI-decoded-files/res/color/material_on_surface_emphasis_high_type.xml
+decoded/KALI-decoded-files/res/color/abc_hint_foreground_material_dark.xml
+decoded/KALI-decoded-files/res/color/design_error.xml
+decoded/KALI-decoded-files/res/color/mtrl_on_primary_text_btn_text_color_selector.xml
+decoded/KALI-decoded-files/res/color/mtrl_indicator_text_color.xml
+decoded/KALI-decoded-files/res/color/material_slider_halo_color.xml
+decoded/KALI-decoded-files/res/color/material_on_surface_emphasis_medium.xml
+decoded/KALI-decoded-files/res/color/mtrl_chip_close_icon_tint.xml
+decoded/KALI-decoded-files/res/color/material_timepicker_clockface.xml
+decoded/KALI-decoded-files/res/color/abc_primary_text_material_light.xml
+decoded/KALI-decoded-files/res/color/mtrl_fab_icon_text_color_selector.xml
+decoded/KALI-decoded-files/res/color/mtrl_navigation_item_background_color.xml
+decoded/KALI-decoded-files/res/color/mtrl_filled_icon_tint.xml
+decoded/KALI-decoded-files/res/color/mtrl_popupmenu_overlay_color.xml
+decoded/KALI-decoded-files/res/color/material_slider_active_tick_marks_color.xml
+decoded/KALI-decoded-files/res/color/material_slider_inactive_track_color.xml
+decoded/KALI-decoded-files/res/color/mtrl_on_surface_ripple_color.xml
+decoded/KALI-decoded-files/res/color/mtrl_btn_ripple_color.xml
+decoded/KALI-decoded-files/res/color/mtrl_choice_chip_ripple_color.xml
+decoded/KALI-decoded-files/res/color/mtrl_filled_background_color.xml
+decoded/KALI-decoded-files/res/color/design_icon_tint.xml
+decoded/KALI-decoded-files/res/color/mtrl_btn_text_btn_bg_color_selector.xml
+decoded/KALI-decoded-files/res/color/switch_thumb_material_light.xml
+decoded/KALI-decoded-files/res/color/abc_primary_text_disable_only_material_light.xml
+decoded/KALI-decoded-files/res/color/mtrl_btn_stroke_color_selector.xml
+decoded/KALI-decoded-files/res/color/mtrl_btn_text_color_selector.xml
+decoded/KALI-decoded-files/res/color/mtrl_error.xml
+decoded/KALI-decoded-files/res/color/abc_color_highlight_material.xml
+decoded/KALI-decoded-files/res/color/mtrl_text_btn_text_color_selector.xml
+decoded/KALI-decoded-files/res/color/abc_background_cache_hint_selector_material_dark.xml
+decoded/KALI-decoded-files/res/color/mtrl_fab_bg_color_selector.xml
+decoded/KALI-decoded-files/res/color/mtrl_choice_chip_background_color.xml
+decoded/KALI-decoded-files/res/color/mtrl_btn_text_btn_ripple_color.xml
+decoded/KALI-decoded-files/res/color/material_slider_active_track_color.xml
+decoded/KALI-decoded-files/res/color/material_timepicker_button_background.xml
+decoded/KALI-decoded-files/res/color/abc_tint_default.xml
+decoded/KALI-decoded-files/res/color/abc_background_cache_hint_selector_material_light.xml
+decoded/KALI-decoded-files/res/color/mtrl_chip_surface_color.xml
+decoded/KALI-decoded-files/res/color/mtrl_choice_chip_text_color.xml
+decoded/KALI-decoded-files/res/color/design_box_stroke_color.xml
+decoded/KALI-decoded-files/res/color/abc_secondary_text_material_dark.xml
+decoded/KALI-decoded-files/res/color/mtrl_tabs_ripple_color.xml
+decoded/KALI-decoded-files/res/color/material_slider_inactive_tick_marks_color.xml
+decoded/KALI-decoded-files/res/color/material_on_surface_disabled.xml
+decoded/KALI-decoded-files/res/color/mtrl_calendar_selected_range.xml
+decoded/KALI-decoded-files/res/color/abc_tint_switch_track.xml
+decoded/KALI-decoded-files/res/color/switch_thumb_material_dark.xml
+decoded/KALI-decoded-files/res/color/mtrl_filled_stroke_color.xml
+decoded/KALI-decoded-files/res/color/abc_hint_foreground_material_light.xml
+decoded/KALI-decoded-files/res/color/mtrl_calendar_item_stroke_color.xml
+decoded/KALI-decoded-files/res/color/mtrl_tabs_icon_color_selector.xml
+decoded/KALI-decoded-files/res/color/mtrl_chip_background_color.xml
+decoded/KALI-decoded-files/res/color/mtrl_outlined_stroke_color.xml
+decoded/KALI-decoded-files/res/color/m3_control_ripple_color_selector.xml
+decoded/KALI-decoded-files/res/color/mtrl_navigation_bar_item_tint.xml
+decoded/KALI-decoded-files/res/color/abc_tint_spinner.xml
+decoded/KALI-decoded-files/res/color/abc_primary_text_disable_only_material_dark.xml
+decoded/KALI-decoded-files/res/color/material_timepicker_button_stroke.xml
+decoded/KALI-decoded-files/res/color/abc_tint_edittext.xml
+decoded/KALI-decoded-files/res/color/mtrl_tabs_legacy_text_color_selector.xml
+decoded/KALI-decoded-files/res/color/abc_search_url_text.xml
+decoded/KALI-decoded-files/res/color/abc_primary_text_material_dark.xml
+decoded/KALI-decoded-files/res/color/mtrl_navigation_item_icon_tint.xml
+decoded/KALI-decoded-files/res/color/mtrl_navigation_item_text_color.xml
+decoded/KALI-decoded-files/res/color/material_timepicker_modebutton_tint.xml
+decoded/KALI-decoded-files/res/color/mtrl_outlined_icon_tint.xml
+decoded/KALI-decoded-files/res/color/abc_secondary_text_material_light.xml
+decoded/KALI-decoded-files/res/color/mtrl_navigation_bar_ripple_color.xml
+decoded/KALI-decoded-files/res/color/abc_tint_btn_checkable.xml
+decoded/KALI-decoded-files/res/color/material_timepicker_clock_text_color.xml
+decoded/KALI-decoded-files/res/color/mtrl_fab_ripple_color.xml
+decoded/KALI-decoded-files/res/color/mtrl_chip_text_color.xml
+decoded/KALI-decoded-files/res/color/mtrl_card_view_foreground.xml
+decoded/KALI-decoded-files/res/color/mtrl_card_view_ripple.xml
+decoded/KALI-decoded-files/res/values-b+sr+Latn/strings.xml
+decoded/KALI-decoded-files/res/values-bn/strings.xml
+decoded/KALI-decoded-files/res/drawable/abc_list_selector_background_transition_holo_light.xml
+decoded/KALI-decoded-files/res/drawable/mtrl_checkbox_button_icon_checked_unchecked.xml
+decoded/KALI-decoded-files/res/drawable/design_ic_visibility.xml
+decoded/KALI-decoded-files/res/drawable/design_password_eye.xml
+decoded/KALI-decoded-files/res/drawable/bg_hacker_card.xml
+decoded/KALI-decoded-files/res/drawable/$mtrl_checkbox_button_checked_unchecked__1.xml
+decoded/KALI-decoded-files/res/drawable/kali_hacker.png
+decoded/KALI-decoded-files/res/drawable/$mtrl_checkbox_button_icon_unchecked_indeterminate__1.xml
+decoded/KALI-decoded-files/res/drawable/$mtrl_checkbox_button_unchecked_checked__2.xml
+decoded/KALI-decoded-files/res/drawable/abc_ic_menu_selectall_mtrl_alpha.xml
+decoded/KALI-decoded-files/res/drawable/mtrl_ic_error.xml
+decoded/KALI-decoded-files/res/drawable/btn_checkbox_checked_to_unchecked_mtrl_animation.xml
+decoded/KALI-decoded-files/res/drawable/$mtrl_checkbox_button_icon_indeterminate_unchecked__1.xml
+decoded/KALI-decoded-files/res/drawable/mtrl_ic_arrow_drop_up.xml
+decoded/KALI-decoded-files/res/drawable/abc_ic_search_api_material.xml
+decoded/KALI-decoded-files/res/drawable/design_ic_visibility_off.xml
+decoded/KALI-decoded-files/res/drawable/abc_ratingbar_indicator_material.xml
+decoded/KALI-decoded-files/res/drawable/toast_background.xml
+decoded/KALI-decoded-files/res/drawable/btn_radio_off_mtrl.xml
+decoded/KALI-decoded-files/res/drawable/abc_ic_menu_paste_mtrl_am_alpha.xml
+decoded/KALI-decoded-files/res/drawable/m3_selectable_item_background.xml
+decoded/KALI-decoded-files/res/drawable/conectores_uart.jpg
+decoded/KALI-decoded-files/res/drawable/mtrl_checkbox_button_icon.xml
+decoded/KALI-decoded-files/res/drawable/ic_anchor.xml
+decoded/KALI-decoded-files/res/drawable/ic_mtrl_checked_circle.xml
+decoded/KALI-decoded-files/res/drawable/mtrl_checkbox_button_icon_unchecked_checked.xml
+decoded/KALI-decoded-files/res/drawable/btn_checkbox_checked_mtrl.xml
+decoded/KALI-decoded-files/res/drawable/btn_checkbox_unchecked_to_checked_mtrl_animation.xml
+decoded/KALI-decoded-files/res/drawable/button_on.xml
+decoded/KALI-decoded-files/res/drawable/mtrl_close_24px.xml
+decoded/KALI-decoded-files/res/drawable/$mtrl_checkbox_button_checked_unchecked__2.xml
+decoded/KALI-decoded-files/res/drawable/remote_button_nav_v.xml
+decoded/KALI-decoded-files/res/drawable/$mtrl_checkbox_button_checked_unchecked__0.xml
+decoded/KALI-decoded-files/res/drawable/abc_list_selector_holo_dark.xml
+decoded/KALI-decoded-files/res/drawable/button_normal.xml
+decoded/KALI-decoded-files/res/drawable/cb.png
+decoded/KALI-decoded-files/res/drawable/abc_switch_thumb_material.xml
+decoded/KALI-decoded-files/res/drawable/mtrl_checkbox_button_checked_unchecked.xml
+decoded/KALI-decoded-files/res/drawable/remote_button_ok.xml
+decoded/KALI-decoded-files/res/drawable/$mtrl_checkbox_button_icon_checked_unchecked__0.xml
+decoded/KALI-decoded-files/res/drawable/abc_ic_menu_share_mtrl_alpha.xml
+decoded/KALI-decoded-files/res/drawable/c.png
+decoded/KALI-decoded-files/res/drawable/abc_text_cursor_material.xml
+decoded/KALI-decoded-files/res/drawable/abc_cab_background_internal_bg.xml
+decoded/KALI-decoded-files/res/drawable/btn_radio_on_mtrl.xml
+decoded/KALI-decoded-files/res/drawable/$mtrl_checkbox_button_icon_checked_unchecked__2.xml
+decoded/KALI-decoded-files/res/drawable/ic_25xx_chip.xml
+decoded/KALI-decoded-files/res/drawable/remote_button_nav_h.xml
+decoded/KALI-decoded-files/res/drawable/$mtrl_checkbox_button_icon_indeterminate_unchecked__2.xml
+decoded/KALI-decoded-files/res/drawable/abc_spinner_textfield_background_material.xml
+decoded/KALI-decoded-files/res/drawable/$mtrl_checkbox_button_icon_unchecked_indeterminate__2.xml
+decoded/KALI-decoded-files/res/drawable/guide_image.jpg
+decoded/KALI-decoded-files/res/drawable/abc_edit_text_material.xml
+decoded/KALI-decoded-files/res/drawable/mtrl_checkbox_button.xml
+decoded/KALI-decoded-files/res/drawable/power_icon.png
+decoded/KALI-decoded-files/res/drawable/mtrl_ic_checkbox_unchecked.xml
+decoded/KALI-decoded-files/res/drawable/mtrl_popupmenu_background.xml
+decoded/KALI-decoded-files/res/drawable/button.xml
+decoded/KALI-decoded-files/res/drawable/abc_star_half_black_48dp.xml
+decoded/KALI-decoded-files/res/drawable/abc_cab_background_top_material.xml
+decoded/KALI-decoded-files/res/drawable/displey.png
+decoded/KALI-decoded-files/res/drawable/mtrl_ic_checkbox_checked.xml
+
+ANDROID MANIFEST:
+<?xml version="1.0" encoding="utf-8" standalone="no"?><manifest xmlns:android="http://schemas.android.com/apk/res/android" android:compileSdkVersion="35" android:compileSdkVersionCodename="15" package="com.amigo.kalitv" platformBuildVersionCode="35" platformBuildVersionName="15">
+    <uses-feature android:name="android.hardware.usb.host" android:required="false"/>
+    <uses-permission android:name="android.permission.USB_PERMISSION"/>
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+    <uses-permission android:name="android.permission.WAKE_LOCK"/>
+    <uses-permission android:name="android.permission.VIBRATE"/>
+    <uses-permission android:name="android.permission.TRANSMIT_IR"/>
+    <uses-permission android:name="android.permission.BLUETOOTH"/>
+    <uses-permission android:name="android.permission.BLUETOOTH_ADMIN"/>
+    <uses-permission android:name="android.permission.BLUETOOTH_CONNECT"/>
+    <uses-permission android:name="android.permission.BLUETOOTH_SCAN"/>
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION"/>
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION"/>
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.READ_MEDIA_VIDEO"/>
+    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES"/>
+    <uses-permission android:name="android.permission.READ_MEDIA_AUDIO"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_CONNECTED_DEVICE"/>
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
+    <uses-permission android:name="android.permission.RECORD_AUDIO"/>
+    <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS"/>
+    <uses-feature android:name="android.hardware.consumerir" android:required="false"/>
+    <queries>
+        <intent>
+            <action android:name="android.intent.action.VIEW"/>
+            <data android:scheme="iqsrc"/>
+        </intent>
+        <package android:name="marto.rtl_tcp_andro"/>
+        <package android:name="info.martinmarinov.dvbdriver"/>
+    </queries>
+    <permission android:name="com.amigo.kalitv.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" android:protectionLevel="signature"/>
+    <uses-permission android:name="com.amigo.kalitv.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"/>
+    <application android:allowBackup="true" android:appComponentFactory="androidx.core.app.CoreComponentFactory" android:dataExtractionRules="@xml/data_extraction_rules" android:extractNativeLibs="false" android:fullBackupContent="@xml/backup_rules" android:icon="@drawable/busher" android:label="@string/app_name" android:name="com.amigo.kalitv.KaliApp" android:roundIcon="@drawable/busher" android:supportsRtl="true" android:theme="@style/Theme.KaliTV" android:usesCleartextTraffic="true">
+        <activity android:exported="true" android:name="com.amigo.kalitv.SplashActivity" android:theme="@style/Theme.KaliTV">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="true" android:name="com.amigo.kalitv.MainActivity">
+            <intent-filter>
+                <action android:name="android.hardware.usb.action.USB_DEVICE_ATTACHED"/>
+            </intent-filter>
+            <meta-data android:name="android.hardware.usb.action.USB_DEVICE_ATTACHED" android:resource="@xml/device_filter"/>
+        </activity>
+        <activity android:name="com.amigo.kalitv.ir.SamsungActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.amigo.kalitv.ir.SamsungV2Activity" android:screenOrientation="portrait"/>
+        <activity android:name="com.amigo.kalitv.ir.LGActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.amigo.kalitv.ir.HisenseActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.amigo.kalitv.ir.SharpActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.amigo.kalitv.ir.SamsungV4Activity" android:screenOrientation="portrait"/>
+        <activity android:name="com.amigo.kalitv.ir.LgV2Activity" android:screenOrientation="portrait"/>
+        <activity android:name="com.amigo.kalitv.ir.XiaomiActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.amigo.kalitv.ir.KodakActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.amigo.kalitv.ir.PanasonicActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.amigo.kalitv.ir.RealmeActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.amigo.kalitv.ir.OnePlusActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.amigo.kalitv.ir.HisenseV2Activity" android:screenOrientation="portrait"/>
+        <activity android:name="com.amigo.kalitv.ir.ThomsonActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.amigo.kalitv.ir.TclActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.amigo.kalitv.ir.NokiaActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.amigo.kalitv.ir.AcerActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.amigo.kalitv.ir.SansuiActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.amigo.kalitv.ir.VconActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.amigo.kalitv.ir.HyundaiActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.amigo.kalitv.ir.SonyAtsActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.amigo.kalitv.ir.LloydActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.amigo.kalitv.UartConexionesActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.amigo.kalitv.rc.RcStartActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.amigo.kalitv.rc.RcActivitySmdResistor" android:screenOrientation="portrait"/>
+        <activity android:name="com.amigo.kalitv.rc.RcActivityCapacitor" android:screenOrientation="portrait"/>
+        <activity android:name="com.amigo.kalitv.rc.RcActivityResistorColor" android:screenOrientation="portrait"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize" android:name="com.amigo.kalitv.patterngenerator.PatternGeneratorActivity" android:theme="@style/Theme.KaliTV"/>
+        <service android:exported="false" android:foregroundServiceType="connectedDevice" android:name="marto.sdr.javasdr.SDRRadioService"/>
+        <activity android:exported="true" android:label="@string/spectrum_analyzer_title" android:name="marto.androsdr2.SDRTouchMain">
+            <intent-filter>
+                <action android:name="com.sdrtouch.rtlsdr.SDR_DEVICE_ATTACHED"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="false" android:name="marto.androsdr2.SDRPreferences" android:theme="@style/SdrPreferencesTheme"/>
+        <activity android:exported="true" android:name="com.sdrtouch.rtlsdr.DeviceOpenActivity" android:theme="@style/Theme.AppCompat.Dialog">
+            <intent-filter>
+                <data android:scheme="iqsrc"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <action android:name="android.intent.action.VIEW"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="false" android:name="com.sdrtouch.rtlsdr.UsbDelegate" android:theme="@style/Theme.AppCompat.NoActionBar"/>
+        <activity android:exported="false" android:label="@string/spectrum_analyzer_title" android:name="com.sdrtouch.rtlsdr.StreamActivity"/>
+        <service android:exported="false" android:foregroundServiceType="connectedDevice" android:name="com.sdrtouch.rtlsdr.BinaryRunnerService"/>
+        <service android:directBootAware="true" android:exported="false" android:name="com.google.firebase.components.ComponentDiscoveryService">
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.database.ktx.FirebaseDatabaseLegacyRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.database.FirebaseDatabaseKtxRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.database.DatabaseRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.ktx.FirebaseCommonLegacyRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.FirebaseCommonKtxRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+        </service>
+        <provider android:authorities="com.amigo.kalitv.firebaseinitprovider" android:directBootAware="true" android:exported="false" android:initOrder="100" android:name="com.google.firebase.provider.FirebaseInitProvider"/>
+        <activity android:exported="false" android:name="com.google.android.gms.common.api.GoogleApiActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <provider android:authorities="com.amigo.kalitv.androidx-startup" android:exported="false" android:name="androidx.startup.InitializationProvider">
+            <meta-data android:name="androidx.emoji2.text.EmojiCompatInitializer" android:value="androidx.startup"/>
+            <meta-data android:name="androidx.lifecycle.ProcessLifecycleInitializer" android:value="androidx.startup"/>
+            <meta-data android:name="androidx.profileinstaller.ProfileInstallerInitializer" android:value="androidx.startup"/>
+        </provider>
+        <meta-data android:name="com.google.android.gms.version" android:value="@integer/google_play_services_version"/>
+        <receiver android:directBootAware="false" android:enabled="true" android:exported="true" android:name="androidx.profileinstaller.ProfileInstallReceiver" android:permission="android.permission.DUMP">
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.SKIP_FILE"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION"/>
+            </intent-filter>
+        </receiver>
+    </application>
+</manifest>
+RELEVANT CODE MATCHES:
+
+FILE: decoded/KALI-decoded-files/AndroidManifest.xml
+<?xml version="1.0" encoding="utf-8" standalone="no"?><manifest xmlns:android="http://schemas.android.com/apk/res/android" android:compileSdkVersion="35" android:compileSdkVersionCodename="15" package="com.amigo.kalitv" platformBuildVersionCode="35" platformBuildVersionName="15">
+    <uses-feature android:name="android.hardware.usb.host" android:required="false"/>
+    <uses-permission android:name="android.permission.USB_PERMISSION"/>
+    <uses-permission android:name="android.permission.INTERNET"/>
+
+    <uses-feature android:name="android.hardware.usb.host" android:required="false"/>
+    <uses-permission android:name="android.permission.USB_PERMISSION"/>
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+    <uses-permission android:name="android.permission.WAKE_LOCK"/>
+    <uses-permission android:name="android.permission.VIBRATE"/>
+    <uses-permission android:name="android.permission.TRANSMIT_IR"/>
+
+    <uses-permission android:name="android.permission.BLUETOOTH_ADMIN"/>
+    <uses-permission android:name="android.permission.BLUETOOTH_CONNECT"/>
+    <uses-permission android:name="android.permission.BLUETOOTH_SCAN"/>
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION"/>
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION"/>
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"/>
+
+    <uses-permission android:name="android.permission.BLUETOOTH_CONNECT"/>
+    <uses-permission android:name="android.permission.BLUETOOTH_SCAN"/>
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION"/>
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION"/>
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.READ_MEDIA_VIDEO"/>
+
+            </intent-filter>
+        </activity>
+        <activity android:exported="false" android:name="marto.androsdr2.SDRPreferences" android:theme="@style/SdrPreferencesTheme"/>
+        <activity android:exported="true" android:name="com.sdrtouch.rtlsdr.DeviceOpenActivity" android:theme="@style/Theme.AppCompat.Dialog">
+            <intent-filter>
+                <data android:scheme="iqsrc"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+
+        <activity android:exported="false" android:name="com.sdrtouch.rtlsdr.UsbDelegate" android:theme="@style/Theme.AppCompat.NoActionBar"/>
+        <activity android:exported="false" android:label="@string/spectrum_analyzer_title" android:name="com.sdrtouch.rtlsdr.StreamActivity"/>
+        <service android:exported="false" android:foregroundServiceType="connectedDevice" android:name="com.sdrtouch.rtlsdr.BinaryRunnerService"/>
+        <service android:directBootAware="true" android:exported="false" android:name="com.google.firebase.components.ComponentDiscoveryService">
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.database.ktx.FirebaseDatabaseLegacyRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.database.FirebaseDatabaseKtxRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.database.DatabaseRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+
+        <activity android:exported="false" android:label="@string/spectrum_analyzer_title" android:name="com.sdrtouch.rtlsdr.StreamActivity"/>
+        <service android:exported="false" android:foregroundServiceType="connectedDevice" android:name="com.sdrtouch.rtlsdr.BinaryRunnerService"/>
+        <service android:directBootAware="true" android:exported="false" android:name="com.google.firebase.components.ComponentDiscoveryService">
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.database.ktx.FirebaseDatabaseLegacyRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.database.FirebaseDatabaseKtxRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.database.DatabaseRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.ktx.FirebaseCommonLegacyRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+
+        <service android:exported="false" android:foregroundServiceType="connectedDevice" android:name="com.sdrtouch.rtlsdr.BinaryRunnerService"/>
+        <service android:directBootAware="true" android:exported="false" android:name="com.google.firebase.components.ComponentDiscoveryService">
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.database.ktx.FirebaseDatabaseLegacyRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.database.FirebaseDatabaseKtxRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.database.DatabaseRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.ktx.FirebaseCommonLegacyRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.FirebaseCommonKtxRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+
+        <service android:directBootAware="true" android:exported="false" android:name="com.google.firebase.components.ComponentDiscoveryService">
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.database.ktx.FirebaseDatabaseLegacyRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.database.FirebaseDatabaseKtxRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.database.DatabaseRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.ktx.FirebaseCommonLegacyRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.FirebaseCommonKtxRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+        </service>
+
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.database.ktx.FirebaseDatabaseLegacyRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.database.FirebaseDatabaseKtxRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.database.DatabaseRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.ktx.FirebaseCommonLegacyRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.FirebaseCommonKtxRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+        </service>
+        <provider android:authorities="com.amigo.kalitv.firebaseinitprovider" android:directBootAware="true" android:exported="false" android:initOrder="100" android:name="com.google.firebase.provider.FirebaseInitProvider"/>
+
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.database.FirebaseDatabaseKtxRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.database.DatabaseRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.ktx.FirebaseCommonLegacyRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.FirebaseCommonKtxRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+        </service>
+        <provider android:authorities="com.amigo.kalitv.firebaseinitprovider" android:directBootAware="true" android:exported="false" android:initOrder="100" android:name="com.google.firebase.provider.FirebaseInitProvider"/>
+        <activity android:exported="false" android:name="com.google.android.gms.common.api.GoogleApiActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.ktx.FirebaseCommonLegacyRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.FirebaseCommonKtxRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+        </service>
+        <provider android:authorities="com.amigo.kalitv.firebaseinitprovider" android:directBootAware="true" android:exported="false" android:initOrder="100" android:name="com.google.firebase.provider.FirebaseInitProvider"/>
+        <activity android:exported="false" android:name="com.google.android.gms.common.api.GoogleApiActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <provider android:authorities="com.amigo.kalitv.androidx-startup" android:exported="false" android:name="androidx.startup.InitializationProvider">
+            <meta-data android:name="androidx.emoji2.text.EmojiCompatInitializer" android:value="androidx.startup"/>
+
+        </service>
+        <provider android:authorities="com.amigo.kalitv.firebaseinitprovider" android:directBootAware="true" android:exported="false" android:initOrder="100" android:name="com.google.firebase.provider.FirebaseInitProvider"/>
+        <activity android:exported="false" android:name="com.google.android.gms.common.api.GoogleApiActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <provider android:authorities="com.amigo.kalitv.androidx-startup" android:exported="false" android:name="androidx.startup.InitializationProvider">
+            <meta-data android:name="androidx.emoji2.text.EmojiCompatInitializer" android:value="androidx.startup"/>
+            <meta-data android:name="androidx.lifecycle.ProcessLifecycleInitializer" android:value="androidx.startup"/>
+            <meta-data android:name="androidx.profileinstaller.ProfileInstallerInitializer" android:value="androidx.startup"/>
+
+
+FILE: decoded/KALI-decoded-files/res/values-ky/strings.xml
+    <string name="exposed_dropdown_menu_content_description">Түрүлмө менюну көрсөтүү</string>
+    <string name="in_progress">Аткарылууда</string>
+    <string name="indeterminate">Жарым-жартылай текшерилди</string>
+    <string name="m3c_dialog">Диалог</string>
+    <string name="m3c_dropdown_menu_collapsed">Жыйыштырылды</string>
+    <string name="m3c_dropdown_menu_expanded">Жайылып көрсөтүлдү</string>
+    <string name="m3c_dropdown_menu_toggle">Түрүлмө менюну өчүрүү/күйгүзүү</string>
+
+    <string name="mtrl_checkbox_state_description_unchecked">Белгиленген жок</string>
+    <string name="mtrl_chip_close_icon_content_description">Мазмунду алып салуу (%1$s)</string>
+    <string name="not_selected">Тандалган жок</string>
+    <string name="password_toggle_content_description">Сырсөздү көрсөтүү</string>
+    <string name="selected">Тандалды</string>
+    <string name="state_empty">Бош</string>
+    <string name="state_off">Өчүк</string>
+
+
+FILE: decoded/KALI-decoded-files/res/values-as/strings.xml
+    <string name="exposed_dropdown_menu_content_description">Show dropdown menu</string>
+    <string name="in_progress">প্ৰক্ৰিয়াকৰণ কৰি থকা হৈছে</string>
+    <string name="indeterminate">আংশিকভাৱে পৰীক্ষা কৰা হৈছে</string>
+    <string name="m3c_dialog">ডায়ল’গ</string>
+    <string name="m3c_dropdown_menu_collapsed">সংকোচন কৰা আছে</string>
+    <string name="m3c_dropdown_menu_expanded">বিস্তাৰ কৰা আছে</string>
+    <string name="m3c_dropdown_menu_toggle">ড্ৰপডাউন মেনু ট’গল কৰক</string>
+
+    <string name="mtrl_checkbox_state_description_unchecked">Not checked</string>
+    <string name="mtrl_chip_close_icon_content_description">%1$sক আঁতৰাওক</string>
+    <string name="not_selected">বাছনি কৰা হোৱা নাই</string>
+    <string name="password_toggle_content_description">পাছৱৰ্ড দেখুৱাওক</string>
+    <string name="selected">বাছনি কৰা হৈছে</string>
+    <string name="state_empty">খালী</string>
+    <string name="state_off">অফ আছে</string>
+
+
+FILE: decoded/KALI-decoded-files/res/values-az/strings.xml
+    <string name="exposed_dropdown_menu_content_description">Açılan menyunu göstərin</string>
+    <string name="in_progress">Davam edir</string>
+    <string name="indeterminate">Qismən yoxlanıb</string>
+    <string name="m3c_dialog">Dialoq</string>
+    <string name="m3c_dropdown_menu_collapsed">Yığcamlaşdırılıb</string>
+    <string name="m3c_dropdown_menu_expanded">Genişləndirilb</string>
+    <string name="m3c_dropdown_menu_toggle">Aşağı açılan menyunu aktiv/deaktiv edin</string>
+
+    <string name="mtrl_checkbox_state_description_unchecked">İşarələnməyib</string>
+    <string name="mtrl_chip_close_icon_content_description">%1$s silin</string>
+    <string name="not_selected">Seçilməyib</string>
+    <string name="password_toggle_content_description">Parolu göstərin</string>
+    <string name="selected">Seçilib</string>
+    <string name="state_empty">Boş</string>
+    <string name="state_off">Deaktiv</string>
+
+
+FILE: decoded/KALI-decoded-files/res/values-es/strings.xml
+    <string name="exposed_dropdown_menu_content_description">Mostrar menú desplegable</string>
+    <string name="in_progress">En curso</string>
+    <string name="indeterminate">Marcado parcialmente</string>
+    <string name="m3c_dialog">Cuadro de diálogo</string>
+    <string name="m3c_dropdown_menu_collapsed">Contraído</string>
+    <string name="m3c_dropdown_menu_expanded">Desplegado</string>
+    <string name="m3c_dropdown_menu_toggle">Mostrar/ocultar menú desplegable</string>
+
+    <string name="mtrl_checkbox_state_description_unchecked">Sin marcar</string>
+    <string name="mtrl_chip_close_icon_content_description">Retirar %1$s</string>
+    <string name="not_selected">No seleccionado</string>
+    <string name="password_toggle_content_description">Mostrar contraseña</string>
+    <string name="selected">Seleccionado</string>
+    <string name="state_empty">Vacío</string>
+    <string name="state_off">Desactivado</string>
+
+
+FILE: decoded/KALI-decoded-files/res/values-af/strings.xml
+    <string name="exposed_dropdown_menu_content_description">Wys aftrekkieslys</string>
+    <string name="in_progress">Besig</string>
+    <string name="indeterminate">Gedeeltelik gemerk</string>
+    <string name="m3c_dialog">Dialoog</string>
+    <string name="m3c_dropdown_menu_collapsed">Ingevou</string>
+    <string name="m3c_dropdown_menu_expanded">Uitgevou</string>
+    <string name="m3c_dropdown_menu_toggle">Wissel aftrekkieslys</string>
+
+    <string name="mtrl_checkbox_state_description_unchecked">Nie gemerk nie</string>
+    <string name="mtrl_chip_close_icon_content_description">Verwyder %1$s</string>
+    <string name="not_selected">Nie gekies nie</string>
+    <string name="password_toggle_content_description">Wys wagwoord</string>
+    <string name="selected">Gekies</string>
+    <string name="state_empty">Leeg</string>
+    <string name="state_off">Af</string>
+
+
+FILE: decoded/KALI-decoded-files/res/values-pa/strings.xml
+    <string name="exposed_dropdown_menu_content_description">ਡ੍ਰੌਪ-ਡਾਊਨ ਮੀਨੂ ਦਿਖਾਓ</string>
+    <string name="in_progress">ਜਾਰੀ ਹੈ</string>
+    <string name="indeterminate">ਅੰਸ਼ਕ ਤੌਰ ਤੇ ਜਾਂਚ ਕੀਤੀ ਗਈ</string>
+    <string name="m3c_dialog">ਡਾਇਲੌਗ</string>
+    <string name="m3c_dropdown_menu_collapsed">ਸਮੇਟਿਆ ਗਿਆ</string>
+    <string name="m3c_dropdown_menu_expanded">ਵਿਸਤਾਰ ਕੀਤਾ ਗਿਆ</string>
+    <string name="m3c_dropdown_menu_toggle">ਡ੍ਰੌਪ-ਡਾਊਨ ਮੀਨੂ ਨੂੰ ਟੌਗਲ ਕਰੋ</string>
+
+    <string name="mtrl_checkbox_state_description_unchecked">ਸਹੀ ਦਾ ਨਿਸ਼ਾਨ ਨਹੀਂ ਲਾਇਆ ਗਿਆ</string>
+    <string name="mtrl_chip_close_icon_content_description">%1$s ਹਟਾਓ</string>
+    <string name="not_selected">ਚੁਣੀ ਨਹੀਂ ਗਈ</string>
+    <string name="password_toggle_content_description">ਪਾਸਵਰਡ ਦਿਖਾਓ</string>
+    <string name="selected">ਚੁਣੀ ਗਈ</string>
+    <string name="state_empty">ਖਾਲੀ</string>
+    <string name="state_off">ਬੰਦ ਹੈ</string>
+
+
+FILE: decoded/KALI-decoded-files/res/values-tr/strings.xml
+    <string name="exposed_dropdown_menu_content_description">Açılır menüyü göster</string>
+    <string name="in_progress">Devam ediyor</string>
+    <string name="indeterminate">Kısmi olarak kontrol edildi</string>
+    <string name="m3c_dialog">Dialog</string>
+    <string name="m3c_dropdown_menu_collapsed">Daraltıldı</string>
+    <string name="m3c_dropdown_menu_expanded">Genişletildi</string>
+    <string name="m3c_dropdown_menu_toggle">Açılır menüyü açın/kapatın</string>
+
+    <string name="mtrl_checkbox_state_description_unchecked">İşaretlenmedi</string>
+    <string name="mtrl_chip_close_icon_content_description">%1$s içeriğini kaldır</string>
+    <string name="not_selected">Seçili değil</string>
+    <string name="password_toggle_content_description">Şifreyi göster</string>
+    <string name="selected">Seçili</string>
+    <string name="state_empty">Boş</string>
+    <string name="state_off">Kapalı</string>
+
+
+FILE: decoded/KALI-decoded-files/res/values-am/strings.xml
+    <string name="exposed_dropdown_menu_content_description">ተቆልቋይ ምናሌን አሳይ</string>
+    <string name="in_progress">በሂደት ላይ</string>
+    <string name="indeterminate">በከፊል የተፈተሸ</string>
+    <string name="m3c_dialog">መገናኛ</string>
+    <string name="m3c_dropdown_menu_collapsed">ተሰብስቧል</string>
+    <string name="m3c_dropdown_menu_expanded">ተዘርግቷል</string>
+    <string name="m3c_dropdown_menu_toggle">ተቆልቋይ ምናሌ ይቀያይሩ</string>
+
+    <string name="mtrl_checkbox_state_description_unchecked">ምልክት አልተደረገበትም</string>
+    <string name="mtrl_chip_close_icon_content_description">%1$sን አስወግድ</string>
+    <string name="not_selected">ያልተመረጡ</string>
+    <string name="password_toggle_content_description">የይለፍ ቃል አሳይ</string>
+    <string name="selected">ተመርጧል</string>
+    <string name="state_empty">ባዶ</string>
+    <string name="state_off">ጠፍቷል</string>
+
+
+FILE: decoded/KALI-decoded-files/res/values-vi/strings.xml
+    <string name="exposed_dropdown_menu_content_description">Hiển thị menu thả xuống</string>
+    <string name="in_progress">Đang thực hiện</string>
+    <string name="indeterminate">Đã kiểm tra một phần</string>
+    <string name="m3c_dialog">Hộp thoại</string>
+    <string name="m3c_dropdown_menu_collapsed">Đã thu gọn</string>
+    <string name="m3c_dropdown_menu_expanded">Đã mở rộng</string>
+    <string name="m3c_dropdown_menu_toggle">Bật/tắt trình đơn thả xuống</string>
+
+    <string name="mtrl_checkbox_state_description_unchecked">Chưa đánh dấu</string>
+    <string name="mtrl_chip_close_icon_content_description">Xóa %1$s</string>
+    <string name="not_selected">Chưa chọn</string>
+    <string name="password_toggle_content_description">Hiện mật khẩu</string>
+    <string name="selected">Đã chọn</string>
+    <string name="state_empty">Trống</string>
+    <string name="state_off">Đang tắt</string>
+
+
+FILE: decoded/KALI-decoded-files/res/values-sq/strings.xml
+    <string name="exposed_dropdown_menu_content_description">Shfaq menynë me lëshim poshtë</string>
+    <string name="in_progress">Në vazhdim</string>
+    <string name="indeterminate">Pjesërisht e shënuar</string>
+    <string name="m3c_dialog">Dialogu</string>
+    <string name="m3c_dropdown_menu_collapsed">Palosur</string>
+    <string name="m3c_dropdown_menu_expanded">Zgjeruar</string>
+    <string name="m3c_dropdown_menu_toggle">Zgjero/palos menynë me lëshim poshtë</string>
+
+    <string name="mtrl_checkbox_state_description_unchecked">E pazgjedhur</string>
+    <string name="mtrl_chip_close_icon_content_description">Hiq %1$s</string>
+    <string name="not_selected">Nuk është zgjedhur</string>
+    <string name="password_toggle_content_description">Shfaq fjalëkalimin</string>
+    <string name="selected">Zgjedhur</string>
+    <string name="state_empty">Bosh</string>
+    <string name="state_off">Joaktiv</string>
+
+
+FILE: decoded/KALI-decoded-files/res/values-ar/strings.xml
+    <string name="exposed_dropdown_menu_content_description">عرض القائمة المنسدلة</string>
+    <string name="in_progress">قيد التقدم</string>
+    <string name="indeterminate">تم وضع علامة في المربّع بشكل جزئي</string>
+    <string name="m3c_dialog">مربّع حوار</string>
+    <string name="m3c_dropdown_menu_collapsed">مصغَّرة</string>
+    <string name="m3c_dropdown_menu_expanded">موسَّعة</string>
+    <string name="m3c_dropdown_menu_toggle">توسيع القائمة المنسدلة أو تصغيرها</string>
+
+    <string name="mtrl_checkbox_state_description_unchecked">لم يتم وضع علامة في المربّع</string>
+    <string name="mtrl_chip_close_icon_content_description">إزالة %1$s</string>
+    <string name="not_selected">غير محدّد</string>
+    <string name="password_toggle_content_description">عرض كلمة المرور</string>
+    <string name="selected">محدّد</string>
+    <string name="state_empty">حقل فارغ</string>
+    <string name="state_off">غير مفعَّل</string>
+
+
+FILE: decoded/KALI-decoded-files/res/values-pl/strings.xml
+    <string name="exposed_dropdown_menu_content_description">Pokaż menu</string>
+    <string name="in_progress">W toku</string>
+    <string name="indeterminate">Częściowo zaznaczone</string>
+    <string name="m3c_dialog">Okno</string>
+    <string name="m3c_dropdown_menu_collapsed">Zwinięte</string>
+    <string name="m3c_dropdown_menu_expanded">Rozwinięte</string>
+    <string name="m3c_dropdown_menu_toggle">Pokaż lub ukryj menu</string>
+
+    <string name="mtrl_checkbox_state_description_unchecked">Nie zaznaczono</string>
+    <string name="mtrl_chip_close_icon_content_description">Usuń: (%1$s)</string>
+    <string name="not_selected">Nie wybrano</string>
+    <string name="password_toggle_content_description">Pokaż hasło</string>
+    <string name="selected">Wybrano</string>
+    <string name="state_empty">Puste</string>
+    <string name="state_off">Wyłączono</string>
+
+
+FILE: decoded/KALI-decoded-files/res/values-ja/strings.xml
+    <string name="exposed_dropdown_menu_content_description">プルダウン メニューを表示</string>
+    <string name="in_progress">処理しています</string>
+    <string name="indeterminate">一部 ON</string>
+    <string name="m3c_dialog">ダイアログ</string>
+    <string name="m3c_dropdown_menu_collapsed">閉じています</string>
+    <string name="m3c_dropdown_menu_expanded">開いています</string>
+    <string name="m3c_dropdown_menu_toggle">プルダウン メニューを切り替えます</string>
+
+    <string name="mtrl_checkbox_state_description_unchecked">オフ</string>
+    <string name="mtrl_chip_close_icon_content_description">%1$s を削除します</string>
+    <string name="not_selected">未選択</string>
+    <string name="password_toggle_content_description">パスワードを表示</string>
+    <string name="selected">選択済み</string>
+    <string name="state_empty">なし</string>
+    <string name="state_off">OFF</string>
+
+
+FILE: decoded/KALI-decoded-files/res/values-zh-rCN/strings.xml
+    <string name="exposed_dropdown_menu_content_description">显示下拉菜单</string>
+    <string name="in_progress">进行中</string>
+    <string name="indeterminate">部分选中</string>
+    <string name="m3c_dialog">对话框</string>
+    <string name="m3c_dropdown_menu_collapsed">已收起</string>
+    <string name="m3c_dropdown_menu_expanded">已展开</string>
+    <string name="m3c_dropdown_menu_toggle">展开/收起下拉菜单</string>
+
+    <string name="mtrl_checkbox_state_description_unchecked">未选中</string>
+    <string name="mtrl_chip_close_icon_content_description">移除%1$s</string>
+    <string name="not_selected">未选择</string>
+    <string name="password_toggle_content_description">显示密码</string>
+    <string name="selected">已选择</string>
+    <string name="state_empty">空白</string>
+    <string name="state_off">已关闭</string>
+
+
+FILE: decoded/KALI-decoded-files/res/values-xlarge/dimens.xml
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item type="dimen" name="abc_dialog_min_width_major">45.000004%</item>
+    <item type="dimen" name="abc_dialog_min_width_minor">72.0%</item>
+</resources>
+
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item type="dimen" name="abc_dialog_min_width_major">45.000004%</item>
+    <item type="dimen" name="abc_dialog_min_width_minor">72.0%</item>
+</resources>
+
+
+FILE: decoded/KALI-decoded-files/res/layout-watch/abc_alert_dialog_title_material.xml
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/title_template" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="24.0dip">
+        <ImageView android:layout_gravity="center_horizontal" android:id="@android:id/icon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:adjustViewBounds="true" android:maxWidth="24.0dip" android:maxHeight="24.0dip" />
+        <androidx.appcompat.widget.DialogTitle android:gravity="center" android:id="@id/alertTitle" android:layout_width="fill_parent" android:layout_height="wrap_content" style="?android:windowTitleStyle" />
+    </LinearLayout>
+    <android.widget.Space android:id="@id/titleDividerNoCustom" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="@dimen/abc_dialog_title_divider_material" />
+</LinearLayout>
+        <ImageView android:layout_gravity="center_horizontal" android:id="@android:id/icon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:adjustViewBounds="true" android:maxWidth="24.0dip" android:maxHeight="24.0dip" />
+        <androidx.appcompat.widget.DialogTitle android:gravity="center" android:id="@id/alertTitle" android:layout_width="fill_parent" android:layout_height="wrap_content" style="?android:windowTitleStyle" />
+    </LinearLayout>
+    <android.widget.Space android:id="@id/titleDividerNoCustom" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="@dimen/abc_dialog_title_divider_material" />
+</LinearLayout>
+
+FILE: decoded/KALI-decoded-files/res/values-be/strings.xml
+    <string name="exposed_dropdown_menu_content_description">Паказаць выпадное меню</string>
+    <string name="in_progress">У працэсе</string>
+    <string name="indeterminate">Выбрана часткова</string>
+    <string name="m3c_dialog">Дыялогавае акно</string>
+    <string name="m3c_dropdown_menu_collapsed">Згорнута</string>
+    <string name="m3c_dropdown_menu_expanded">Разгорнута</string>
+    <string name="m3c_dropdown_menu_toggle">Уключыць (выключыць) выпадное меню</string>
+
+    <string name="mtrl_checkbox_state_description_unchecked">Не выбрана</string>
+    <string name="mtrl_chip_close_icon_content_description">Выдаліць %1$s</string>
+    <string name="not_selected">Не выбрана</string>
+    <string name="password_toggle_content_description">Паказаць пароль</string>
+    <string name="selected">Выбрана</string>
+    <string name="state_empty">Змесціва няма</string>
+    <string name="state_off">Выключана</string>
+
+
+FILE: decoded/KALI-decoded-files/res/values-lt/strings.xml
+    <string name="exposed_dropdown_menu_content_description">Rodyti išskleidžiamąjį meniu</string>
+    <string name="in_progress">Vyksta</string>
+    <string name="indeterminate">Iš dalies pažymėta</string>
+    <string name="m3c_dialog">Dialogo langas</string>
+    <string name="m3c_dropdown_menu_collapsed">Sutraukta</string>
+    <string name="m3c_dropdown_menu_expanded">Išskleista</string>
+    <string name="m3c_dropdown_menu_toggle">Perjungti išskleidžiamąjį meniu</string>
+
+    <string name="mtrl_checkbox_state_description_unchecked">Nepažymėta</string>
+    <string name="mtrl_chip_close_icon_content_description">Pašalinti %1$s</string>
+    <string name="not_selected">Nepasirinkta</string>
+    <string name="password_toggle_content_description">Rodyti slaptažodį</string>
+    <string name="selected">Pasirinkta</string>
+    <string name="state_empty">Tuščia</string>
+    <string name="state_off">Išjungta</string>
+
+
+FILE: decoded/KALI-decoded-files/res/values-ro/strings.xml
+    <string name="common_google_play_services_install_title">Descărcați serviciile Google Play</string>
+    <string name="common_google_play_services_notification_channel_name">Disponibilitatea serviciilor Google Play</string>
+    <string name="common_google_play_services_notification_ticker">Eroare a serviciilor Google Play</string>
+    <string name="common_google_play_services_unknown_issue">%1$s întâmpină probleme privind serviciile Google Play. Încearcă din nou.</string>
+    <string name="common_google_play_services_unsupported_text">%1$s nu va rula fără serviciile Google Play, care nu sunt acceptate de dispozitivul dvs.</string>
+    <string name="common_google_play_services_update_button">Actualizați</string>
+    <string name="common_google_play_services_update_text">%1$s nu va rula decât dacă actualizați serviciile Google Play.</string>
+
+    <string name="exposed_dropdown_menu_content_description">Afișați meniul drop-down</string>
+    <string name="in_progress">În curs</string>
+    <string name="indeterminate">Bifată parțial</string>
+    <string name="m3c_dialog">Dialog</string>
+    <string name="m3c_dropdown_menu_collapsed">Restrâns</string>
+    <string name="m3c_dropdown_menu_expanded">Extins</string>
+    <string name="m3c_dropdown_menu_toggle">Comută meniul drop-down</string>
+
+    <string name="mtrl_checkbox_state_description_unchecked">Nebifată</string>
+    <string name="mtrl_chip_close_icon_content_description">Eliminați %1$s</string>
+    <string name="not_selected">Neselectat</string>
+    <string name="password_toggle_content_description">Afișați parola</string>
+    <string name="selected">Selectat</string>
+    <string name="state_empty">Gol</string>
+    <string name="state_off">Dezactivat</string>
+
+
+FILE: decoded/KALI-decoded-files/res/values-ru/strings.xml
+    <string name="exposed_dropdown_menu_content_description">Показать раскрывающееся меню</string>
+    <string name="in_progress">Выполняется</string>
+    <string name="indeterminate">Отмечено частично</string>
+    <string name="m3c_dialog">Диалоговое окно</string>
+    <string name="m3c_dropdown_menu_collapsed">Свернуто</string>
+    <string name="m3c_dropdown_menu_expanded">Развернуто</string>
+    <string name="m3c_dropdown_menu_toggle">Показать или скрыть раскрывающееся меню</string>
+
+    <string name="mtrl_checkbox_state_description_unchecked">Флажок не установлен.</string>
+    <string name="mtrl_chip_close_icon_content_description">Удалить \"%1$s\"</string>
+    <string name="not_selected">Не выбрано</string>
+    <string name="password_toggle_content_description">Показать пароль</string>
+    <string name="selected">Выбрано</string>
+    <string name="state_empty">Пусто</string>
+    <string name="state_off">Отключено</string>
+
+
+FILE: decoded/KALI-decoded-files/res/values-en-rIN/strings.xml
+    <string name="default_popup_window_title">Pop-up window</string>
+    <string name="in_progress">In progress</string>
+    <string name="indeterminate">Partially ticked</string>
+    <string name="m3c_dialog">Dialogue</string>
+    <string name="m3c_dropdown_menu_collapsed">Collapsed</string>
+    <string name="m3c_dropdown_menu_expanded">Expanded</string>
+    <string name="m3c_dropdown_menu_toggle">Toggle drop-down menu</string>
+
+
+FILE: decoded/KALI-decoded-files/res/values-is/strings.xml
+    <string name="exposed_dropdown_menu_content_description">Sýna fellivalmynd</string>
+    <string name="in_progress">Í vinnslu</string>
+    <string name="indeterminate">Hakað við að hluta til</string>
+    <string name="m3c_dialog">Gluggi</string>
+    <string name="m3c_dropdown_menu_collapsed">Minnkað</string>
+    <string name="m3c_dropdown_menu_expanded">Stækkað</string>
+    <string name="m3c_dropdown_menu_toggle">Velja eða afvelja fellivalmynd</string>
+
+    <string name="mtrl_checkbox_state_description_unchecked">Ekki merkt</string>
+    <string name="mtrl_chip_close_icon_content_description">Fjarlægja %1$s</string>
+    <string name="not_selected">Ekki valið</string>
+    <string name="password_toggle_content_description">Sýna aðgangsorð</string>
+    <string name="selected">Valið</string>
+    <string name="state_empty">Autt</string>
+    <string name="state_off">Slökkt</string>
+
+
+FILE: decoded/KALI-decoded-files/res/values-bg/strings.xml
+    <string name="exposed_dropdown_menu_content_description">Показване на падащото меню</string>
+    <string name="in_progress">В ход</string>
+    <string name="indeterminate">Частично отметнато</string>
+    <string name="m3c_dialog">Диалогов прозорец</string>
+    <string name="m3c_dropdown_menu_collapsed">Свито</string>
+    <string name="m3c_dropdown_menu_expanded">Разгънато</string>
+    <string name="m3c_dropdown_menu_toggle">Превключване на падащото меню</string>
+
+    <string name="mtrl_checkbox_state_description_unchecked">Без отметка</string>
+    <string name="mtrl_chip_close_icon_content_description">Премахване на %1$s</string>
+    <string name="not_selected">Не е избрано</string>
+    <string name="password_toggle_content_description">Показване на паролата</string>
+    <string name="selected">Избрано</string>
+    <string name="state_empty">Празно</string>
+    <string name="state_off">Изключено</string>
+
+
+FILE: decoded/KALI-decoded-files/res/values-ka/strings.xml
+    <string name="exposed_dropdown_menu_content_description">ჩამოსაშლელი მენიუს ჩვენება</string>
+    <string name="in_progress">მუშავდება</string>
+    <string name="indeterminate">ნაწილობრივ შემოწმებულია</string>
+    <string name="m3c_dialog">დიალოგი</string>
+    <string name="m3c_dropdown_menu_collapsed">ჩაკეცილი</string>
+    <string name="m3c_dropdown_menu_expanded">გაფართოებული</string>
+    <string name="m3c_dropdown_menu_toggle">გადართეთ ჩამოსაშლელი მენიუ</string>
+
+    <string name="mtrl_checkbox_state_description_unchecked">არ არის მონიშნული</string>
+    <string name="mtrl_chip_close_icon_content_description">%1$s-ის ამოშლა</string>
+    <string name="not_selected">არ არის არჩეული</string>
+    <string name="password_toggle_content_description">პაროლის ჩვენება</string>
+    <string name="selected">არჩეული</string>
+    <string name="state_empty">ცარიელი</string>
+    <string name="state_off">გამორთული</string>
+
+
+FILE: decoded/KALI-decoded-files/res/values-nb/strings.xml
+    <string name="exposed_dropdown_menu_content_description">Vis rullegardinmenyen</string>
+    <string name="in_progress">Pågår</string>
+    <string name="indeterminate">Delvis avmerket</string>
+    <string name="m3c_dialog">Dialogboks</string>
+    <string name="m3c_dropdown_menu_collapsed">Skjules</string>
+    <string name="m3c_dropdown_menu_expanded">Vises</string>
+    <string name="m3c_dropdown_menu_toggle">Slå rullegardinmeny av/på</string>
+
+    <string name="mtrl_checkbox_state_description_unchecked">Ikke avmerket</string>
+    <string name="mtrl_chip_close_icon_content_description">Fjern %1$s</string>
+    <string name="not_selected">Ikke valgt</string>
+    <string name="password_toggle_content_description">Vis passordet</string>
+    <string name="selected">Valgt</string>
+    <string name="state_empty">Tom</string>
+    <string name="state_off">Av</string>
+
+
+FILE: decoded/KALI-decoded-files/res/values-lv/strings.xml
+    <string name="exposed_dropdown_menu_content_description">Rādīt nolaižamo izvēlni</string>
+    <string name="in_progress">Notiek apstrāde</string>
+    <string name="indeterminate">Daļēji atzīmēta</string>
+    <string name="m3c_dialog">Dialoglodziņš</string>
+    <string name="m3c_dropdown_menu_collapsed">Sakļauta</string>
+    <string name="m3c_dropdown_menu_expanded">Izvērsta</string>
+    <string name="m3c_dropdown_menu_toggle">Pārslēgt nolaižamo izvēlni</string>
+
+    <string name="mtrl_checkbox_state_description_unchecked">Nav atzīmēta</string>
+    <string name="mtrl_chip_close_icon_content_description">Noņemt: %1$s</string>
+    <string name="not_selected">Nav atlasīts</string>
+    <string name="password_toggle_content_description">Rādīt paroli</string>
+    <string name="selected">Atlasīts</string>
+    <string name="state_empty">Tukšs</string>
+    <string name="state_off">Izslēgts</string>
+
+
+FILE: decoded/KALI-decoded-files/res/layout/agc_diag.xml
+            <Button android:id="@id/ppm_fast_right" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minWidth="0.0dip" android:text="@string/scroll_fast_right_symbol" />
+        </LinearLayout>
+        <TextView android:textAppearance="?android:textAppearanceMedium" android:id="@id/srp_antenna_label" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/srp_antenna" />
+        <Spinner android:entries="@array/srp_antenna" android:id="@id/srp_antenna" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+        <CheckBox android:id="@id/srp_biast" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/srp_biast" />
+    </LinearLayout>
+</ScrollView>
+
+FILE: decoded/KALI-decoded-files/res/layout/mtrl_alert_select_dialog_item.xml
+<?xml version="1.0" encoding="utf-8"?>
+<TextView android:ellipsize="marquee" android:gravity="center_vertical" android:id="@android:id/text1" android:paddingLeft="?listPreferredItemPaddingLeft" android:paddingRight="?listPreferredItemPaddingRight" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="?listPreferredItemHeightSmall" style="?materialAlertDialogBodyTextStyle"
+  xmlns:android="http://schemas.android.com/apk/res/android" />
+
+FILE: decoded/KALI-decoded-files/res/layout/mtrl_alert_dialog.xml
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.appcompat.widget.AlertDialogLayout android:gravity="start|center|top" android:orientation="vertical" android:id="@id/parentPanel" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include layout="@layout/mtrl_alert_dialog_title" />
+    <FrameLayout android:id="@id/contentPanel" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="48.0dip">
+
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.appcompat.widget.AlertDialogLayout android:gravity="start|center|top" android:orientation="vertical" android:id="@id/parentPanel" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include layout="@layout/mtrl_alert_dialog_title" />
+    <FrameLayout android:id="@id/contentPanel" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="48.0dip">
+        <View android:layout_gravity="top" android:id="@id/scrollIndicatorUp" android:background="?colorControlHighlight" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="1.0dip" />
+        <androidx.core.widget.NestedScrollView android:id="@id/scrollView" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="wrap_content">
+
+        <View android:layout_gravity="top" android:id="@id/scrollIndicatorUp" android:background="?colorControlHighlight" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="1.0dip" />
+        <androidx.core.widget.NestedScrollView android:id="@id/scrollView" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <android.widget.Space android:id="@id/textSpacerNoTitle" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="@dimen/abc_dialog_padding_top_material" />
+                <TextView android:id="@android:id/message" android:paddingLeft="?dialogPreferredPadding" android:paddingRight="?dialogPreferredPadding" android:layout_width="fill_parent" android:layout_height="wrap_content" style="?materialAlertDialogBodyTextStyle" />
+                <android.widget.Space android:id="@id/textSpacerNoButtons" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="@dimen/abc_dialog_padding_top_material" />
+            </LinearLayout>
+
+        <androidx.core.widget.NestedScrollView android:id="@id/scrollView" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <android.widget.Space android:id="@id/textSpacerNoTitle" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="@dimen/abc_dialog_padding_top_material" />
+                <TextView android:id="@android:id/message" android:paddingLeft="?dialogPreferredPadding" android:paddingRight="?dialogPreferredPadding" android:layout_width="fill_parent" android:layout_height="wrap_content" style="?materialAlertDialogBodyTextStyle" />
+                <android.widget.Space android:id="@id/textSpacerNoButtons" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="@dimen/abc_dialog_padding_top_material" />
+            </LinearLayout>
+        </androidx.core.widget.NestedScrollView>
+
+            <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <android.widget.Space android:id="@id/textSpacerNoTitle" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="@dimen/abc_dialog_padding_top_material" />
+                <TextView android:id="@android:id/message" android:paddingLeft="?dialogPreferredPadding" android:paddingRight="?dialogPreferredPadding" android:layout_width="fill_parent" android:layout_height="wrap_content" style="?materialAlertDialogBodyTextStyle" />
+                <android.widget.Space android:id="@id/textSpacerNoButtons" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="@dimen/abc_dialog_padding_top_material" />
+            </LinearLayout>
+        </androidx.core.widget.NestedScrollView>
+        <View android:layout_gravity="bottom" android:id="@id/scrollIndicatorDown" android:background="?colorControlHighlight" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="1.0dip" />
+
+    <FrameLayout android:id="@id/customPanel" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="48.0dip">
+        <FrameLayout android:id="@id/custom" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    </FrameLayout>
+    <include android:layout_width="fill_parent" android:layout_height="wrap_content" layout="@layout/mtrl_alert_dialog_actions" />
+</androidx.appcompat.widget.AlertDialogLayout>
+        <FrameLayout android:id="@id/custom" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    </FrameLayout>
+    <include android:layout_width="fill_parent" android:layout_height="wrap_content" layout="@layout/mtrl_alert_dialog_actions" />
+</androidx.appcompat.widget.AlertDialogLayout>
+
+FILE: decoded/KALI-decoded-files/res/layout/dialog_spi_editor_manual.xml
+        <LinearLayout android:orientation="vertical" android:background="#ff1a1a1a" android:padding="12.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="20.0dip">
+            <TextView android:textSize="15.0sp" android:textStyle="bold" android:textColor="@color/white" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="• SOCKET: Lado 25XX SPI" />
+            <TextView android:textSize="11.0sp" android:textColor="#ff888888" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="2.0dip" android:text="(El fondo del socket, lejos de la palanca)" />
+            <TextView android:textSize="14.0sp" android:textColor="@color/white" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:text="• MÉTODO: Use pinza SOIC8 o desuelde el chip." />
+        </LinearLayout>
+        <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="@color/busher_yellow" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="8.0dip" android:text="INSTRUCCIONES DE USO" />
+        <TextView android:textSize="13.0sp" android:textColor="@color/white" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="16.0dip" android:text="1. Conecte el programador al puerto USB.\n2. Pulse BUSCAR para que la App analice la memoria y detecte los voltajes.\n3. Ajuste los voltajes deseados con los deslizadores.\n4. Pulse GRABAR para aplicar los cambios en la Flash." android:lineSpacingExtra="4.0dip" />
+
+
+FILE: decoded/KALI-decoded-files/res/layout/mtrl_alert_dialog_actions.xml
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <androidx.appcompat.widget.ButtonBarLayout android:gravity="bottom" android:orientation="horizontal" android:paddingLeft="8.0dip" android:paddingTop="2.0dip" android:paddingRight="8.0dip" android:paddingBottom="2.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layoutDirection="locale" android:paddingStart="8.0dip" android:paddingEnd="8.0dip" android:paddingHorizontal="8.0dip" android:paddingVertical="2.0dip">
+        <Button android:id="@android:id/button3" android:layout_width="wrap_content" android:layout_height="wrap_content" style="?buttonBarNeutralButtonStyle" />
+        <android.widget.Space android:id="@id/spacer" android:visibility="?materialAlertDialogButtonSpacerVisibility" android:layout_width="0.0dip" android:layout_height="0.0dip" android:layout_weight="1.0" />
+        <Button android:id="@android:id/button2" android:layout_width="wrap_content" android:layout_height="wrap_content" style="?buttonBarNegativeButtonStyle" />
+        <Button android:id="@android:id/button1" android:layout_width="wrap_content" android:layout_height="wrap_content" style="?buttonBarPositiveButtonStyle" />
+    </androidx.appcompat.widget.ButtonBarLayout>
+
+
+FILE: decoded/KALI-decoded-files/res/layout/activity_uart_recovery.xml
+    <LinearLayout android:orientation="vertical" android:background="@color/busher_black" android:padding="8.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dip">
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="12.0sp" android:textStyle="bold" android:textColor="@color/busher_yellow" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Dispositivo:" android:layout_marginEnd="8.0dip" />
+            <Spinner android:id="@id/spinnerPorts" android:background="@null" android:layout_width="0.0dip" android:layout_height="44.0dip" android:popupBackground="@color/busher_black" android:layout_weight="1.0" />
+            <Button android:id="@id/btnRefresh" android:layout_width="wrap_content" android:layout_height="44.0dip" android:text="@string/btn_refresh" android:layout_marginStart="4.0dip" style="@style/BusherButton" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="6.0dip">
+
+        </LinearLayout>
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="6.0dip">
+            <TextView android:textSize="12.0sp" android:textStyle="bold" android:textColor="@color/busher_yellow" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Baudios:" android:layout_marginEnd="8.0dip" />
+            <Spinner android:id="@id/spinnerBaudrates" android:background="@null" android:layout_width="110.0dip" android:layout_height="44.0dip" android:popupBackground="@color/busher_black" />
+            <Button android:id="@id/btnConnectUart" android:layout_width="0.0dip" android:layout_height="44.0dip" android:text="@string/btn_connect" android:layout_weight="1.0" android:layout_marginStart="4.0dip" style="@style/BusherButton" />
+            <Button android:id="@id/btnDisconnectUart" android:layout_width="0.0dip" android:layout_height="44.0dip" android:text="@string/btn_off" android:layout_weight="1.0" android:layout_marginStart="4.0dip" style="@style/BusherButton.Red" />
+        </LinearLayout>
+
+    <LinearLayout android:orientation="vertical" android:id="@id/layoutAutoMenu" android:background="@color/busher_black" android:padding="8.0dip" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dip">
+        <TextView android:textSize="11.0sp" android:textStyle="bold" android:textColor="@color/busher_yellow" android:id="@id/tvModeTitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="RECOVERY V8.0 - SISTEMA MANUAL" />
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dip">
+            <Spinner android:id="@id/spinnerChipsets" android:background="@null" android:layout_width="0.0dip" android:layout_height="44.0dip" android:popupBackground="@color/busher_black" android:layout_weight="1.0" />
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/containerManual" android:visibility="visible" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="2.0">
+                <EditText android:textSize="12.0sp" android:textColor="@color/white" android:textColorHint="#ff888888" android:id="@id/etManualCommand" android:background="@drawable/toast_background" android:paddingLeft="8.0dip" android:paddingRight="8.0dip" android:layout_width="0.0dip" android:layout_height="44.0dip" android:hint="Comando..." android:singleLine="true" android:layout_weight="1.0" android:inputType="textVisiblePassword|textNoSuggestions" android:imeOptions="actionSend" android:backgroundTint="#ff222222" android:paddingHorizontal="8.0dip" />
+                <Button android:id="@id/btnSendManual" android:layout_width="wrap_content" android:layout_height="44.0dip" android:text="@string/btn_send" android:layout_marginStart="4.0dip" style="@style/BusherButton" />
+
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dip">
+            <Spinner android:id="@id/spinnerChipsets" android:background="@null" android:layout_width="0.0dip" android:layout_height="44.0dip" android:popupBackground="@color/busher_black" android:layout_weight="1.0" />
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/containerManual" android:visibility="visible" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="2.0">
+                <EditText android:textSize="12.0sp" android:textColor="@color/white" android:textColorHint="#ff888888" android:id="@id/etManualCommand" android:background="@drawable/toast_background" android:paddingLeft="8.0dip" android:paddingRight="8.0dip" android:layout_width="0.0dip" android:layout_height="44.0dip" android:hint="Comando..." android:singleLine="true" android:layout_weight="1.0" android:inputType="textVisiblePassword|textNoSuggestions" android:imeOptions="actionSend" android:backgroundTint="#ff222222" android:paddingHorizontal="8.0dip" />
+                <Button android:id="@id/btnSendManual" android:layout_width="wrap_content" android:layout_height="44.0dip" android:text="@string/btn_send" android:layout_marginStart="4.0dip" style="@style/BusherButton" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/containerAuto" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content">
+
+
+FILE: decoded/KALI-decoded-files/res/layout/activity_sdrtouch_main.xml
+    <LinearLayout android:layout_gravity="right" an
