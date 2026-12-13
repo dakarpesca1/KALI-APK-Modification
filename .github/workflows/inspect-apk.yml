@@ -17,33 +17,67 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Download repository
+      # 1. Download repository
+      - name: Checkout repository
         uses: actions/checkout@v4
 
+      # 2. Install Java
       - name: Set up Java
         uses: actions/setup-java@v4
         with:
           distribution: temurin
           java-version: "17"
 
-      - name: Install APKTool
+      # 3. Install required tools
+      - name: Install tools
         run: |
           sudo apt-get update
-          sudo apt-get install -y apktool
+          sudo apt-get install -y apktool unzip
 
-      - name: Find and decode APK
+      # 4. Find APK
+      - name: Find APK
         run: |
-          APK=$(find . -maxdepth 1 -iname "*.apk" | head -n 1)
+          echo "Repository files:"
+          ls -lah
+
+          APK=$(find . -maxdepth 1 -type f -iname "*.apk" | head -n 1)
 
           if [ -z "$APK" ]; then
-            echo "No APK found!"
+            echo "ERROR: No APK found!"
             exit 1
           fi
 
-          echo "Inspecting: $APK"
-          apktool d -f "$APK" -o decoded
+          echo "Selected APK: $APK"
+          echo "APK_PATH=$APK" >> "$GITHUB_ENV"
 
-      - name: Save decoded application
+      # 5. Validate APK
+      - name: Validate APK archive
+        run: |
+          echo "Checking APK file..."
+          file "$APK_PATH"
+
+          echo "Checking ZIP integrity..."
+          unzip -t "$APK_PATH"
+
+          echo "Calculating SHA256..."
+          sha256sum "$APK_PATH"
+
+      # 6. Decode APK
+      - name: Decode APK
+        run: |
+          apktool d -f "$APK_PATH" -o decoded
+
+      # 7. List decoded files
+      - name: Inspect decoded files
+        run: |
+          echo "Decoded application structure:"
+          find decoded -maxdepth 3 -type f | head -200
+
+          echo "Manifest:"
+          ls -lh decoded/AndroidManifest.xml
+
+      # 8. Upload inspection results
+      - name: Upload decoded APK
         uses: actions/upload-artifact@v4
         with:
           name: KALI-decoded-files
