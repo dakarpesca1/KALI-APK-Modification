@@ -91,8 +91,7 @@ jobs:
           echo "========== DECODED FILE STRUCTURE ==========" >> "$REPORT"
           find decoded -maxdepth 3 -type f | head -200 >> "$REPORT"
 
-          echo ""
-          echo "Report generated successfully:"
+          echo "Report generated:"
           ls -lh "$REPORT"
 
       - name: Upload inspection report
@@ -100,6 +99,31 @@ jobs:
         with:
           name: KALI-inspection-report
           path: inspection-report.txt
+          retention-days: 7
+
+      - name: Inspect launch activities
+        run: |
+          REPORT="launch-activities.txt"
+
+          echo "========== SPLASH ACTIVITY ==========" > "$REPORT"
+          find decoded/smali* -name "SplashActivity.smali" -exec cat {} \; >> "$REPORT"
+
+          echo "" >> "$REPORT"
+          echo "========== MAIN ACTIVITY ==========" >> "$REPORT"
+          find decoded/smali* -name "MainActivity.smali" -exec cat {} \; >> "$REPORT"
+
+          echo "" >> "$REPORT"
+          echo "========== STARTUP AND ACCESS REFERENCES ==========" >> "$REPORT"
+          grep -RinE "SplashActivity|access code|access denied|license|licence|activation|authentication|login|password|blocked access" decoded/smali* 2>/dev/null | head -300 >> "$REPORT" || true
+
+          echo "Launch activity report generated:"
+          ls -lh "$REPORT"
+
+      - name: Upload launch activity report
+        uses: actions/upload-artifact@v4
+        with:
+          name: KALI-launch-activities
+          path: launch-activities.txt
           retention-days: 7
 
       - name: Upload decoded APK
