@@ -1,0 +1,51 @@
+
+name: Inspect KALI APK
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - "*.apk"
+
+permissions:
+  contents: read
+
+jobs:
+  inspect:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Download repository
+        uses: actions/checkout@v4
+
+      - name: Set up Java
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+
+      - name: Install APKTool
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y apktool
+
+      - name: Find and decode APK
+        run: |
+          APK=$(find . -maxdepth 1 -iname "*.apk" | head -n 1)
+
+          if [ -z "$APK" ]; then
+            echo "No APK found!"
+            exit 1
+          fi
+
+          echo "Inspecting: $APK"
+          apktool d -f "$APK" -o decoded
+
+      - name: Save decoded application
+        uses: actions/upload-artifact@v4
+        with:
+          name: KALI-decoded-files
+          path: decoded/
+          retention-days: 7
