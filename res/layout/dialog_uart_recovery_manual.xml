@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:background="@color/busher_black" android:padding="20.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <TextView android:textSize="20.0sp" android:textStyle="bold" android:textColor="@color/busher_yellow" android:gravity="center" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="20.0dip" android:text="MANUAL RECOVERY UART V8" />
+        <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="@color/busher_yellow" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="8.0dip" android:text="CONECTIVIDAD MAESTRA" />
+        <TextView android:textSize="13.0sp" android:textColor="@color/white" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="16.0dip" android:text="A diferencia de la V3, esta versión soporta conexión por USB (CH340/FTDI) y también vía BLUETOOTH para mayor comodidad en el taller." />
+        <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="@color/busher_yellow" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="8.0dip" android:text="BASE DE DATOS DE COMANDOS" />
+        <TextView android:textSize="13.0sp" android:textColor="@color/white" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="16.0dip" android:text="Incluye más de 120 instrucciones predefinidas organizadas por chipsets (Mstar, MediaTek, Realtek, Hisilicon, Panasonic, Amlogic y TV Stick)." />
+        <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="@color/busher_yellow" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="8.0dip" android:text="TECLAS DE INTERRUPCIÓN Y MANUAL" />
+        <TextView android:textSize="13.0sp" android:textColor="@color/white" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="16.0dip" android:text="• TECLAS RÁPIDAS: Los botones superiores (ENTER, ESC, SPACE...) envían ráfagas automáticas para detener el arranque de la TV.\n• COMANDO MANUAL: Use la barra inferior para escribir y enviar instrucciones personalizadas directamente a la placa." />
+        <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="@color/busher_yellow" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="8.0dip" android:text="CONEXIÓN FÍSICA" />
+        <LinearLayout android:orientation="vertical" android:background="#ff1a1a1a" android:padding="12.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="@color/white" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="• TX (USB/BT) -> RX (TV)\n• RX (USB/BT) -> TX (TV)\n• GND -> GND (Común)" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

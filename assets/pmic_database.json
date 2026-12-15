@@ -1,0 +1,196 @@
+[
+  {
+    "pmic_id": "VPMS2SM",
+    "manufacturer": "Samsung",
+    "model": "VPMS2SM",
+    "i2c_address": "0x20",
+    "id_register": { "present": false },
+    "registers": {
+      "vgh": { "address": "0x0A", "bit_range": [0, 7], "encoding": "linear", "base_value": 25.0, "step": 0.1, "polarity": "positive", "valid_range_v": [17.0, 40.0] },
+      "vgl": { "address": "0x0B", "bit_range": [0, 7], "encoding": "linear", "base_value": 6.2, "step": 0.05, "polarity": "negative", "valid_range_v": [-15.5, -5.5] }
+    }
+  },
+  {
+    "pmic_id": "LP6281",
+    "manufacturer": "Leadtrend",
+    "model": "LP6281",
+    "i2c_address": "0x20",
+    "id_register": { "present": true, "address": "0x00", "expected_value": "0x81" },
+    "registers": {
+      "vgh": { "address": "0x03", "bit_range": [0, 7], "encoding": "linear", "base_value": 25.0, "step": 0.1, "polarity": "positive", "valid_range_v": [17.0, 40.0] },
+      "vgl": { "address": "0x05", "bit_range": [0, 7], "encoding": "linear", "base_value": 6.2, "step": 0.1, "polarity": "negative", "valid_range_v": [-15.5, -5.5] },
+      "vcom": { "address": "0x08", "bit_range": [0, 7], "encoding": "linear", "base_value": 5.0, "step": 0.02, "polarity": "positive", "valid_range_v": [5.0, 10.0] }
+    }
+  },
+  {
+    "pmic_id": "LG_SW50224",
+    "manufacturer": "LG",
+    "model": "SW50224",
+    "i2c_address": "0x20",
+    "id_register": { "present": false },
+    "registers": {
+      "vgh": { "address": "0x04", "bit_range": [0, 7], "encoding": "linear", "base_value": 25.0, "step": 0.1, "polarity": "positive", "valid_range_v": [17.0, 40.0] },
+      "vgl": { "address": "0x06", "bit_range": [0, 7], "encoding": "linear", "base_value": 6.2, "step": 0.1, "polarity": "negative", "valid_range_v": [-15.5, -5.5] },
+      "vcom": { "address": "0x07", "bit_range": [0, 7], "encoding": "linear", "base_value": 5.0, "step": 0.02, "polarity": "positive", "valid_range_v": [5.0, 10.0] }
+    }
+  },
+  {
+    "pmic_id": "RT6937",
+    "manufacturer": "Richtek",
+    "model": "RT6937",
+    "i2c_address": "0x20",
+    "id_register": { "present": false },
+    "registers": {
+      "vgh": { "address": "0x05", "bit_range": [0, 7], "encoding": "linear", "base_value": 25.0, "step": 0.1, "polarity": "positive", "valid_range_v": [17.0, 40.0] },
+      "vgl": { "address": "0x06", "bit_range": [0, 7], "encoding": "linear", "base_value": 6.2, "step": 0.1, "polarity": "negative", "valid_range_v": [-15.5, -5.5] }
+    }
+  },
+  {
+    "pmic_id": "RT6925",
+    "manufacturer": "Richtek",
+    "model": "RT6925",
+    "i2c_address": "0x20",
+    "id_register": { "present": false },
+    "registers": {
+      "vgh": { "address": "0x0A", "bit_range": [0, 7], "encoding": "linear", "base_value": 25.0, "step": 0.1, "polarity": "positive", "valid_range_v": [17.0, 40.0] },
+      "vgl": { "address": "0x0B", "bit_range": [0, 7], "encoding": "linear", "base_value": 6.2, "step": 0.1, "polarity": "negative", "valid_range_v": [-15.5, -5.5] },
+      "vcom": { "address": "0x0C", "bit_range": [0, 7], "encoding": "linear", "base_value": 5.0, "step": 0.02, "polarity": "positive", "valid_range_v": [5.0, 12.0] }
+    }
+  },
+  {
+    "pmic_id": "NT50330P",
+    "manufacturer": "Novatek",
+    "model": "NT50330P",
+    "i2c_address": "0x3E",
+    "id_register": { "present": false },
+    "registers": {
+      "vgh": { "address": "0x10", "bit_range": [0, 7], "encoding": "linear", "base_value": 25.0, "step": 0.1, "polarity": "positive", "valid_range_v": [17.0, 40.0] },
+      "vgl": { "address": "0x11", "bit_range": [0, 7], "encoding": "linear", "base_value": 6.2, "step": 0.1, "polarity": "negative", "valid_range_v": [-15.5, -5.5] },
+      "vcom": { "address": "0x12", "bit_range": [0, 7], "encoding": "linear", "base_value": 5.0, "step": 0.02, "polarity": "positive", "valid_range_v": [5.0, 10.0] }
+    }
+  },
+  {
+    "pmic_id": "NT50330S",
+    "manufacturer": "Novatek",
+    "model": "NT50330S",
+    "i2c_address": "0x3E",
+    "id_register": { "present": false },
+    "registers": {
+      "vgh": { "address": "0x10", "bit_range": [0, 7], "encoding": "linear", "base_value": 25.0, "step": 0.1, "polarity": "positive", "valid_range_v": [17.0, 40.0] },
+      "vgl": { "address": "0x11", "bit_range": [0, 7], "encoding": "linear", "base_value": 6.2, "step": 0.1, "polarity": "negative", "valid_range_v": [-15.5, -5.5] },
+      "vcom": { "address": "0x12", "bit_range": [0, 7], "encoding": "linear", "base_value": 5.0, "step": 0.02, "polarity": "positive", "valid_range_v": [5.0, 10.0] }
+    }
+  },
+  {
+    "pmic_id": "NT50660S",
+    "manufacturer": "Novatek",
+    "model": "NT50660S",
+    "i2c_address": "0x3E",
+    "id_register": { "present": false },
+    "registers": {
+      "vgh": { "address": "0x20", "bit_range": [0, 7], "encoding": "linear", "base_value": 25.0, "step": 0.1, "polarity": "positive", "valid_range_v": [17.0, 40.0] },
+      "vgl": { "address": "0x21", "bit_range": [0, 7], "encoding": "linear", "base_value": 6.2, "step": 0.1, "polarity": "negative", "valid_range_v": [-15.5, -5.5] },
+      "vcom": { "address": "0x22", "bit_range": [0, 7], "encoding": "linear", "base_value": 5.0, "step": 0.02, "polarity": "positive", "valid_range_v": [5.0, 10.0] }
+    }
+  },
+  {
+    "pmic_id": "HX2510",
+    "manufacturer": "Himax",
+    "model": "HX2510",
+    "i2c_address": "0x40",
+    "id_register": { "present": false },
+    "registers": {
+      "vgh": { "address": "0x30", "bit_range": [0, 7], "encoding": "linear", "base_value": 25.0, "step": 0.1, "polarity": "positive", "valid_range_v": [17.0, 40.0] },
+      "vgl": { "address": "0x31", "bit_range": [0, 7], "encoding": "linear", "base_value": 6.2, "step": 0.1, "polarity": "negative", "valid_range_v": [-15.5, -5.5] },
+      "vcom": { "address": "0x32", "bit_range": [0, 7], "encoding": "linear", "base_value": 5.0, "step": 0.02, "polarity": "positive", "valid_range_v": [5.0, 10.0] }
+    }
+  },
+  {
+    "pmic_id": "SG2510",
+    "manufacturer": "Silergy",
+    "model": "SG2510",
+    "i2c_address": "0x40",
+    "id_register": { "present": false },
+    "registers": {
+      "vgh": { "address": "0x30", "bit_range": [0, 7], "encoding": "linear", "base_value": 25.0, "step": 0.1, "polarity": "positive", "valid_range_v": [17.0, 40.0] },
+      "vgl": { "address": "0x31", "bit_range": [0, 7], "encoding": "linear", "base_value": 6.2, "step": 0.1, "polarity": "negative", "valid_range_v": [-15.5, -5.5] },
+      "vcom": { "address": "0x32", "bit_range": [0, 7], "encoding": "linear", "base_value": 5.0, "step": 0.02, "polarity": "positive", "valid_range_v": [5.0, 10.0] }
+    }
+  },
+  {
+    "pmic_id": "IML8940",
+    "manufacturer": "iML",
+    "model": "IML8940",
+    "i2c_address": "0x3A",
+    "id_register": { "present": false },
+    "registers": {
+      "vgh": { "address": "0x14", "bit_range": [0, 7], "encoding": "linear", "base_value": 25.0, "step": 0.1, "polarity": "positive", "valid_range_v": [17.0, 40.0] },
+      "vgl": { "address": "0x15", "bit_range": [0, 7], "encoding": "linear", "base_value": 6.2, "step": 0.1, "polarity": "negative", "valid_range_v": [-15.5, -5.5] },
+      "vcom": { "address": "0x16", "bit_range": [0, 7], "encoding": "linear", "base_value": 5.0, "step": 0.02, "polarity": "positive", "valid_range_v": [5.0, 10.0] }
+    }
+  },
+  {
+    "pmic_id": "SM4186_20",
+    "manufacturer": "Silicon Mitus",
+    "model": "SM4186 (0x20)",
+    "i2c_address": "0x20",
+    "id_register": { "present": false },
+    "registers": {
+      "vgh": { "address": "0x03", "bit_range": [0, 7], "encoding": "linear", "base_value": 25.0, "step": 0.1, "polarity": "positive", "valid_range_v": [17.0, 40.0] },
+      "vgl": { "address": "0x05", "bit_range": [0, 7], "encoding": "linear", "base_value": 6.2, "step": 0.1, "polarity": "negative", "valid_range_v": [-15.5, -5.5] }
+    }
+  },
+  {
+    "pmic_id": "SM4186_21",
+    "manufacturer": "Silicon Mitus",
+    "model": "SM4186 (0x21)",
+    "i2c_address": "0x21",
+    "id_register": { "present": false },
+    "registers": {
+      "vgh": { "address": "0x03", "bit_range": [0, 7], "encoding": "linear", "base_value": 25.0, "step": 0.1, "polarity": "positive", "valid_range_v": [17.0, 40.0] },
+      "vgl": { "address": "0x05", "bit_range": [0, 7], "encoding": "linear", "base_value": 6.2, "step": 0.1, "polarity": "negative", "valid_range_v": [-15.5, -5.5] }
+    }
+  },
+  { "pmic_id": "SW5084A", "manufacturer": "Generic", "model": "SW5084A", "i2c_address": "0x20", "id_register": { "present": false }, "registers": { "vgh": { "address": "0x03", "bit_range": [0, 7], "encoding": "linear", "valid_range_v": [17.0, 40.0] }, "vgl": { "address": "0x04", "bit_range": [0, 7], "encoding": "linear", "valid_range_v": [-15.5, -5.5] } } },
+  { "pmic_id": "SM4053", "manufacturer": "Silicon Mitus", "model": "SM4053", "i2c_address": "0x20", "id_register": { "present": false }, "registers": { "vgh": { "address": "0x03", "bit_range": [0, 7], "encoding": "linear", "valid_range_v": [17.0, 40.0] }, "vgl": { "address": "0x04", "bit_range": [0, 7], "encoding": "linear", "valid_range_v": [-15.5, -5.5] } } },
+  { "pmic_id": "RT6919C", "manufacturer": "Richtek", "model": "RT6919C", "i2c_address": "0x20", "id_register": { "present": false }, "registers": { "vgh": { "address": "0x03", "bit_range": [0, 7], "encoding": "linear", "valid_range_v": [17.0, 40.0] }, "vgl": { "address": "0x04", "bit_range": [0, 7], "encoding": "linear", "valid_range_v": [-15.5, -5.5] } } },
+  { "pmic_id": "SW5094A", "manufacturer": "Generic", "model": "SW5094A", "i2c_address": "0x20", "id_register": { "present": false }, "registers": { "vgh": { "address": "0x03", "bit_range": [0, 7], "encoding": "linear", "valid_range_v": [17.0, 40.0] }, "vgl": { "address": "0x04", "bit_range": [0, 7], "encoding": "linear", "valid_range_v": [-15.5, -5.5] } } },
+  { "pmic_id": "TPS65175A", "manufacturer": "TI", "model": "TPS65175A", "i2c_address": "0x20", "id_register": { "present": false }, "registers": { "vgh": { "address": "0x03", "bit_range": [0, 7], "encoding": "linear", "valid_range_v": [17.0, 40.0] }, "vgl": { "address": "0x04", "bit_range": [0, 7], "encoding": "linear", "valid_range_v": [-15.5, -5.5] } } },
+  { "pmic_id": "SM4057", "manufacturer": "Silicon Mitus", "model": "SM4057", "i2c_address": "0x20", "id_register": { "present": false }, "registers": { "vgh": { "address": "0x03", "bit_range": [0, 7], "encoding": "linear", "valid_range_v": [17.0, 40.0] }, "vgl": { "address": "0x04", "bit_range": [0, 7], "encoding": "linear", "valid_range_v": [-15.5, -5.5] } } },
+  { "pmic_id": "SM4054D", "manufacturer": "Silicon Mitus", "model": "SM4054D", "i2c_address": "0x20", "id_register": { "present": false }, "registers": { "vgh": { "address": "0x03", "bit_range": [0, 7], "encoding": "linear", "valid_range_v": [17.0, 40.0] }, "vgl": { "address": "0x04", "bit_range": [0, 7], "encoding": "linear", "valid_range_v": [-15.5, -5.5] } } },
+  { "pmic_id": "SM4053C", "manufacturer": "Silicon Mitus", "model": "SM4053C", "i2c_address": "0x20", "id_register": { "present": false }, "registers": { "vgh": { "address": "0x03", "bit_range": [0, 7], "encoding": "linear", "valid_range_v": [17.0, 40.0] }, "vgl": { "address": "0x04", "bit_range": [0, 7], "encoding": "linear", "valid_range_v": [-15.5, -5.5] } } },
+  { "pmic_id": "TPS65175", "manufacturer": "TI", "model": "TPS65175", "i2c_address": "0x20", "id_register": { "present": false }, "registers": { "vgh": { "address": "0x03", "bit_range": [0, 7], "encoding": "linear", "valid_range_v": [17.0, 40.0] }, "vgl": { "address": "0x04", "bit_range": [0, 7], "encoding": "linear", "valid_range_v": [-15.5, -5.5] } } },
+  { "pmic_id": "TPS65177", "manufacturer": "TI", "model": "TPS65177", "i2c_address": "0x20", "id_register": { "present": false }, "registers": { "vgh": { "address": "0x08", "bit_range": [0, 7], "encoding": "linear", "valid_range_v": [17.0, 40.0] }, "vgl": { "address": "0x0B", "bit_range": [0, 7], "encoding": "linear", "valid_range_v": [-15.5, -5.5] } } },
+  { "pmic_id": "ANX6862", "manufacturer": "Analogix", "model": "ANX6862", "i2c_address": "0x20", "id_register": { "present": false }, "registers": { "vgh": { "address": "0x08", "bit_range": [0, 7], "encoding": "linear", "valid_range_v": [17.0, 40.0] }, "vgl": { "address": "0x0B", "bit_range": [0, 7], "encoding": "linear", "valid_range_v": [-15.5, -5.5] } } },
+  { "pmic_id": "HA15291", "manufacturer": "Generic", "model": "HA15291", "i2c_address": "0x20", "id_register": { "present": false }, "registers": { "vgh": { "address": "0x08", "bit_range": [0, 7], "encoding": "linear", "valid_range_v": [17.0, 40.0] }, "vgl": { "address": "0x0B", "bit_range": [0, 7], "encoding": "linear", "valid_range_v": [-15.5, -5.5] } } },
+  { "pmic_id": "KD5567S", "manufacturer": "Generic", "model": "KD5567S", "i2c_address": "0x20", "id_register": { "present": false }, "registers": { "vgh": { "address": "0x08", "bit_range": [0, 7], "encoding": "linear", "valid_range_v": [17.0, 40.0] }, "vgl": { "address": "0x0B", "bit_range": [0, 7], "encoding": "linear", "valid_range_v": [-15.5, -5.5] } } },
+  { "pmic_id": "RT6914", "manufacturer": "Richtek", "model": "RT6914", "i2c_address": "0x20", "id_register": { "present": false }, "registers": { "vgh": { "address": "0x08", "bit_range": [0, 7], "encoding": "linear", "valid_range_v": [17.0, 40.0] }, "vgl": { "address": "0x0B", "bit_range": [0, 7], "encoding": "linear", "valid_range_v": [-15.5, -5.5] } } },
+  { "pmic_id": "C5567S", "manufacturer": "Generic", "model": "C5567S", "i2c_address": "0x20", "id_register": { "present": false }, "registers": { "vgh": { "address": "0x08", "bit_range": [0, 7], "encoding": "linear", "valid_range_v": [17.0, 40.0] }, "vgl": { "address": "0x0B", "bit_range": [0, 7], "encoding": "linear", "valid_range_v": [-15.5, -5.5] } } },
+  { "pmic_id": "IML8973", "manufacturer": "iML", "model": "IML8973", "i2c_address": "0x20", "id_register": { "present": false }, "registers": { "vgh": { "address": "0x08", "bit_range": [0, 7], "encoding": "linear", "valid_range_v": [17.0, 40.0] }, "vgl": { "address": "0x0B", "bit_range": [0, 7], "encoding": "linear", "valid_range_v": [-15.5, -5.5] } } },
+  { "pmic_id": "81110", "manufacturer": "Generic", "model": "81110", "i2c_address": "0x20", "id_register": { "present": false }, "registers": { "vgh": { "address": "0x08", "bit_range": [0, 7], "encoding": "linear", "valid_range_v": [17.0, 40.0] }, "vgl": { "address": "0x0B", "bit_range": [0, 7], "encoding": "linear", "valid_range_v": [-15.5, -5.5] } } },
+  { "pmic_id": "LP6288", "manufacturer": "Leadtrend", "model": "LP6288", "i2c_address": "0x20", "id_register": { "present": false }, "registers": { "vgh": { "address": "0x08", "bit_range": [0, 7], "encoding": "linear", "valid_range_v": [17.0, 40.0] }, "vgl": { "address": "0x0B", "bit_range": [0, 7], "encoding": "linear", "valid_range_v": [-15.5, -5.5] } } },
+  { "pmic_id": "CM508", "manufacturer": "Generic", "model": "CM508", "i2c_address": "0x20", "id_register": { "present": false }, "registers": { "vgh": { "address": "0x08", "bit_range": [0, 7], "encoding": "linear", "valid_range_v": [17.0, 40.0] }, "vgl": { "address": "0x0B", "bit_range": [0, 7], "encoding": "linear", "valid_range_v": [-15.5, -5.5] } } },
+  { "pmic_id": "TPS65178", "manufacturer": "TI", "model": "TPS65178", "i2c_address": "0x20", "id_register": { "present": false }, "registers": { "vgh": { "address": "0x05", "bit_range": [0, 7], "encoding": "linear", "valid_range_v": [17.0, 40.0] }, "vgl": { "address": "0x06", "bit_range": [0, 7], "encoding": "linear", "valid_range_v": [-15.5, -5.5] } } },
+  { "pmic_id": "RT6903A", "manufacturer": "Richtek", "model": "RT6903A", "i2c_address": "0x20", "id_register": { "present": false }, "registers": { "vgh": { "address": "0x05", "bit_range": [0, 7], "encoding": "linear", "valid_range_v": [17.0, 40.0] }, "vgl": { "address": "0x06", "bit_range": [0, 7], "encoding": "linear", "valid_range_v": [-15.5, -5.5] } } },
+  { "pmic_id": "RT6943", "manufacturer": "Richtek", "model": "RT6943", "i2c_address": "0x70", "id_register": { "present": false }, "registers": { "vgh": { "address": "0x13", "bit_range": [0, 7], "encoding": "linear", "valid_range_v": [17.0, 40.0] }, "vgl": { "address": "0x15", "bit_range": [0, 7], "encoding": "linear", "valid_range_v": [-15.5, -5.5] } } },
+  { "pmic_id": "G2510", "manufacturer": "Generic", "model": "G2510", "i2c_address": "0x70", "id_register": { "present": false }, "registers": { "vgh": { "address": "0x13", "bit_range": [0, 7], "encoding": "linear", "valid_range_v": [17.0, 40.0] }, "vgl": { "address": "0x15", "bit_range": [0, 7], "encoding": "linear", "valid_range_v": [-15.5, -5.5] } } },
+  { "pmic_id": "P303-31", "manufacturer": "Generic", "model": "P303-31", "i2c_address": "0x70", "id_register": { "present": false }, "registers": { "vgh": { "address": "0x13", "bit_range": [0, 7], "encoding": "linear", "valid_range_v": [17.0, 40.0] }, "vgl": { "address": "0x15", "bit_range": [0, 7], "encoding": "linear", "valid_range_v": [-15.5, -5.5] } } },
+  { "pmic_id": "P303-2V", "manufacturer": "Generic", "model": "P303-2V", "i2c_address": "0x70", "id_register": { "present": false }, "registers": { "vgh": { "address": "0x13", "bit_range": [0, 7], "encoding": "linear", "valid_range_v": [17.0, 40.0] }, "vgl": { "address": "0x15", "bit_range": [0, 7], "encoding": "linear", "valid_range_v": [-15.5, -5.5] } } },
+  { "pmic_id": "P303-19", "manufacturer": "Generic", "model": "P303-19", "i2c_address": "0x70", "id_register": { "present": false }, "registers": { "vgh": { "address": "0x13", "bit_range": [0, 7], "encoding": "linear", "valid_range_v": [17.0, 40.0] }, "vgl": { "address": "0x15", "bit_range": [0, 7], "encoding": "linear", "valid_range_v": [-15.5, -5.5] } } },
+  { "pmic_id": "G2731", "manufacturer": "Generic", "model": "G2731", "i2c_address": "0x70", "id_register": { "present": false }, "registers": { "vgh": { "address": "0x13", "bit_range": [0, 7], "encoding": "linear", "valid_range_v": [17.0, 40.0] }, "vgl": { "address": "0x15", "bit_range": [0, 7], "encoding": "linear", "valid_range_v": [-15.5, -5.5] } } },
+  { "pmic_id": "SY7634", "manufacturer": "Silergy", "model": "SY7634", "i2c_address": "0x70", "id_register": { "present": false }, "registers": { "vgh": { "address": "0x13", "bit_range": [0, 7], "encoding": "linear", "valid_range_v": [17.0, 40.0] }, "vgl": { "address": "0x15", "bit_range": [0, 7], "encoding": "linear", "valid_range_v": [-15.5, -5.5] } } },
+  { "pmic_id": "2510S", "manufacturer": "Generic", "model": "2510S", "i2c_address": "0x70", "id_register": { "present": false }, "registers": { "vgh": { "address": "0x13", "bit_range": [0, 7], "encoding": "linear", "valid_range_v": [17.0, 40.0] }, "vgl": { "address": "0x15", "bit_range": [0, 7], "encoding": "linear", "valid_range_v": [-15.5, -5.5] } } },
+  { "pmic_id": "P303-11", "manufacturer": "Generic", "model": "P303-11", "i2c_address": "0x70", "id_register": { "present": false }, "registers": { "vgh": { "address": "0x13", "bit_range": [0, 7], "encoding": "linear", "valid_range_v": [17.0, 40.0] }, "vgl": { "address": "0x15", "bit_range": [0, 7], "encoding": "linear", "valid_range_v": [-15.5, -5.5] } } },
+  { "pmic_id": "P303-21", "manufacturer": "Generic", "model": "P303-21", "i2c_address": "0x70", "id_register": { "present": false }, "registers": { "vgh": { "address": "0x13", "bit_range": [0, 7], "encoding": "linear", "valid_range_v": [17.0, 40.0] }, "vgl": { "address": "0x15", "bit_range": [0, 7], "encoding": "linear", "valid_range_v": [-15.5, -5.5] } } },
+  { "pmic_id": "RT6923", "manufacturer": "Richtek", "model": "RT6923", "i2c_address": "0x20", "id_register": { "present": false }, "registers": { "vgh": { "address": "0x03", "bit_range": [0, 7], "encoding": "linear", "valid_range_v": [17.0, 40.0] }, "vgl": { "address": "0x04", "bit_range": [0, 7], "encoding": "linear", "valid_range_v": [-15.5, -5.5] } } },
+  { "pmic_id": "SM4080", "manufacturer": "Silicon Mitus", "model": "SM4080", "i2c_address": "0x20", "id_register": { "present": false }, "registers": { "vgh": { "address": "0x04", "bit_range": [0, 7], "encoding": "linear", "valid_range_v": [17.0, 40.0] }, "vgl": { "address": "0x06", "bit_range": [0, 7], "encoding": "linear", "valid_range_v": [-15.5, -5.5] } } },
+  { "pmic_id": "SW50222", "manufacturer": "Generic", "model": "SW50222", "i2c_address": "0x20", "id_register": { "present": false }, "registers": { "vgh": { "address": "0x04", "bit_range": [0, 7], "encoding": "linear", "valid_range_v": [17.0, 40.0] }, "vgl": { "address": "0x06", "bit_range": [0, 7], "encoding": "linear", "valid_range_v": [-15.5, -5.5] } } },
+  { "pmic_id": "LEMP20", "manufacturer": "Generic", "model": "LEMP20", "i2c_address": "0x20", "id_register": { "present": false }, "registers": { "vgh": { "address": "0x04", "bit_range": [0, 7], "encoding": "linear", "valid_range_v": [17.0, 40.0] }, "vgl": { "address": "0x06", "bit_range": [0, 7], "encoding": "linear", "valid_range_v": [-15.5, -5.5] } } },
+  { "pmic_id": "LEMP21", "manufacturer": "Generic", "model": "LEMP21", "i2c_address": "0x20", "id_register": { "present": false }, "registers": { "vgh": { "address": "0x04", "bit_range": [0, 7], "encoding": "linear", "valid_range_v": [17.0, 40.0] }, "vgl": { "address": "0x06", "bit_range": [0, 7], "encoding": "linear", "valid_range_v": [-15.5, -5.5] } } },
+  { "pmic_id": "SW50B3A", "manufacturer": "Generic", "model": "SW50B3A", "i2c_address": "0x20", "id_register": { "present": false }, "registers": { "vgh": { "address": "0x05", "bit_range": [0, 7], "encoding": "linear", "valid_range_v": [17.0, 40.0] }, "vgl": { "address": "0x06", "bit_range": [0, 7], "encoding": "linear", "valid_range_v": [-15.5, -5.5] } } },
+  { "pmic_id": "SW5243A", "manufacturer": "Generic", "model": "SW5243A", "i2c_address": "0x20", "id_register": { "present": false }, "registers": { "vgh": { "address": "0x05", "bit_range": [0, 7], "encoding": "linear", "valid_range_v": [17.0, 40.0] }, "vgl": { "address": "0x06", "bit_range": [0, 7], "encoding": "linear", "valid_range_v": [-15.5, -5.5] } } },
+  { "pmic_id": "CS603", "manufacturer": "Generic", "model": "CS603", "i2c_address": "0x36", "id_register": { "present": false }, "registers": { "vgh": { "address": "0x0C", "bit_range": [0, 7], "encoding": "linear", "valid_range_v": [17.0, 40.0] }, "vgl": { "address": "0x0D", "bit_range": [0, 7], "encoding": "linear", "valid_range_v": [-15.5, -5.5] } } },
+  { "pmic_id": "RT6950", "manufacturer": "Richtek", "model": "RT6950", "i2c_address": "0x20", "id_register": { "present": false }, "registers": { "vgh": { "address": "0x04", "bit_range": [0, 7], "encoding": "linear", "valid_range_v": [17.0, 40.0] }, "vgl": { "address": "0x05", "bit_range": [0, 7], "encoding": "linear", "valid_range_v": [-15.5, -5.5] }, "vgl2": { "address": "0x06", "bit_range": [0, 7], "encoding": "linear", "valid_range_v": [-15.5, -5.5] } } },
+  { "pmic_id": "SW50212", "manufacturer": "Generic", "model": "SW50212", "i2c_address": "0x20", "id_register": { "present": false }, "registers": { "vgh": { "address": "0x04", "bit_range": [0, 7], "encoding": "linear", "valid_range_v": [17.0, 40.0] }, "vgl": { "address": "0x05", "bit_range": [0, 7], "encoding": "linear", "valid_range_v": [-15.5, -5.5] }, "vgl2": { "address": "0x06", "bit_range": [0, 7], "encoding": "linear", "valid_range_v": [-15.5, -5.5] } } },
+  { "pmic_id": "SM4085", "manufacturer": "Silicon Mitus", "model": "SM4085", "i2c_address": "0x20", "id_register": { "present": false }, "registers": { "vgh": { "address": "0x04", "bit_range": [0, 7], "encoding": "linear", "valid_range_v": [17.0, 40.0] }, "vgl": { "address": "0x05", "bit_range": [0, 7], "encoding": "linear", "valid_range_v": [-15.5, -5.5] }, "vgl2": { "address": "0x06", "bit_range": [0, 7], "encoding": "linear", "valid_range_v": [-15.5, -5.5] } } }
+]

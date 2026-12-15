@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:background="@color/busher_black_pure" android:padding="16.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <TextView android:textSize="17.0sp" android:textStyle="bold" android:textColor="@color/busher_yellow" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="4K DIVISION REPAIR GUIDE" android:fontFamily="monospace" />
+        <TextView android:textSize="13.0sp" android:textColor="@color/text_white" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" android:text="This advanced tool solves 'Double Image' or 'Split Screen' errors by patching critical configurations in the T-CON's SPI Flash memory.\n\n🛡️ HARDWARE SECURITY:\nThe system includes a validation engine that blocks writing if the chip or profile is not 100% compatible.\n\n⚡ ONE-CLICK REPAIR:\n1. Connect the CH341A to the panel's SPI Flash.\n2. Use 'ONE-CLICK REPAIR'. The system will automatically execute:\n   • Forensic Stream Reading.\n   • Emergency Backup in RAM.\n   • Certified Patch Injection.\n   • Data Writing and Verification.\n\n📝 EXTERNAL FILE EDITING:\n• 'LOAD BIN': Imports files read with other programmers.\n• 'CONVERT BIN': Applies the repair algorithm to the buffer.\n• 'EXPORT BIN': Saves the final fix in the /Downloads folder." android:fontFamily="monospace" />
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,812 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="Black">black</string>
+    <string name="Blue">blue</string>
+    <string name="Brown">brown</string>
+    <string name="Cancel">Cancel</string>
+    <string name="E24">E24=</string>
+    <string name="E96">E96=</string>
+    <string name="EXCEPTION_FILE_CANNOT_BE_OPENED">File %s cannot be opened!</string>
+    <string name="EXCEPTION_FILE_DOES_NOT_EXIST">File %s does not exist!</string>
+    <string name="EXCEPTION_FILE_UNSUPPORTED">Unsupported file encoding!</string>
+    <string name="EXCEPTION_NATIVE_CANNOT_CONNECT">Failed to connect.</string>
+    <string name="EXCEPTION_NATIVE_CANNOT_CREATE_FILE">Failed to create file.</string>
+    <string name="EXCEPTION_NATIVE_CANNOT_CREATE_SOCKET">System refused communication with driver.</string>
+    <string name="EXCEPTION_NATIVE_CANNOT_OPEN_FILE">Provided file cannot be open!</string>
+    <string name="EXCEPTION_NATIVE_CANNOT_PLAYBACK_FILE">Cannot playback file!</string>
+    <string name="EXCEPTION_NATIVE_CANNOT_RESOLVE_HOSTNAME">Cannot resolve host.</string>
+    <string name="EXCEPTION_NATIVE_DISCONNECTED">Disconnected unexpectedly.</string>
+    <string name="EXCEPTION_NATIVE_FAILED_TO_SEND_COMMAND">Failed to send command.</string>
+    <string name="EXCEPTION_NATIVE_FILE_IO">Cannot read from file! File has become unavailable!</string>
+    <string name="EXCEPTION_NATIVE_RECORDING_KEY_NEEDED">You will need the Pro Key in order to record audio!</string>
+    <string name="EXCEPTION_NATIVE_SPECTRUM_LICENSE">Your spectrum trial has finished for this session. You need the Pro Key in order to continue to use the spectrum display.</string>
+    <string name="EXCEPTION_NATIVE_SPECTRUM_NEEDS_KEY">Your spectrum trial has finished for this session. You need the Pro Key in order to continue to use the spectrum display.</string>
+    <string name="EXCEPTION_NATIVE_WRITING_TO_FILE_FAILED">Failed writing to file.</string>
+    <string name="EXCEPTION_RADIO_ALREADY_RUNNING">The radio is already running!</string>
+    <string name="EXCEPTION_UNSUPPORTED_SAMPLING_RATE">Unsupported sampling rate %s!</string>
+    <string name="EXCEPTION_UNSUPPPORTED_FREQUENCY">Tuning to the desired frequency is not supported in the current mode.</string>
+    <string name="Gold">gold</string>
+    <string name="Gray">gray</string>
+    <string name="Green">green</string>
+    <string name="Next">Next</string>
+    <string name="Orange">orange</string>
+    <string name="RBDS_PTY_ADLT_HIT">Adult Hits</string>
+    <string name="RBDS_PTY_CLASSICL">Classical Music</string>
+    <string name="RBDS_PTY_COLLEGE">College</string>
+    <string name="RBDS_PTY_EMERGENCY">Emergency</string>
+    <string name="RBDS_PTY_LANGUAGE">Foreign Language</string>
+    <string name="RBDS_PTY_NOSTALGA">Nostalgia</string>
+    <string name="RBDS_PTY_PERSNLTY">Personality</string>
+    <string name="RBDS_PTY_PUBLIC">Public</string>
+    <string name="RBDS_PTY_REL_MUSC">Religious Music</string>
+    <string name="RBDS_PTY_REL_TALK">Religious Talk</string>
+    <string name="RBDS_PTY_ROCK">Rock</string>
+    <string name="RBDS_PTY_R_AND_B">Rhythm and Blues</string>
+    <string name="RBDS_PTY_SOFT">Soft</string>
+    <string name="RBDS_PTY_SOFT_RANDB">Soft Rhythm and Blues</string>
+    <string name="RBDS_PTY_SOFT_RCK">Soft Rock</string>
+    <string name="RBDS_PTY_SPORTS">Sports</string>
+    <string name="RBDS_PTY_TALK">Talk</string>
+    <string name="RBDS_PTY_TOP_40">Top 40</string>
+    <string name="RBDS_PTY_UNASSIGNED">Unassigned</string>
+    <string name="RDS_Dialog_demo_text">Your Advanced RDS trial has expired. You need the Pro Key in order to continue to use this feature.</string>
+    <string name="RDS_Dialog_demo_title">Advanced RDS - Trial (%ds remaining)</string>
+    <string name="RDS_Dialog_title">Advanced RDS</string>
+    <string name="RDS_GROUP_APPLICATION_ID_FOR_ODA_ONLY">Applications Identification for ODA only</string>
+    <string name="RDS_GROUP_BASIC_TUNING_AND_SWITCHING">Basic tuning and switching information only</string>
+    <string name="RDS_GROUP_CLOCK_TIME_AND_DATE_ONLY">Clock-time and date only</string>
+    <string name="RDS_GROUP_EMERGENCY_OR_ODA">Emergency Warning System or ODA</string>
+    <string name="RDS_GROUP_ENHANCED_RADIO_PAGING_OR_ODA">Enhanced Radio Paging or ODA</string>
+    <string name="RDS_GROUP_EON_ONLY">Enhanced Other Networks information only</string>
+    <string name="RDS_GROUP_FAST_SWITCHING_INFO_ONLY">Fast switching information only</string>
+    <string name="RDS_GROUP_IN_HOUSE_APPLICATIONS_OR_ODA">In House applications or ODA</string>
+    <string name="RDS_GROUP_ODA_APPLICATIONS">Open Data Applications</string>
+    <string name="RDS_GROUP_OPEN_DATA_APPLICATIONS">Open Data Applications</string>
+    <string name="RDS_GROUP_PROGRAMME_ITEM_NUMBER">Programme Item Number</string>
+    <string name="RDS_GROUP_PROGRAMME_ITEM_NUMBER_AND_SLOW_LABELLING_CODES">Programme Item Number and slow labelling codes only</string>
+    <string name="RDS_GROUP_PROGRAM_TYPE">Programme Type Name</string>
+    <string name="RDS_GROUP_RADIO_PAGING_OR_ODA">Radio Paging or ODA</string>
+    <string name="RDS_GROUP_RADIO_TEXT_ONLY">RadioText only</string>
+    <string name="RDS_GROUP_RBDS_ONLY">Defined in RBDS only</string>
+    <string name="RDS_GROUP_TMC_OR_ODA">Traffic Message Channel or ODA</string>
+    <string name="RDS_GROUP_TRANSPARENT_DATA_CHANNEL">Transparent Data Channels (32 channels) or ODA</string>
+    <string name="RDS_PTY_AFFAIRS">Current Affairs</string>
+    <string name="RDS_PTY_ALARM">Alarm - Alarm !</string>
+    <string name="RDS_PTY_CHILDREN">Children’s programmes</string>
+    <string name="RDS_PTY_CLASSICS">Serious Classical Music</string>
+    <string name="RDS_PTY_COUNTRY">Country Music</string>
+    <string name="RDS_PTY_CULTURE">Culture</string>
+    <string name="RDS_PTY_DOCUMENT">Documentary</string>
+    <string name="RDS_PTY_DRAMA">Drama</string>
+    <string name="RDS_PTY_EASY_M">Easy Listening Music</string>
+    <string name="RDS_PTY_EDUCATE">Education</string>
+    <string name="RDS_PTY_FINANCE">Finance</string>
+    <string name="RDS_PTY_FOLK_M">Folk Music</string>
+    <string name="RDS_PTY_INFO">Information</string>
+    <string name="RDS_PTY_JAZZ">Jazz Music</string>
+    <string name="RDS_PTY_LEISURE">Leisure &amp; Hobby</string>
+    <string name="RDS_PTY_LIGHT_M">Light Classical Music</string>
+    <string name="RDS_PTY_NATION_M">National Music</string>
+    <string name="RDS_PTY_NEWS">News</string>
+    <string name="RDS_PTY_NONE">No programme type or undefined</string>
+    <string name="RDS_PTY_OLDIES">Oldies Music</string>
+    <string name="RDS_PTY_OTHER_M">Other Music</string>
+    <string name="RDS_PTY_PHONE_IN">Phone In</string>
+    <string name="RDS_PTY_POP_M">Pop Music</string>
+    <string name="RDS_PTY_RELIGION">Religion</string>
+    <string name="RDS_PTY_ROCK_M">Rock Music</string>
+    <string name="RDS_PTY_SCIENCE">Science</string>
+    <string name="RDS_PTY_SOCIAL">Social Affairs</string>
+    <string name="RDS_PTY_SPORT">Sport</string>
+    <string name="RDS_PTY_TEST">Alarm Test</string>
+    <string name="RDS_PTY_TRAVEL">Travel &amp; Touring</string>
+    <string name="RDS_PTY_VARIED">Varied Speech</string>
+    <string name="RDS_PTY_WEATHER">Weather &amp; Meteorology</string>
+    <string name="Red">red</string>
+    <string name="SMD_Resistor">SMD Resistor</string>
+    <string name="Silver">silver</string>
+    <string name="Violet">violet</string>
+    <string name="White">white</string>
+    <string name="Yellow">yellow</string>
+    <string name="_0">0</string>
+    <string name="_001">0.01</string>
+    <string name="_005">±0.05</string>
+    <string name="_01">±0.1</string>
+    <string name="_011">0.1</string>
+    <string name="_025">±0.25</string>
+    <string name="_05">±0.5</string>
+    <string name="_1">1</string>
+    <string name="_10">10</string>
+    <string name="_100">100</string>
+    <string name="_1000">1000</string>
+    <string name="_10_0">±10</string>
+    <string name="_10_p">10%</string>
+    <string name="_15">15</string>
+    <string name="_1_0">±1</string>
+    <string name="_2">2</string>
+    <string name="_20">20%</string>
+    <string name="_20_">±20</string>
+    <string name="_25">25</string>
+    <string name="_2_0">±2</string>
+    <string name="_3">3</string>
+    <string name="_4">4</string>
+    <string name="_5">5</string>
+    <string name="_50">50</string>
+    <string name="_5_0">±5</string>
+    <string name="_5_p">5%</string>
+    <string name="_6">6</string>
+    <string name="_7">7</string>
+    <string name="_8">8</string>
+    <string name="_9">9</string>
+    <string name="__res_0x7f0e000f" />
+    <string name="abc_action_bar_up_description">Navigate up</string>
+    <string name="abc_action_mode_done">Done</string>
+    <string name="abc_capital_off">OFF</string>
+    <string name="abc_capital_on">ON</string>
+    <string name="abc_menu_alt_shortcut_label">Alt+</string>
+    <string name="abc_menu_ctrl_shortcut_label">Ctrl+</string>
+    <string name="abc_menu_delete_shortcut_label">delete</string>
+    <string name="abc_menu_enter_shortcut_label">enter</string>
+    <string name="abc_menu_function_shortcut_label">Function+</string>
+    <string name="abc_menu_meta_shortcut_label">Meta+</string>
+    <string name="abc_menu_shift_shortcut_label">Shift+</string>
+    <string name="abc_menu_space_shortcut_label">space</string>
+    <string name="abc_menu_sym_shortcut_label">Sym+</string>
+    <string name="abc_prepend_shortcut_label">Menu+</string>
+    <string name="abc_search_hint">Search…</string>
+    <string name="abc_searchview_description_clear">Clear query</string>
+    <string name="abc_searchview_description_search">Search</string>
+    <string name="abc_searchview_description_submit">Submit query</string>
+    <string name="abc_searchview_description_voice">Voice search</string>
+    <string name="abc_toolbar_collapse_description">Collapse</string>
+    <string name="about_btn">Help</string>
+    <string name="accessibility_filter_width">Filter width %s</string>
+    <string name="accessible_modulation_button">Change radio demodulation</string>
+    <string name="accessible_onoff_button">Switch radio ON or OFF</string>
+    <string name="actions_rename">Rename %s</string>
+    <string name="and">and</string>
+    <string name="androidx_startup">androidx.startup</string>
+    <string name="app_name">KALI TV</string>
+    <string name="app_store_moved">SDR Touch has been moved to a different app store. We highly recommend re-downloading SDR Touch in order to continue receiving updates. Do you want to download SDR Touch from its new location now?</string>
+    <string name="args_hint">sdr_tcp command line arguments</string>
+    <string name="bindiff_desc">Comparación forense de archivos binarios</string>
+    <string name="bindiff_title">BINDIFF V3.0</string>
+    <string name="btn_advancedrds">RDS</string>
+    <string name="btn_analyze">ANALIZAR</string>
+    <string name="btn_auto_rotate_on">AUTO-ROTACIÓN ON</string>
+    <string name="btn_auto_system">SISTEMA AUTOMÁTICO</string>
+    <string name="btn_clear_buffer">LIMPIAR BUFFER</string>
+    <string name="btn_clear_console">LIMPIAR CONSOLA</string>
+    <string name="btn_clear_log">LIMPIAR LOG</string>
+    <string name="btn_clear_terminal">LIMPIAR TERMINAL</string>
+    <string name="btn_close">CERRAR</string>
+    <string name="btn_connect">CONECTAR</string>
+    <string name="btn_connect_adb">CONECTAR ADB</string>
+    <string name="btn_convert_bin">CONVERTIR BIN</string>
+    <string name="btn_detect_spi">DETECTAR SPI</string>
+    <string name="btn_disconnect">DESCONECTAR</string>
+    <string name="btn_erase_chip">BORRAR CHIP</string>
+    <string name="btn_export_bin">EXPORTAR BIN EDITADO</string>
+    <string name="btn_full_access">[ FULL ACCESS ]</string>
+    <string name="btn_gains">Gains</string>
+    <string name="btn_install_apk">INSTALAR APK EXTERNO (.apk)</string>
+    <string name="btn_load_bin">CARGAR BIN</string>
+    <string name="btn_load_bin_a">CARGAR BINARIO A</string>
+    <string name="btn_load_bin_b">CARGAR BINARIO B</string>
+    <string name="btn_manual_system">SISTEMA MANUAL</string>
+    <string name="btn_mode_25xx_93xx">25XX SPI / 93XX MICROWIRE</string>
+    <string name="btn_new_diff">NUEVA COMPARACIÓN</string>
+    <string name="btn_nothanks">No, thanks</string>
+    <string name="btn_off">OFF</string>
+    <string name="btn_offset">Offset</string>
+    <string name="btn_ok">OK</string>
+    <string name="btn_one_click_repair">REPARAR EN UN CLIC (4K / DOBLE)</string>
+    <string name="btn_open_file">ABRIR ARCHIVO</string>
+    <string name="btn_prefs">Prefs</string>
+    <string name="btn_purch">Get Key</string>
+    <string name="btn_radar">RADAR</string>
+    <string name="btn_read_chip">READ CHIP</string>
+    <string name="btn_read_pmic">LEER PMIC</string>
+    <string name="btn_refresh">REFRESH</string>
+    <string name="btn_restore">RESTAURAR</string>
+    <string name="btn_restore_original">RESTAURAR ORIGINAL</string>
+    <string name="btn_save">GUARDAR</string>
+    <string name="btn_save_bin">GUARDAR BIN</string>
+    <string name="btn_send">ENVIAR</string>
+    <string name="btn_sop">INSTRUCCIONES DE USO (SOP)</string>
+    <string name="btn_start">START</string>
+    <string name="btn_start_diff">INICIAR COMPARACIÓN</string>
+    <string name="btn_stop">STOP</string>
+    <string name="btn_understood">ENTENDIDO</string>
+    <string name="btn_verify">VERIFICAR</string>
+    <string name="btn_write">ESCRIBIR</string>
+    <string name="btn_write_chip">WRITE CHIP</string>
+    <string name="btn_write_fix">ESCRIBIR FIX</string>
+    <string name="btn_write_pmic">GRABAR PMIC</string>
+    <string name="capacitors">capacitors</string>
+    <string name="category_actions_add">+ Add new category</string>
+    <string name="category_actions_add_title">Enter category name</string>
+    <string name="category_actions_change_title">Change displayed category</string>
+    <string name="category_actions_default_name">New Cat</string>
+    <string name="category_actions_delete">- Delete %s</string>
+    <string name="category_actions_delete_confirm">Are you sure you want to delete category %s?</string>
+    <string name="category_actions_export_all">Export all</string>
+    <string name="category_actions_import_all">Import all</string>
+    <string name="category_file_cannot_be_imported">Preset file cannot be imported.</string>
+    <string name="category_file_cannot_be_imported_old_version">The file was created with newer version of SDR Touch and cannot be imported. Please update SDR Touch to the newest version in order to import the presets!</string>
+    <string name="category_file_cannot_parse_preset">"Cannot parse preset '%s'"</string>
+    <string name="category_file_partially_imported">Preset file was only partially imported.</string>
+    <string name="ch_down">CH -</string>
+    <string name="ch_up">CH +</string>
+    <string name="character_counter_content_description">Characters entered %1$d of %2$d</string>
+    <string name="character_counter_overflowed_content_description">Character limit exceeded %1$d of %2$d</string>
+    <string name="character_counter_pattern">%1$d/%2$d</string>
+    <string name="check_1">3 line</string>
+    <string name="check_2">4 line</string>
+    <string name="check_3">5 line</string>
+    <string name="check_4">6 line</string>
+    <string name="choose_device">Device Chooser</string>
+    <string name="clear">CLEAR</string>
+    <string name="clear_text_end_icon_content_description">Clear text</string>
+    <string name="common_KB">KB</string>
+    <string name="common_MB">MB</string>
+    <string name="common_disabled">Disabled (default)</string>
+    <string name="common_google_play_services_enable_button">Enable</string>
+    <string name="common_google_play_services_enable_text">"%1$s won't work unless you enable Google Play services."</string>
+    <string name="common_google_play_services_enable_title">Enable Google Play services</string>
+    <string name="common_google_play_services_install_button">Install</string>
+    <string name="common_google_play_services_install_text">"%1$s won't run without Google Play services, which are missing from your device."</string>
+    <string name="common_google_play_services_install_title">Get Google Play services</string>
+    <string name="common_google_play_services_notification_channel_name">Google Play services availability</string>
+    <string name="common_google_play_services_notification_ticker">Google Play services error</string>
+    <string name="common_google_play_services_unknown_issue">%1$s is having trouble with Google Play services. Please try again.</string>
+    <string name="common_google_play_services_unsupported_text">"%1$s won't run without Google Play services, which are not supported by your device."</string>
+    <string name="common_google_play_services_update_button">Update</string>
+    <string name="common_google_play_services_update_text">"%1$s won't run unless you update Google Play services."</string>
+    <string name="common_google_play_services_update_title">Update Google Play services</string>
+    <string name="common_google_play_services_updating_text">"%1$s won't run without Google Play services, which are currently updating."</string>
+    <string name="common_google_play_services_wear_update_text">New version of Google Play services needed. It will update itself shortly.</string>
+    <string name="common_hz">Hz</string>
+    <string name="common_khz">KHz</string>
+    <string name="common_mhz">MHz</string>
+    <string name="common_open_on_phone">Open on phone</string>
+    <string name="common_saved">Saved %s</string>
+    <string name="common_seconds">%d s</string>
+    <string name="connecting_terramaster_server">Conectando al servidor TerraMaster...</string>
+    <string name="copied_to_clip">Copied to clipboard</string>
+    <string name="copy">Copy</string>
+    <string name="database_desc">ISP · Pinouts PMIC · Códigos de Servicio</string>
+    <string name="database_title">BASE DE DATOS</string>
+    <string name="default_args">-a 0.0.0.0 -p 1234</string>
+    <string name="default_category_name">Category</string>
+    <string name="default_error_message">Invalid input</string>
+    <string name="default_popup_window_title">Pop-Up Window</string>
+    <string name="division_repair_desc">Reparación de fallas de imagen dividida</string>
+    <string name="division_repair_title">4K DIVISION REPAIR</string>
+    <string name="dlg_jump_to_freq_title">Jump to frequency</string>
+    <string name="dlg_modulation_option_am">Amplitude Modulation (AM)</string>
+    <string name="dlg_modulation_option_cw">Continuous Wave (CW)</string>
+    <string name="dlg_modulation_option_lsb">Lower Sideband (LSB)</string>
+    <string name="dlg_modulation_option_nfm">Narrowband FM (NFM)</string>
+    <string name="dlg_modulation_option_usb">Upper Sideband (USB)</string>
+    <string name="dlg_modulation_option_wfm">Broadcast FM</string>
+    <string name="dlg_modulation_title">Signal type</string>
+    <string name="dlg_open_baseband_no_explorer_msg">No file explorer app is installed. Please install a file explorer so you can playback local files.</string>
+    <string name="dlg_open_baseband_no_explorer_title">No explorer</string>
+    <string name="dlg_open_baseband_title">Select a baseband recording</string>
+    <string name="dlg_open_option_file">Local file</string>
+    <string name="dlg_open_option_remote">Networked RTL TCP</string>
+    <string name="dlg_open_remote_msg">You can connect to a remote rtl_tcp by entering the address and port of the machine running the server</string>
+    <string name="dlg_open_title">Chose what to open</string>
+    <string name="dlg_set_offset_title">Set upconverter offset</string>
+    <string name="dontkillmyapp_info">&lt;p>The driver app has crashed unexpectedly. It is likely that the battery saving settings on your Android device are preventing the driver app from running.&lt;/p> &lt;p>Please consider disabling all battery saving features for both the driver app and SDR Touch by manually adjusting the battery saving settings of your Android device. More information on how to change battery saving settings for your device can be found online by visiting &lt;a href=https://dontkillmyapp.com/?app=Rtl-sdr%20driver>https://dontkillmyapp.com/&lt;/a>.&lt;/p></string>
+    <string name="down">▼</string>
+    <string name="downloads_full_unlimited">[ Modo: FULL UNLIMITED ]</string>
+    <string name="downloads_header_title">[ CENTRO DE DESCARGAS ]</string>
+    <string name="downloads_today_format">[ Descargas hoy: %1$d/%2$d ]</string>
+    <string name="driver_msg">SDR Touch now requires installing an external driver in order to work with devices over USB. Download a driver from Google Play?</string>
+    <string name="driver_not_found">Driver not found</string>
+    <string name="emmc_btn_erase_anyway">BORRAR DE TODOS MODOS</string>
+    <string name="emmc_bus_speed">BUS SPEED</string>
+    <string name="emmc_check_device">CHECK DEVICE</string>
+    <string name="emmc_energy_warning_body">Energizar la placa antes de dar en CHECK DEVICE para asegurar la detección de la memoria.</string>
+    <string name="emmc_energy_warning_title">⚠️ AVISO DE ENERGÍA</string>
+    <string name="emmc_erase_confirm_body">Esta acción realizará un BORRADO TOTAL del USER AREA.</string>
+    <string name="emmc_erase_confirm_title">¿ESTÁ SEGURO DE BORRAR?</string>
+    <string name="emmc_flashing_percent">FLASHING: %1$d%%</string>
+    <string name="emmc_full_access">FULL ACCESS</string>
+    <string name="emmc_guide_step1">1. Conecte CLK, CMD, D0 y GND (Cables &lt;15cm).</string>
+    <string name="emmc_guide_step2">2. Alimente la eMMC (VCC/VCCQ 1.8V/3.3V).</string>
+    <string name="emmc_guide_step3">3. Pulse CHECK DEVICE para identificar.</string>
+    <string name="emmc_guide_step4">4. Use 400 kHz para mayor estabilidad.</string>
+    <string name="emmc_guide_title">GUÍA DE CONEXIÓN ISP</string>
+    <string name="emmc_isp_desc">Lectura y escritura de eMMC por ISP</string>
+    <string name="emmc_isp_title">PROGRAMADOR eMMC ISP</string>
+    <string name="emmc_note_diagnostic">• Úselo solo para diagnosticar fallas en sectores o limpieza total.</string>
+    <string name="emmc_note_no_erase">• NO es necesario borrar antes de grabar (la eMMC sobrescribe sola).</string>
+    <string name="emmc_note_slow">• El proceso por ISP es LENTO. ¡No pierda tiempo si solo va a grabar!</string>
+    <string name="emmc_note_technical">💡 NOTA TÉCNICA:</string>
+    <string name="emmc_smart_dump_active">1GB ACTIVE</string>
+    <string name="emmc_source_file">SOURCE FILE</string>
+    <string name="emmc_strategy_full_b">Uso obligatorio solo cuando vaya a SUSTITUIR el chip físico por uno nuevo. Realiza un clonado byte a byte de toda la partición de usuario.</string>
+    <string name="emmc_strategy_full_h">• MODO FULL ACCESS:</string>
+    <string name="emmc_strategy_smart_b">"Ideal para rescatar TVs en Bootloop o que no encienden. Lee solo el 'corazón' del sistema. Ahorra un 80% de tiempo. Si la TV arranca con esto, termine de actualizar por USB."</string>
+    <string name="emmc_strategy_smart_h">• MODO 1GB (Smart Dump):</string>
+    <string name="emmc_strategy_title">💡 ESTRATEGIA DE DUMP (1GB vs FULL):</string>
+    <string name="emmc_user_area">USER AREA</string>
+    <string name="enable_gui">Enable GUI</string>
+    <string name="error">Error</string>
+    <string name="error_icon_content_description">Error</string>
+    <string name="esp32_erasing">Limpiando memoria...</string>
+    <string name="esp32_firmware_origin">ORIGEN DEL FIRMWARE</string>
+    <string name="esp32_flasher_desc">Grabador de firmware para placas ESP32</string>
+    <string name="esp32_flasher_title">PROGRAMADOR ESP32</string>
+    <string name="esp32_handshake">Handshake...</string>
+    <string name="esp32_interface_usb">INTERFACE USB</string>
+    <string name="esp32_no_devices">No hay dispositivos</string>
+    <string name="esp32_processing">PROCESANDO...</string>
+    <string name="esp32_select_bin">Seleccione .bin</string>
+    <string name="esp32_select_device">SELECCIONAR DISPOSITIVO</string>
+    <string name="esp32_start_flash">INICIAR FLASHEO</string>
+    <string name="esp32_technical_console">Consola Técnica</string>
+    <string name="esp32_writing">Escribiendo...</string>
+    <string name="exception_CANNOT_CLOSE">Internal error: Cannot stop service</string>
+    <string name="exception_CANNOT_RESTART">Internal error: Cannot restart service</string>
+    <string name="exception_DEFAULT">Exception id %d</string>
+    <string name="exception_DRIVER_NEEDS_RESTARTING">Crash has left the driver in an inconsistent state. Please replug the device and try again.</string>
+    <string name="exception_FAILED_TO_OPEN_DEVICE">Device was found but cannot be open. This may indicate that your phone/tablet needs to be rooted. If it is rooted already, then make sure you have given SU permissions to the driver.</string>
+    <string name="exception_INVALID_FD">Invalid USB file descriptor passed via Java.</string>
+    <string name="exception_INVALID_FREQUENCY">The supplied value is not a valid frequency! Please, try again!</string>
+    <string name="exception_IP_EMPTY">IP cannot be empty!</string>
+    <string name="exception_LIBUSB_ERROR_ACCESS">Cannot access device</string>
+    <string name="exception_LIBUSB_GENERIC">libusb exception %s</string>
+    <string name="exception_NOT_ENOUGH_POWER">Your Android device does not provide enough power to the dongle. You must use an externally powered USB hub or an externally powered USB OTG cable.</string>
+    <string name="exception_NO_DEVICES">No compatible devices found (make sure your USB device is connected, properly powered and your phone/tablet supports USB host mode)</string>
+    <string name="exception_NO_OTG_SUPPORT">Cannot connect to device. Your phone or tablet does not support USB OTG or needs rooting.</string>
+    <string name="exception_OK">No exception :)</string>
+    <string name="exception_PERMISSION_DENIED">Cannot connect to device. Permission denied.</string>
+    <string name="exception_PORT_INVALID">Invalid port number!</string>
+    <string name="exception_SIGNAL_CAUGHT">Signal was caught!</string>
+    <string name="exception_UNKNOWN">Unknown error!</string>
+    <string name="exception_WRONG_ARGS">Wrong arguments were supplied! Please, check the rtl_tcp manual!</string>
+    <string name="exception_introduction">The following exception occurred:</string>
+    <string name="exit">Exit</string>
+    <string name="exposed_dropdown_menu_content_description">Show dropdown menu</string>
+    <string name="firmware_downloads_desc">Servidor TerraMaster NAS · Colección de Firmwares TV</string>
+    <string name="firmware_downloads_title">DESCARGAS DE FIRMWARE</string>
+    <string name="gcm_defaultSenderId">27302276993</string>
+    <string name="google_api_key">AIzaSyD7wpxURDIp6882ZhJnhVkSYejHFgluIio</string>
+    <string name="google_app_id">1:27302276993:android:460d4167a3a13500bc0280</string>
+    <string name="google_storage_bucket">kali-tv-c4f53.firebasestorage.app</string>
+    <string name="guide_db_item1">• EMMC ISP: Esquemas de alta resolución. Use dos dedos para hacer ZOOM.</string>
+    <string name="guide_db_item2">• PINOUT PMIC: Base de datos OFFLINE de pines SCL/SDA para PMICs.</string>
+    <string name="guide_db_item3">• SERVICIO: Códigos maestros para acceder al menú de servicio de TVs.</string>
+    <string name="guide_db_search">• BÚSQUEDA: El motor ignora puntos, guiones y espacios automáticamente.</string>
+    <string name="guide_db_title">GUÍA CENTRO DE DATOS</string>
+    <string name="guide_esp32_boot_body">• MODO BOOT: No es necesario presionar ningún botón en el ESP32, el sistema entra en modo flash automáticamente.</string>
+    <string name="guide_esp32_conn_body">• CONEXIÓN: Use un cable OTG de buena calidad para conectar el ESP32 a su móvil.</string>
+    <string name="guide_esp32_drivers_body">• DRIVERS: Soporta CH340, CP210X y FTDI integrados.</string>
+    <string name="guide_esp32_firm_body">• FIRMWARE: Puede cargar archivos .bin desde su almacenamiento interno.</string>
+    <string name="guide_esp32_sample_body">• MUESTRA: Se incluye un firmware precargado (SAMSUNG NU TU) listo para usar.</string>
+    <string name="guide_esp32_title">ESP32 DRIVER FLASHER</string>
+    <string name="guide_hdmi_b1">"• PIN 4 (GND) -> Pin 17 HDMI
+• PIN 5 (SDA) -> Pin 16 HDMI
+• PIN 6 (SCL) -> Pin 15 HDMI
+• PIN 8 (VCC) -> Pin 18 HDMI (3.3V / 5V)
+ (⚠️ Recomendado: 3.3V)"</string>
+    <string name="guide_hdmi_b2">"• LEER: Extrae la identidad del puerto.
+• REPARAR: Si el Checksum falla, la App lo recalcula automáticamente.
+• PLANTILLAS: Si el chip está vacío, inyecta una resolución estándar (720p/1080p/4K)."</string>
+    <string name="guide_hdmi_b3">"• Escanea todas las direcciones (0x01 a 0x7F).
+• Permite detectar si el microprocesador está trabajando (vida en el bus).
+• ⚠️ En caliente: NO conectes el Pin 8 (VCC)."</string>
+    <string name="guide_hdmi_h1">1. CONEXIÓN FÍSICA (Zócalo 24xx):</string>
+    <string name="guide_hdmi_h2">2. FUNCIONAMIENTO:</string>
+    <string name="guide_hdmi_h3">3. I2C RADAR (Diagnóstico de Vida):</string>
+    <string name="guide_hdmi_intro">"Para reparar puertos HDMI 'Sin Señal':"</string>
+    <string name="guide_hdmi_tip">💡 TIP: Usa un cable HDMI cortado para fabricar tu adaptador de rescate.</string>
+    <string name="guide_hdmi_title">GUÍA HDMI REPAIR</string>
+    <string name="guide_panel_b1">"• SDA -> VGA Pin 12
+• SCL -> VGA Pin 15
+• GND -> VGA Pin 5"</string>
+    <string name="guide_panel_b2">"• SDA -> Punto SDA o Pin 5 (24Cxx)
+• SCL -> Punto SCL o Pin 6 (24Cxx)
+• GND -> Pin 4 (24Cxx)"</string>
+    <string name="guide_panel_b3">"• PASO 1: Leer memoria (EEPROM o I2C) para cargar el buffer.
+• PASO 2: Pulsar icono Radar arriba a la derecha.
+• PASO 3: Vincular candidato detectado para configurar bits."</string>
+    <string name="guide_panel_b4">"• Mirror: Invierte imagen 180°.
+• VESA/JEIDA: Corrige colores negativos/solarizados.
+• Checksum: La app recalcula la integridad automáticamente."</string>
+    <string name="guide_panel_b5">"• PANELES DESCONOCIDOS: Use siempre el RADAR para identificar el ADN por simetría estructural.
+• SEGURO DE VIDA: Realice SIEMPRE un BACKUP (LEER + GUARDAR BIN) antes de parchar. Esto garantiza la recuperación total si el Checksum o la restauración fallan."</string>
+    <string name="guide_panel_h1">1. CONEXIÓN POR VGA (Sin abrir)</string>
+    <string name="guide_panel_h2">2. CONEXIÓN POR T-CON (Directo)</string>
+    <string name="guide_panel_h3">3. ESCANEO HEURÍSTICO (RADAR)</string>
+    <string name="guide_panel_h4">4. MÉTODOS DE PARCHE</string>
+    <string name="guide_panel_h5">5. SEGURIDAD Y RECOMENDACIONES</string>
+    <string name="guide_panel_note">⚠️ IMPORTANTE: Analizar siempre en frío (Buffer) antes de escribir al panel real.</string>
+    <string name="guide_panel_title">GUÍA TÉCNICA PANEL MASTER</string>
+    <string name="guide_vga_b1">"• VGA 12 (SDA) -> CH341A Pin 5
+• VGA 15 (SCL) -> CH341A Pin 6
+• VGA 5 (GND) -> CH341A Pin 4
+• Usar cables blindados de menos de 20cm."</string>
+    <string name="guide_vga_b2">Realice la conexion del Ch341A al puerto VGA de la tele mediante la conexion fisica mostrada en la tabla. La ventaja de esta funcion es hacer un Dump de la tele sin necesidad de abrir la tele para no perder la garantia.</string>
+    <string name="guide_vga_b3">"• MStar (MST) -> 0x49
+• Novatek (NTK) -> 0x6A
+• Realtek (RTK) -> 0x4A
+• Mediatek (MTK) -> 0x58
+• Himax -> 0x6C"</string>
+    <string name="guide_vga_b4">"Al conectar el ISP, la App intenta leer el JEDEC ID real. Si no responde, pondrá 'FLASH: Desconocido'. En ese caso, podrá seleccionar 4MB u 8MB manualmente antes de dar a LEER."</string>
+    <string name="guide_vga_h1">1. CONEXIÓN (PINOUT VGA)</string>
+    <string name="guide_vga_h2">2. PROCESO DE ENLACE</string>
+    <string name="guide_vga_h3">3. PROCESADORES Y DIRECCIONES</string>
+    <string name="guide_vga_h4">4. IDENTIDAD DE MEMORIA</string>
+    <string name="guide_vga_note">⚠️ ADVERTENCIA: Esta operación requiere que el bus I2C del microprocesador esté libre. Si falla, intente en modo Standby.</string>
+    <string name="guide_vga_title">GUÍA TÉCNICA VGA ISP</string>
+    <string name="hdmi_repair_desc">"Reparación de puertos HDMI 'Sin Señal'"</string>
+    <string name="hdmi_repair_title">HDMI EDID REPAIR</string>
+    <string name="help">Help</string>
+    <string name="help_info">"&lt;h2>Terms and Conditions&lt;/h2> &lt;p>This application implements an SDR (Software Defined Radio) for Android. This may allow you to listen to radio frequencies in bands which may be illegal in some countries. Before using the app, please check with your local law. The developing team is not liable for any damages caused by improper usage of the application. By using this application you agree with the Terms And Conditions stated above. The software comes without any warranties.&lt;/p> &lt;h2>SDR Touch&lt;/h2> &lt;p>SDR Touch allows you to listen to local radio transmissions in a wide range of frequencies which are usually not accessible by normal consumer devices. All that is required is an inexpensive (costing less than $20) USB dongle that you need to plug in to your Android device. &lt;br>SDR Touch supports different signal modulations like broadcast FM, narrow-band FM, AM and SSB. You can listen to FM radio, radio amateurs, your local airport traffic, weather stations, audio of analogue TV broadcasts, taxi communication, etc. &lt;/p> &lt;p>For a list of supported USB dongles devices, please visit &lt;a href=http://sdr.osmocom.org/trac/wiki/rtl-sdr>here&lt;/a>&lt;/p> &lt;h2>Usage&lt;/h2> &lt;p>For best results use an Android 3.1 device or above (those devices don't require root to run this app). If your device has an Android version which is lower than Android 3.1, it must be rooted. &lt;/p> &lt;p>Some Android devices provide power via USB and can power the tuner alone. Most phones, however, don't. Even if your device is capable of powering the tuner alone, it is highly recommended to get a USB powered cable (or powered USB hub) and power the tuner externally. &lt;/p> &lt;h2>Pro Key&lt;/h2> &lt;p>If you see a text saying DEMO on the lower left of your screen, you are running in trial mode. The application is functional and you can listen to broadcasts, however, if you would like to use advanced features like audio recording, squelch, SNR display or spectrum display, you would need to purchase an SDR Touch Key.&lt;/p> &lt;h2>Troubleshooting&lt;/h2> &lt;p>&lt;a href=http://sdrtouch.com/contact.php>Read the FAQ&lt;/a> first!&lt;/p> &lt;p>If you get errors:&lt;/p> &lt;p> - Make sure your device supports USB OTG&lt;/p> &lt;p> - Your device might need to be rooted to support USB OTG&lt;/p> &lt;p> - You might need a powered USB OTG cable or a powered USB hub. Some dongles require a lot of juice! The fact that you can power a USB flash drive does not mean you can power the TV dongle properly&lt;/p> &lt;p> - Check a different USB hub/ USB OTG cable if above fails&lt;/p> &lt;p>If you have tried all of the above and if none of the &lt;a href=http://sdrtouch.com/contact.php>FAQ answers&lt;/a> provide good help, you can get in touch with the developer. Before you send your query, make sure you have the driver error log with you. In order to obtain it, run the RTL2832U driver in Advanced mode, and press Start Stream while the dongle is connected via USB. The error log will appear.&lt;/p> &lt;h2>Notes and License&lt;/h2> &lt;p>The app currently is experimental and could be unstable.&lt;/p> &lt;p>The application uses 3rd party drivers to directly connect to USB devices.&lt;/p> &lt;h2>Website&lt;/h2> &lt;p>Visit &lt;a href=http://sdrtouch.com/>sdrtouch.com&lt;/a>, or open GooglePlay for the latest version of SDR Touch.&lt;/p>"</string>
+    <string name="hex_editor_v2_desc">Edición .BIN, salto a Offset y comparador Split-Screen en rojo</string>
+    <string name="hex_editor_v2_title">EDITOR HEXADECIMAL V2</string>
+    <string name="in_progress">In progress</string>
+    <string name="indeterminate">Partially checked</string>
+    <string name="inductor">Axial lead inductors</string>
+    <string name="jump_btn">Jump</string>
+    <string name="kill">Stop</string>
+    <string name="lang_toggle">Inglés</string>
+    <string name="led_btn_add_strip">AGREGAR TIRA</string>
+    <string name="led_btn_reset_values">REINICIAR VALORES</string>
+    <string name="led_calculator_desc">Cálculo de voltaje y potencia en tiempo real (3V / 6V)</string>
+    <string name="led_calculator_title">CALCULO DE DIODOS LED</string>
+    <string name="led_delete_strip_desc">Eliminar tira</string>
+    <string name="led_meter_voltage_required">VOLTAJE TOTAL REQUERIDO</string>
+    <string name="led_metric_est_power">POTENCIA EST.</string>
+    <string name="led_metric_led_type">TIPO LED</string>
+    <string name="led_metric_strips">TIRAS</string>
+    <string name="led_metric_strips_suffix">tiras</string>
+    <string name="led_metric_total_leds">TOTAL LEDS</string>
+    <string name="led_metric_units">uds</string>
+    <string name="led_screen_subtitle">SISTEMA LISTO · TIEMPO REAL</string>
+    <string name="led_screen_title">CALCULO DE DIODOS LED</string>
+    <string name="led_section_config_leds">[03] CONFIGURAR LEDS</string>
+    <string name="led_section_strip_count">[02] CANTIDAD DE TIRAS</string>
+    <string name="led_section_type_title">[01] TIPO DE LED (VOLTAJE BASE)</string>
+    <string name="led_strip_label_format">TIRA #%02d</string>
+    <string name="led_strip_units_format">%d LEDs</string>
+    <string name="led_terminal_header">DESGLOSE EN TIEMPO REAL · TERMINAL</string>
+    <string name="led_terminal_mode_format">> MODO: %s POR LED</string>
+    <string name="led_terminal_strip_format" formatted="false">> TIRA_%02d: %3d LEDs x %.0fV = %5.1f Volts</string>
+    <string name="led_terminal_sum_format" formatted="false">> SUMA TOTAL: %d LEDs => %.1f VOLTIOS TOTAL</string>
+    <string name="left">◄</string>
+    <string name="license">License</string>
+    <string name="m3c_dialog">Dialog</string>
+    <string name="m3c_dropdown_menu_collapsed">Collapsed</string>
+    <string name="m3c_dropdown_menu_expanded">Expanded</string>
+    <string name="m3c_dropdown_menu_toggle">Toggle dropdown menu</string>
+    <string name="manual_93xx_note">⚠️ NOTA: El Pin 2 (SK) DEBE ir al Pin 6 del zócalo para activar el motor de hardware.</string>
+    <string name="manual_93xx_org_b">"• MODO x8: Conectar Pin 6 a GND (Pin 4).
+• MODO x16: Conectar Pin 6 a VCC (Pin 8)."</string>
+    <string name="manual_93xx_org_h">CONFIGURACIÓN PIN 6 (ORG):</string>
+    <string name="manual_93xx_table" />
+    <string name="manual_93xx_title">CONFIGURACIÓN PIN 6 (ORG):</string>
+    <string name="manual_adb_b1">"• Ajustes > Acerca de > Compilación (Pulsar 7 veces).
+• Activar 'Depuración por USB' y 'Depuración de Red'.
+• Celular y TV deben estar en la misma red WiFi."</string>
+    <string name="manual_adb_b2">"• Ingrese IP y Puerto 5555.
+• Al CONECTAR, la TV pedirá autorización.
+• Marque 'Permitir siempre' y Acepte en la TV."</string>
+    <string name="manual_adb_b3">"• CONGELAR (Disable): Desactiva apps basura sin borrarlas. Aumenta la velocidad al instante.
+• BORRAR (Remove): Desinstalación total. Úselo solo si conoce el paquete."</string>
+    <string name="manual_adb_b4">"• Use el botón 'INSTALAR APK EXTERNO'.
+• Seleccione un archivo .apk de su celular.
+• La App lo enviará e instalará en la TV.
+• Útil para Apps de rescate sin usar USB."</string>
+    <string name="manual_adb_b5">"• getprop: Info completa de hardware.
+• input keyevent 26: Simular botón Power.
+• pm list features: Funciones soportadas."</string>
+    <string name="manual_adb_h1">1. CONFIGURACIÓN INICIAL (TV)</string>
+    <string name="manual_adb_h2">2. ESTABLECER VÍNCULO (LINK)</string>
+    <string name="manual_adb_h3">3. OPTIMIZACIÓN DE SISTEMA</string>
+    <string name="manual_adb_h4">4. INSTALACIÓN DESDE MÓVIL</string>
+    <string name="manual_adb_h5">5. COMANDOS MAESTROS (SHELL)</string>
+    <string name="manual_adb_title">📖 GUÍA TÉCNICA TV ADB TOOLS</string>
+    <string name="manual_led_b1">"• Seleccione el voltaje nominal individual de cada diodo LED (3V o 6V estándar de fábrica).
+• El voltaje seleccionado se aplicará automáticamente a todas las tiras configuradas."</string>
+    <string name="manual_led_b2">"• Añada o elimine tiras según la distribución real del panel de la TV.
+• Use los botones de ajuste rápido (-5, -1, +1, +5) o escriba directamente la cantidad de LEDs por tira."</string>
+    <string name="manual_led_b3">"• Voltaje Total: Multiplica la cantidad total de LEDs por el voltaje base seleccionado.
+• Potencia Estimada (W): Calcula la potencia total necesaria asumiendo una corriente estándar de 20mA por segmento."</string>
+    <string name="manual_led_b4">"• Muestra la fórmula matemática y el voltaje individual consumido por cada tira (TIRA_01: 10 LEDs x 3V = 30.0 V).
+• Útil para verificar si la fuente del inverter/driver LED está entregando el voltaje correcto."</string>
+    <string name="manual_led_h1">1. SELECCIÓN DE VOLTAJE BASE (3V / 6V)</string>
+    <string name="manual_led_h2">2. CONFIGURACIÓN DE TIRAS Y LEDS</string>
+    <string name="manual_led_h3">3. CÁLCULO DE VOLTAJE Y POTENCIA</string>
+    <string name="manual_led_h4">4. TERMINAL DE DESGLOSE EN TIEMPO REAL</string>
+    <string name="manual_led_title">📖 GUÍA TÉCNICA CÁLCULO DE DIODOS LED</string>
+    <string name="manual_prog_b1">"• 24XX (I2C): Memorias EEPROM. Se conectan en el lado cercano a la palanca.
+• 25XX (SPI): Memorias Flash. Se conectan en el fondo del socket."</string>
+    <string name="manual_prog_b2">El PUNTO (Pin 1) del chip o adaptador siempre debe mirar hacia la palanca del programador. Verifique el diagrama impreso en la placa del CH341A.</string>
+    <string name="manual_prog_b3">"1. DETECTAR: Identifica automáticamente memorias 25XX.
+2. LEER: Extrae los datos del chip al buffer.
+3. ESCRIBIR: Graba los datos del buffer al chip.
+4. VERIFICAR: Asegura que el chip y el buffer sean idénticos."</string>
+    <string name="manual_prog_b4">Permite ver y modificar el archivo antes de grabar. Para editar un byte, realice DOBLE TOQUE sobre el valor hexadecimal deseado.</string>
+    <string name="manual_prog_b5">"• ABRIR: Carga un archivo .bin desde el celular.
+• GUARDAR: Salva la lectura actual en el celular."</string>
+    <string name="manual_prog_h1">TIPOS DE MEMORIA</string>
+    <string name="manual_prog_h2">ORIENTACIÓN CRÍTICA</string>
+    <string name="manual_prog_h3">OPERACIONES</string>
+    <string name="manual_prog_h4">EDITOR HEXADECIMAL</string>
+    <string name="manual_prog_h5">GESTIÓN DE ARCHIVOS</string>
+    <string name="manual_prog_title">MANUAL PROGRAMADOR CH341A</string>
+    <string name="manual_smd_b1">"• 3 DÍGITOS: 2 dígitos significativos + multiplicador 10^X. Ej: 472 = 4.7 kΩ.
+• 4 DÍGITOS: Precisión 1%. 3 dígitos + multiplicador. Ej: 1001 = 1 kΩ.
+• NOTACIÓN R/L: R representa el punto decimal en Ohmios (4R7 = 4.7 Ω, R05 = 0.05 Ω) y L para Inductores microHenrios (2L2 = 2.2 µH)."</string>
+    <string name="manual_smd_b2">"• ESTRUCTURA: 2 números (código de tabla 01 a 96) + 1 letra multiplicadora (Z, Y/R, X/S, A, B/H, C, D, E, F).
+• EJEMPLO: 01A = 100 Ω; 01C = 10 kΩ; 68X = 49.9 Ω."</string>
+    <string name="manual_smd_b3" formatted="false">"• BANDAS: Dígitos + Multiplicador + Tolerancia (Dorado ±5%, Marrón ±1%).
+• 6TA BANDA (PPM): Coeficiente de temperatura (Marrón 100, Rojo 50 PPM/°C).
+• SERIE ESTÁNDAR: Sugiere automáticamente el valor comercial más cercano de las series E24 y E96."</string>
+    <string name="manual_smd_b4">• CÓDIGO EN pF: Expresado en picoFaradios. Ej: 104 = 100 nF = 0.1 µF; 223 = 22 nF; 471 = 470 pF.</string>
+    <string name="manual_smd_b5">• VALOR EN µH: Calcula inductancia en microHenrios e incluye tolerancia según el código de colores.</string>
+    <string name="manual_smd_h1">1. RESISTENCIAS SMD (3 DÍGITOS, 4 DÍGITOS Y R/L)</string>
+    <string name="manual_smd_h2">2. CÓDIGO EIA-96 (PRECISIÓN 1%)</string>
+    <string name="manual_smd_h3">3. CÓDIGO DE COLORES (RESISTENCIAS 3, 4, 5 Y 6 BANDAS)</string>
+    <string name="manual_smd_h4">4. CAPACITORES CERÁMICOS (3 DÍGITOS)</string>
+    <string name="manual_smd_h5">5. INDUCTORES AXIALES (3 Y 4 BANDAS)</string>
+    <string name="manual_smd_title">📖 GUÍA TÉCNICA CÓDIGOS SMD Y DE COLORES</string>
+    <string name="material_clock_display_divider">:</string>
+    <string name="material_motion_easing_accelerated">cubic-bezier(0.4, 0.0, 1.0, 1.0)</string>
+    <string name="material_motion_easing_decelerated">cubic-bezier(0.0, 0.0, 0.2, 1.0)</string>
+    <string name="material_motion_easing_emphasized">path(M 0,0 C 0.05, 0, 0.133333, 0.06, 0.166666, 0.4 C 0.208333, 0.82, 0.25, 1, 1, 1)</string>
+    <string name="material_motion_easing_linear">cubic-bezier(0.0, 0.0, 1.0, 1.0)</string>
+    <string name="material_motion_easing_standard">cubic-bezier(0.4, 0.0, 0.2, 1.0)</string>
+    <string name="menu">Menu</string>
+    <string name="menu_record_option_audio">Audio only</string>
+    <string name="menu_record_option_baseband">Full IQ baseband</string>
+    <string name="menu_record_title">Choose what to record</string>
+    <string name="mtrl_button_snackbar_close_content_description">Close</string>
+    <string name="mtrl_checkbox_button_icon_path_checked">M14,18.2 11.4,15.6 10,17 14,21 22,13 20.6,11.6z</string>
+    <string name="mtrl_checkbox_button_icon_path_group_name">icon</string>
+    <string name="mtrl_checkbox_button_icon_path_indeterminate">M13.4,15 11,15 11,17 13.4,17 21,17 21,15z</string>
+    <string name="mtrl_checkbox_button_icon_path_name">icon path</string>
+    <string name="mtrl_checkbox_button_path_checked">M23,7H9C7.9,7,7,7.9,7,9v14c0,1.1,0.9,2,2,2h14c1.1,0,2-0.9,2-2V9C25,7.9,24.1,7,23,7z</string>
+    <string name="mtrl_checkbox_button_path_group_name">button</string>
+    <string name="mtrl_checkbox_button_path_name">button path</string>
+    <string name="mtrl_checkbox_button_path_unchecked">M23,7H9C7.9,7,7,7.9,7,9v14c0,1.1,0.9,2,2,2h14c1.1,0,2-0.9,2-2V9C25,7.9,24.1,7,23,7z M23,23H9V9h14V23z</string>
+    <string name="mtrl_checkbox_state_description_checked">Checked</string>
+    <string name="mtrl_checkbox_state_description_indeterminate">Partially checked</string>
+    <string name="mtrl_checkbox_state_description_unchecked">Not checked</string>
+    <string name="mtrl_chip_close_icon_content_description">Remove %1$s</string>
+    <string name="multi_editor_desc">Programación de PMICs LG y Chinos</string>
+    <string name="multi_editor_title">MULTI-EDITOR I2C</string>
+    <string name="nearest_value">nearest:</string>
+    <string name="no_command_intro">"Cuando ves el muñeco de Android acostado y la frase \"Sin comandos\" (o \"No command\"), significa que tu televisor ya logró entrar al entorno de recuperación, pero está ocultando el menú de opciones por seguridad para evitar que borres el sistema por accidente.
+
+Para \"despertar\" el menú de recuperación real desde esa pantalla, prueba estos métodos:"</string>
+    <string name="no_command_m1_desc">"En muchas televisiones, el sistema necesita recibir una orden combinada entre el hardware interno y el receptor de infrarrojos.
+
+👉 Cómo se hace: Mientras estás en la pantalla del robot, mantén presionado el botón físico de Power de la tele y dale un solo toque firme al botón de Volumen (+) del mando, luego suelta ambos."</string>
+    <string name="no_command_m1_title">1. El truco del mando y la tele (Marcas Chinas / Placas Genéricas)</string>
+    <string name="no_command_m2_desc">"Si tu Smart TV utiliza un sistema Android nativo o limpio, suele funcionar la combinación clásica de botones físicos en el propio aparato:
+
+👉 Cómo se hace: Mantén presionado el botón de Power de la tele (durante 1 o 2 segundos) y, sin soltarlo, dale un toque rápido al botón de Volumen (+) de la propia tele. Luego suelta ambos inmediatamente."</string>
+    <string name="no_command_m2_title">2. El método estándar de Android (Nativo)</string>
+    <string name="no_command_m3_desc">"Si los botones del mando no responden en esa pantalla (ya que el Bluetooth suele desactivarse en el modo recovery), hay un truco que funciona en el 90% de los televisores y TV Boxes:
+
+👉 Cómo se hace: Conecta cualquier teclado común de ordenador con cable a uno de los puertos USB de la tele.
+En cuanto veas el robot de \"Sin comandos\", mantén presionada la tecla Alt en el teclado y pulsa una vez la tecla F10 (o simplemente toca las flechas de dirección / Enter). El menú blanco y azul del Recovery aparecerá al instante en la pantalla."</string>
+    <string name="no_command_m3_title">3. El salvavidas: Conectar un teclado de ordenador por USB</string>
+    <string name="no_command_title">🤖 MENÚ RECOVERY \"SIN COMANDOS\" (NO COMMAND)</string>
+    <string name="not_selected">Not selected</string>
+    <string name="notsupported">Device not supported</string>
+    <string name="num_0">0</string>
+    <string name="num_1">1</string>
+    <string name="num_2">2</string>
+    <string name="num_3">3</string>
+    <string name="num_4">4</string>
+    <string name="num_5">5</string>
+    <string name="num_7">7</string>
+    <string name="num_8">8</string>
+    <string name="num_9">9</string>
+    <string name="offsetNegate">±</string>
+    <string name="open_btn">Open</string>
+    <string name="osd_demo_mode">DEMO MODE</string>
+    <string name="panel_label_addr">ADDR (HEX)</string>
+    <string name="panel_label_bit_mirror">BIT MIRR</string>
+    <string name="panel_label_bit_vesa">BIT VESA</string>
+    <string name="panel_label_reg">REG (HEX)</string>
+    <string name="panel_master_desc">Corrección de Mirror y VESA/JEIDA vía I2C</string>
+    <string name="panel_master_title">PANEL MASTER</string>
+    <string name="panel_mode_manual">MODO MANUAL</string>
+    <string name="password_toggle_content_description">Show password</string>
+    <string name="path_password_eye">M12,4.5C7,4.5 2.73,7.61 1,12c1.73,4.39 6,7.5 11,7.5s9.27,-3.11 11,-7.5c-1.73,-4.39 -6,-7.5 -11,-7.5zM12,17c-2.76,0 -5,-2.24 -5,-5s2.24,-5 5,-5 5,2.24 5,5 -2.24,5 -5,5zM12,9c-1.66,0 -3,1.34 -3,3s1.34,3 3,3 3,-1.34 3,-3 -1.34,-3 -3,-3z</string>
+    <string name="pattern_azul">Color Azul Puro</string>
+    <string name="pattern_blanco">Blanco Puro (100% Backlight)</string>
+    <string name="pattern_generator_btn_back">[◄ ATRÁS]</string>
+    <string name="pattern_generator_btn_fullscreen">🖥️ PROBAR PANTALLA EN MODO FULLSCREEN</string>
+    <string name="pattern_generator_desc">Pruebas de pantalla, color, COF, CKV y geometría en HD</string>
+    <string name="pattern_generator_fullscreen_toast">💡 1 toque: Cambiar patrón | 2 toques / Atrás: Salir</string>
+    <string name="pattern_generator_header">👾 [PATRONES PANTALLA]</string>
+    <string name="pattern_generator_help_body">"🎮 CONTROLES EN PANTALLA COMPLETA:
+ • 1 toque: Cambia al siguiente patrón.
+ • 2 toques: Sale del modo pantalla completa.
+ • Botón Atrás: Vuelve a la pantalla principal sin cerrar la app.
+
+📺 ¿CÓMO PROYECTAR EN EL TELEVISOR?
+ 1️⃣ CABLE C-HDMI / MHL:
+ • Conecta el celular al TV via USB-C/HDMI.
+ • Inicia Fullscreen para ver fallas a resolución nativa.
+
+ 2️⃣ TRANSMISIÓN INALÁMBRICA:
+ • Usa Smart View / Mirroring en tu Android.
+ • Proyecta barras SMPTE, parrilla o colores puros.
+
+ 3️⃣ BANCO DE TRABAJO Y COF:
+ • Usa las Líneas H y V para probar integrados COF y señales CKV/CKVB en la T-CON.
+
+📋 DIAGNÓSTICO SEGÚN EL PATRÓN:
+ • Colores Puros (R,G,B,W,B): Píxeles muertos y fugas de backlight.
+ • SMPTE / Grayscale: Balance de blancos, gamma y T-CON.
+ • Parrilla / Grid: Geometría, encuadre y distorsiones.
+ • Líneas H y V: Fallas COF (Tab Bonding) y cortocircuitos CKV."</string>
+    <string name="pattern_generator_help_title">[?] GUÍA Y DIAGNÓSTICO</string>
+    <string name="pattern_generator_preview_label">VISTA PREVIA DEL PATRÓN:</string>
+    <string name="pattern_generator_select_header">SELECCIONAR PATRÓN DE DIAGNÓSTICO:</string>
+    <string name="pattern_generator_title">GENERADOR DE PATRONES</string>
+    <string name="pattern_grayscale">Escala de Grises (16 Niveles)</string>
+    <string name="pattern_grid">Parrilla / Geometría &amp; Foco</string>
+    <string name="pattern_lines_h">Líneas Horizontales (Prueba COF/CKV)</string>
+    <string name="pattern_lines_v">Líneas Verticales (Prueba Source Driver)</string>
+    <string name="pattern_negro">Negro Puro (Contraste/Fuga)</string>
+    <string name="pattern_rojo">Color Rojo Puro</string>
+    <string name="pattern_smpte">Barras de Color SMPTE HD</string>
+    <string name="pattern_verde">Color Verde Puro</string>
+    <string name="platform_not_supported">Platform not supported</string>
+    <string name="power">Power</string>
+    <string name="ppm">ppm/°C</string>
+    <string name="pref_filter_width_on_long_click_summary">Enabling this option will only allow changing filter width by long clicking on the spectrum area.</string>
+    <string name="pref_filter_width_on_long_click_title">Long Click to Change Filter Width</string>
+    <string name="prefs_fft_size_summary">Changes the horizontal resolution of the spectrum dipslay. Higher value will reveal more detail for narrowband signals but will require more CPU.</string>
+    <string name="prefs_fft_size_title">Spectrum Size</string>
+    <string name="prefs_filter_bandwidth_summary">Manually set the bandwidth of the received signal.</string>
+    <string name="prefs_filter_bandwidth_title">Filter width (Hz)</string>
+    <string name="prefs_freq_step_summary">Snaps the tuning frequency to a grid of the selected step size.</string>
+    <string name="prefs_freq_step_title">Tuning step</string>
+    <string name="prefs_samplerate_summary">The sampling rate determines the width of the spectrum in terms of MHz. It is directly related to the amount of data that has to be processed per second, so higher values will require more CPU.</string>
+    <string name="prefs_samplerate_title">Sampling Rate</string>
+    <string name="prefs_sampling_mode_summary">Allows tuning to HF with full-band RTL-SDR receivers via the separate HF antenna input.</string>
+    <string name="prefs_sampling_mode_title">Direct Sampling</string>
+    <string name="preset_actions_add_title">Enter preset name</string>
+    <string name="preset_actions_delete">Delete</string>
+    <string name="preset_actions_delete_confirm">Are you sure you want to delete preset %s?</string>
+    <string name="preset_actions_rename">Rename</string>
+    <string name="preset_actions_replace">Replace</string>
+    <string name="presets_import_cannot_import_title">Cannot import</string>
+    <string name="presets_import_file_not_found">Please put the file named %s in the root of your internal storage.</string>
+    <string name="presets_import_overwrite_confirm">You are about to overrwrite an existing exported file %s. If you want to avoid losing data, you might want to rename it or move it to a safe location. Do you really want to rewrite the file?</string>
+    <string name="presets_update_confirm_less_than_10">You are about to update your existing presets %s. You may lose information. Continue?</string>
+    <string name="presets_update_confirm_more_than_10">You are about to update %d of your existing presets. You may lose information. Continue?</string>
+    <string name="pro_key_additional_details">A Pro Key will unlock many additional features as well.</string>
+    <string name="pro_key_title">Pro Key required</string>
+    <string name="programmer_desc">Lectura/Escritura manual y autodetección</string>
+    <string name="programmer_title">PROGRAMADOR SPI / I2C</string>
+    <string name="project_id">kali-tv-c4f53</string>
+    <string name="rds_active_groups_no_active">No active RDS groups</string>
+    <string name="rds_af_label">Alternative Frequencies</string>
+    <string name="rds_af_lf">AM</string>
+    <string name="rds_af_mf">MF</string>
+    <string name="rds_af_no_afs">No known alternative frequencies</string>
+    <string name="rds_af_regionalfm">- &lt;i>regional variant&lt;/i></string>
+    <string name="rds_af_transmitter">Transmitter at %s:</string>
+    <string name="rds_af_transmitter_current">Current transmitter at &lt;b>%s&lt;/b>:</string>
+    <string name="rds_groups_label">Active RDS groups</string>
+    <string name="rds_txt_CT">Clock Time</string>
+    <string name="rds_txt_Country">Country</string>
+    <string name="rds_txt_Country_unknown">Unknown</string>
+    <string name="rds_txt_PI">Program Identifier</string>
+    <string name="rds_txt_PS">Program Service</string>
+    <string name="rds_txt_PTY">Program Type</string>
+    <string name="rds_txt_QTY">Signal quality</string>
+    <string name="rds_txt_QTY_no_sync">No sync</string>
+    <string name="rds_txt_RT">Radio Text</string>
+    <string name="rec_button">Record</string>
+    <string name="recording_text">REC</string>
+    <string name="recovery_v3_desc">Consola avanzada con sistema automático</string>
+    <string name="recovery_v3_title">RECOVERY UART V3</string>
+    <string name="recovery_v8_desc">Acceso a consola para recuperación de placas</string>
+    <string name="recovery_v8_title">RECOVERY UART V8.0</string>
+    <string name="recovery_v9_desc">Fuerza bruta multi-chipset automático USB &amp; BT</string>
+    <string name="recovery_v9_title">RECOVERY UART V9.0 PRO</string>
+    <string name="resistor_color">Resistor Color Code</string>
+    <string name="reverse_eng_desc">Heurística de voltajes VGH/VGL en archivos .bin</string>
+    <string name="reverse_eng_title">INGENIERIA INVERSA</string>
+    <string name="right">►</string>
+    <string name="sampling_i_branch">I branch direct sampling</string>
+    <string name="sampling_q_branch">Q branch direct sampling</string>
+    <string name="sampling_rate_1024">1024 - default</string>
+    <string name="sampling_rate_2048">2048 - medium quality</string>
+    <string name="sampling_rate_4096">4096 - high quality</string>
+    <string name="sampling_rate_512">512 - low quality</string>
+    <string name="sampling_rate_8192">8192 - high-end devices only</string>
+    <string name="samsung_live_desc">Ajuste de voltajes VGH/VGL en tiempo real</string>
+    <string name="samsung_live_title">SAMSUNG LIVE (VPMS2SM)</string>
+    <string name="scan_aborted">Scanning was aborted</string>
+    <string name="scan_btn">Scan</string>
+    <string name="scan_btn_err">This function scans the presets that you have stored in the current category. Use the + button on the left hand side to store a couple of frequencies and you will be able to use the scanning feature. The scanning threshold is the same as the squelch threshold.</string>
+    <string name="scan_radio_not_running">Radio must be running in order to use the scan function!</string>
+    <string name="scroll_down_symbol">▼</string>
+    <string name="scroll_fast_left_symbol">◀◀</string>
+    <string name="scroll_fast_right_symbol">▶▶</string>
+    <string name="scroll_left_symbol">◀</string>
+    <string name="scroll_right_symbol">▶</string>
+    <string name="scroll_up_symbol">▲</string>
+    <string name="sdr_tcp_exec">rtl_tcp</string>
+    <string name="section_analysis">CENTRO DE ANALISIS</string>
+    <string name="section_command">CENTRO DE COMANDO</string>
+    <string name="section_data">CENTRO DE DATOS</string>
+    <string name="section_downloads">CENTRO DE DESCARGAS</string>
+    <string name="section_editors">EDITORES VGH VGL</string>
+    <string name="section_programmers">PROGRAMADORES</string>
+    <string name="section_remotes">CONTROLES REMOTOS DE SERVICIO</string>
+    <string name="section_repair">HERRAMIENTAS DE REPARACION</string>
+    <string name="section_uart">CONSOLAS DE RECUPERACION UART</string>
+    <string name="section_verification">HERRAMIENTAS DE VERIFICACION</string>
+    <string name="selected">Selected</string>
+    <string name="service_sdrtouch_running">SDR Touch is running!</string>
+    <string name="service_sdrtouch_text">Tap to go back to SDR Touch</string>
+    <string name="set">Set</string>
+    <string name="settings_AGCautoCheckbx">Auto AGC</string>
+    <string name="settings_audio_gain">Audio gain</string>
+    <string name="settings_gain_control">Gain Control</string>
+    <string name="settings_ppm">PPM correction</string>
+    <string name="smd_color_desc">Calculadora de resistencias SMD, capacitores, códigos de color e inductores</string>
+    <string name="smd_color_title">CÓDIGOS SMD Y DE COLORES</string>
+    <string name="snr_button">Squelch</string>
+    <string name="snr_text">SNR %.1fdB</string>
+    <string name="source">Source</string>
+    <string name="spectrum_analyzer_desc">Radio SDR, cascada de espectro y demodulador en tiempo real</string>
+    <string name="spectrum_analyzer_title">ANALIZADOR DE ESPECTRO</string>
+    <string name="spectrum_button">Spectrum</string>
+    <string name="spi_samsung_desc">Búsqueda y edición en memorias Flash SPI</string>
+    <string name="spi_samsung_title">SAMSUNG VGH/VGL EDITOR</string>
+    <string name="squelch_value_text">SQ %.1fdB</string>
+    <string name="srp_antenna">RSP II Antenna</string>
+    <string name="srp_biast">RSP II Bias T</string>
+    <string name="state_empty">Empty</string>
+    <string name="state_off">Off</string>
+    <string name="state_on">On</string>
+    <string name="stream">Start</string>
+    <string name="switch_role">Switch</string>
+    <string name="system_access_toolkit">Acceso al Sistema · Kit de Herramientas</string>
+    <string name="tab">Tab</string>
+    <string name="template_percent">%1$d percent.</string>
+    <string name="terramaster_full_unlocked_toast">¡Acceso FULL activado con éxito!</string>
+    <string name="terramaster_status_full_active">Modo FULL Activado: Descargas Ilimitadas</string>
+    <string name="terramaster_status_loading">[ SYSTEM ] Cargando interfaz TerraMaster...</string>
+    <string name="terramaster_status_online">"[ ONLINE ] Sesión activa. Entrando a 'public'..."</string>
+    <string name="terramaster_wrong_password_toast">Clave incorrecta. Inténtalo de nuevo.</string>
+    <string name="tools">Tools</string>
+    <string name="tv_adb_desc">Herramientas de control remoto vía ADB</string>
+    <string name="tv_adb_title">TV ADB TOOLS</string>
+    <string name="uart_conexiones_desc">"Guía de conectores UART y menú de recuperación 'Sin Comandos'"</string>
+    <string name="uart_conexiones_subtitle">Guía de Conectores &amp; Menú Recovery</string>
+    <string name="uart_conexiones_title">UART CONEXIONES</string>
+    <string name="uart_diagram_title">DIAGRAMA DE CONECTORES UART TV</string>
+    <string name="up">▲</string>
+    <string name="vga_btn_connect_isp">CONECTAR ISP</string>
+    <string name="vga_btn_radar">RADAR</string>
+    <string name="vga_btn_read_flash">LEER FLASH</string>
+    <string name="vga_btn_save_bin">GUARDAR BIN</string>
+    <string name="vga_footer_info">ESQUEMA: VGA 12=SDA, 15=SCL, 5=GND</string>
+    <string name="vga_isp_desc">Lectura y guardado de flash via puerto VGA</string>
+    <string name="vga_isp_title">VGA ISP MASTER</string>
+    <string name="vga_msg_connect_ch341">Por favor, conecte el programador CH341A</string>
+    <string name="vga_msg_no_processor">No se detectó hardware en el bus I2C (VGA)</string>
+    <string name="vol_down">VOL -</string>
+    <string name="vol_up">VOL +</string>
+    <string name="warn_txt">Warning</string>
+    <string name="zero">0</string>
+</resources>

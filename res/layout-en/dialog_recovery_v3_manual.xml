@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:background="@color/busher_black" android:padding="20.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <TextView android:textSize="20.0sp" android:textStyle="bold" android:textColor="#ffff6600" android:gravity="center" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="20.0dip" android:text="UART RECOVERY V3 MANUAL" />
+        <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="#ffff6600" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="8.0dip" android:text="HOW DOES IT WORK?" />
+        <TextView android:textSize="13.0sp" android:textColor="@color/white" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="16.0dip" android:text="This system uses high-speed bursts to interrupt the processor's startup (Bootloader) and force entry into console or recovery mode." />
+        <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="#ffff6600" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="8.0dip" android:text="PHYSICAL CONNECTION" />
+        <LinearLayout android:orientation="vertical" android:background="#ff1a1a1a" android:padding="12.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="20.0dip">
+            <TextView android:textSize="15.0sp" android:textStyle="bold" android:textColor="@color/white" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="• TX (Prog) -> RX (TV)" />
+            <TextView android:textSize="15.0sp" android:textStyle="bold" android:textColor="@color/white" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:text="• RX (Prog) -> TX (TV)" />
+            <TextView android:textSize="15.0sp" android:textStyle="bold" android:textColor="@color/white" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:text="• GND -> GND (Common)" />
+        </LinearLayout>
+        <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="#ffff6600" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="8.0dip" android:text="AT1 - AT5 BUTTONS" />
+        <TextView android:textSize="13.0sp" android:textColor="@color/white" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="16.0dip" android:text="Press the corresponding button (based on brand) BEFORE connecting the TV to the power supply. The App will send an interrupt burst for 15 seconds." />
+        <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="#ffff6600" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="8.0dip" android:text="AUTOMATIC SYSTEM" />
+        <TextView android:textSize="13.0sp" android:textColor="@color/white" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="If the exact command is unknown, activate the AUTOMATIC SYSTEM and press START. The App will test all recovery codes sequentially." />
+    </LinearLayout>
+</ScrollView>

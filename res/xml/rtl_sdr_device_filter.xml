@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <usb-device product-id="0x00002832" vendor-id="0x00000BDA" />
+    <usb-device product-id="0x00002838" vendor-id="0x00000BDA" />
+    <usb-device product-id="0x00006680" vendor-id="0x00000413" />
+    <usb-device product-id="0x00006F0F" vendor-id="0x00000413" />
+    <usb-device product-id="0x0000707F" vendor-id="0x00000458" />
+    <usb-device product-id="0x000000A9" vendor-id="0x00000CCD" />
+    <usb-device product-id="0x000000B3" vendor-id="0x00000CCD" />
+    <usb-device product-id="0x000000B4" vendor-id="0x00000CCD" />
+    <usb-device product-id="0x000000B5" vendor-id="0x00000CCD" />
+    <usb-device product-id="0x000000B7" vendor-id="0x00000CCD" />
+    <usb-device product-id="0x000000B8" vendor-id="0x00000CCD" />
+    <usb-device product-id="0x000000B9" vendor-id="0x00000CCD" />
+    <usb-device product-id="0x000000C0" vendor-id="0x00000CCD" />
+    <usb-device product-id="0x000000C6" vendor-id="0x00000CCD" />
+    <usb-device product-id="0x000000D3" vendor-id="0x00000CCD" />
+    <usb-device product-id="0x000000D7" vendor-id="0x00000CCD" />
+    <usb-device product-id="0x000000E0" vendor-id="0x00000CCD" />
+    <usb-device product-id="0x00005020" vendor-id="0x00001554" />
+    <usb-device product-id="0x00000131" vendor-id="0x000015F4" />
+    <usb-device product-id="0x00000620" vendor-id="0x0000185B" />
+    <usb-device product-id="0x00000650" vendor-id="0x0000185B" />
+    <usb-device product-id="0x00000680" vendor-id="0x0000185B" />
+    <usb-device product-id="0x0000D393" vendor-id="0x00001B80" />
+    <usb-device product-id="0x0000D394" vendor-id="0x00001B80" />
+    <usb-device product-id="0x0000D395" vendor-id="0x00001B80" />
+    <usb-device product-id="0x0000D397" vendor-id="0x00001B80" />
+    <usb-device product-id="0x0000D398" vendor-id="0x00001B80" />
+    <usb-device product-id="0x0000D39D" vendor-id="0x00001B80" />
+    <usb-device product-id="0x0000D3A4" vendor-id="0x00001B80" />
+    <usb-device product-id="0x0000D3A8" vendor-id="0x00001B80" />
+    <usb-device product-id="0x0000D3AF" vendor-id="0x00001B80" />
+    <usb-device product-id="0x0000D3B0" vendor-id="0x00001B80" />
+    <usb-device product-id="0x00001101" vendor-id="0x00001D19" />
+    <usb-device product-id="0x00001102" vendor-id="0x00001D19" />
+    <usb-device product-id="0x00001103" vendor-id="0x00001D19" />
+    <usb-device product-id="0x00001104" vendor-id="0x00001D19" />
+    <usb-device product-id="0x0000A803" vendor-id="0x00001F4D" />
+    <usb-device product-id="0x0000B803" vendor-id="0x00001F4D" />
+    <usb-device product-id="0x0000C803" vendor-id="0x00001F4D" />
+    <usb-device product-id="0x0000D286" vendor-id="0x00001F4D" />
+    <usb-device product-id="0x0000D803" vendor-id="0x00001F4D" />
+</resources>

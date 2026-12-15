@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:background="@color/busher_black" android:padding="20.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <TextView android:textSize="20.0sp" android:textStyle="bold" android:textColor="@color/busher_yellow" android:gravity="center" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="20.0dip" android:text="MANUAL SAMSUNG SPI EDITOR" />
+        <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="@color/busher_yellow" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="8.0dip" android:text="¿CÓMO FUNCIONA?" />
+        <TextView android:textSize="13.0sp" android:textColor="@color/white" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="16.0dip" android:text="Esta herramienta no usa I2C. Se conecta directamente a la memoria Flash SPI (W25QXX) de la placa Samsung para buscar y parchear los valores de voltaje grabados en el firmware." />
+        <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="@color/busher_yellow" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="8.0dip" android:text="CONEXIÓN FÍSICA (CH341A)" />
+        <LinearLayout android:orientation="vertical" android:background="#ff1a1a1a" android:padding="12.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="20.0dip">
+            <TextView android:textSize="15.0sp" android:textStyle="bold" android:textColor="@color/white" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="• SOCKET: Lado 25XX SPI" />
+            <TextView android:textSize="11.0sp" android:textColor="#ff888888" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="2.0dip" android:text="(El fondo del socket, lejos de la palanca)" />
+            <TextView android:textSize="14.0sp" android:textColor="@color/white" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:text="• MÉTODO: Use pinza SOIC8 o desuelde el chip." />
+        </LinearLayout>
+        <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="@color/busher_yellow" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="8.0dip" android:text="INSTRUCCIONES DE USO" />
+        <TextView android:textSize="13.0sp" android:textColor="@color/white" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="16.0dip" android:text="1. Conecte el programador al puerto USB.\n2. Pulse BUSCAR para que la App analice la memoria y detecte los voltajes.\n3. Ajuste los voltajes deseados con los deslizadores.\n4. Pulse GRABAR para aplicar los cambios en la Flash." android:lineSpacingExtra="4.0dip" />
+        <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="@color/busher_yellow" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="4.0dip" android:text="BOTÓN RESTAURAR" />
+        <TextView android:textSize="13.0sp" android:textColor="@color/white" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="Permite volver a los valores originales que tenía la placa antes de ser modificada." />
+    </LinearLayout>
+</ScrollView>

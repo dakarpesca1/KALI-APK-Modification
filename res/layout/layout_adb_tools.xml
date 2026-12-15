@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:id="@id/layout_adb_tools_root" android:background="@color/busher_black_pure" android:layout_width="fill_parent" android:layout_height="fill_parent" android:fillViewport="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:padding="12.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dip">
+            <ImageButton android:id="@id/btnHelpAdbTools" android:background="@drawable/remote_button_circular" android:padding="6.0dip" android:layout_width="32.0dip" android:layout_height="32.0dip" android:src="@android:drawable/ic_menu_help" android:scaleType="fitCenter" android:layout_centerVertical="true" android:layout_alignParentStart="true" app:tint="@color/busher_yellow" />
+            <TextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="@color/busher_yellow" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="TV ADB TOOLS" android:layout_centerInParent="true" android:fontFamily="monospace" />
+        </RelativeLayout>
+        <LinearLayout android:orientation="vertical" android:background="@color/busher_black" android:padding="12.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dip">
+            <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <EditText android:textSize="14.0sp" android:textColor="@color/white" android:textColorHint="@color/gray_light" android:id="@id/etAdbIp" android:layout_width="0.0dip" android:layout_height="wrap_content" android:hint="IP de la TV (ej. 192.168.1.50)" android:maxLength="15" android:digits="0123456789." android:layout_weight="3.0" android:inputType="phone" android:backgroundTint="@color/busher_yellow" />
+                <EditText android:textSize="14.0sp" android:textColor="@color/white" android:textColorHint="@color/gray_light" android:id="@id/etAdbPort" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="5555" android:hint="Port" android:layout_weight="1.0" android:inputType="number" android:backgroundTint="@color/busher_yellow" />
+            </LinearLayout>
+            <Button android:id="@id/btnAdbConnect" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:text="@string/btn_connect_adb" style="@style/BusherButton" />
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:id="@id/containerAdbControls" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dip">
+            <TextView android:textSize="12.0sp" android:textStyle="bold" android:textColor="@color/busher_yellow" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="ROTACIÓN DE PANTALLA" android:fontFamily="monospace" />
+            <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dip">
+                <Button android:id="@id/btnAdbRotate0" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="0°" android:layout_weight="1.0" style="@style/BusherButton" />
+                <Button android:id="@id/btnAdbRotate90" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="90°" android:layout_weight="1.0" android:layout_marginStart="4.0dip" style="@style/BusherButton" />
+                <Button android:id="@id/btnAdbRotate180" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="180°" android:layout_weight="1.0" android:layout_marginStart="4.0dip" style="@style/BusherButton" />
+                <Button android:id="@id/btnAdbRotate270" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="270°" android:layout_weight="1.0" android:layout_marginStart="4.0dip" style="@style/BusherButton" />
+            </LinearLayout>
+            <Button android:id="@id/btnAdbAutoRotate" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:text="@string/btn_auto_rotate_on" style="@style/BusherButton" />
+            <TextView android:textSize="12.0sp" android:textStyle="bold" android:textColor="@color/busher_yellow" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" android:text="GESTIÓN DE APLICACIONES" android:fontFamily="monospace" />
+            <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dip">
+                <Button android:textSize="10.0sp" android:id="@id/btnAdbListAllApps" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="ALL" android:layout_weight="1.0" style="@style/BusherButton" />
+                <Button android:textSize="10.0sp" android:id="@id/btnAdbListUserApps" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="USER" android:layout_weight="1.0" android:layout_marginStart="4.0dip" style="@style/BusherButton" />
+                <Button android:textSize="10.0sp" android:id="@id/btnAdbListSystemApps" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="SYSTEM" android:layout_weight="1.0" android:layout_marginStart="4.0dip" style="@style/BusherButton" />
+            </LinearLayout>
+            <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dip">
+                <Button android:textSize="10.0sp" android:id="@id/btnAdbListEnabledApps" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="LIST ENABLED" android:layout_weight="1.0" style="@style/BusherButton" />
+                <Button android:textSize="10.0sp" android:id="@id/btnAdbListDisabledApps" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="LIST DISABLED" android:layout_weight="1.0" android:layout_marginStart="4.0dip" style="@style/BusherButton" />
+            </LinearLayout>
+            <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dip">
+                <Button android:textSize="10.0sp" android:id="@id/btnAdbActionEnable" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="ENABLE APP" android:layout_weight="1.0" android:backgroundTint="#ff00c853" style="@style/BusherButton" />
+                <Button android:textSize="10.0sp" android:id="@id/btnAdbActionDisable" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="DISABLE APP" android:layout_weight="1.0" android:layout_marginStart="4.0dip" android:backgroundTint="#ffb71c1c" style="@style/BusherButton" />
+                <Button android:textSize="10.0sp" android:id="@id/btnAdbRemoveApp" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="REMOVE" android:layout_weight="1.0" android:layout_marginStart="4.0dip" style="@style/BusherButton.Red" />
+            </LinearLayout>
+            <Button android:id="@id/btnAdbInstallApk" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:text="@string/btn_install_apk" style="@style/BusherButton" />
+            <TextView android:textSize="12.0sp" android:textStyle="bold" android:textColor="@color/busher_yellow" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" android:text="COMANDOS MANUALES (SHELL)" android:fontFamily="monospace" />
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dip">
+                <EditText android:textSize="13.0sp" android:textColor="@color/white" android:textColorHint="@color/gray_light" android:id="@id/etAdbManualCommand" android:layout_width="0.0dip" android:layout_height="wrap_content" android:hint="Ej: getprop ro.product.model" android:layout_weight="1.0" android:inputType="text" android:backgroundTint="@color/busher_yellow" />
+                <Button android:id="@id/btnAdbSendManual" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/btn_send" android:layout_marginStart="8.0dip" style="@style/BusherButton" />
+            </LinearLayout>
+        </LinearLayout>
+        <Button android:id="@id/btnAdbClearLog" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dip" android:text="@string/btn_clear_log" style="@style/BusherButton.Red" />
+        <FrameLayout android:background="@color/log_bg" android:layout_width="fill_parent" android:layout_height="250.0dip" android:layout_marginTop="12.0dip">
+            <ImageView android:layout_width="fill_parent" android:layout_height="fill_parent" android:src="@drawable/kali_hacker" android:scaleType="centerInside" android:alpha="0.12" />
+            <ScrollView android:id="@id/adbLogScroll" android:padding="8.0dip" android:layout_width="fill_parent" android:layout_height="fill_parent">
+                <TextView android:textSize="11.0sp" android:textColor="@color/busher_yellow" android:id="@id/tvAdbLog" android:layout_width="fill_parent" android:layout_height="wrap_content" android:fontFamily="monospace" />
+            </ScrollView>
+        </FrameLayout>
+        <View android:layout_width="fill_parent" android:layout_height="100.0dip" />
+    </LinearLayout>
+</ScrollView>

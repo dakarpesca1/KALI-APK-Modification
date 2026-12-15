@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:id="@id/scrollView1" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:id="@id/LinearLayout1" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <TextView android:textAppearance="?android:textAppearanceMedium" android:id="@id/manualGC_label" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/settings_gain_control" />
+        <SeekBar android:id="@id/manualGC" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+        <CheckBox android:id="@id/autoGC" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/settings_AGCautoCheckbx" />
+        <TextView android:textAppearance="?android:textAppearanceMedium" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/settings_audio_gain" />
+        <SeekBar android:id="@id/audioGCseek" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+        <TextView android:textAppearance="?android:textAppearanceMedium" android:id="@id/ppm_correction_label" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/settings_ppm" />
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <Button android:id="@id/ppm_fast_left" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minWidth="0.0dip" android:text="@string/scroll_fast_left_symbol" />
+            <Button android:id="@id/ppm_left" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minWidth="0.0dip" android:text="@string/scroll_left_symbol" />
+            <TextView android:textAppearance="?android:textAppearanceMedium" android:gravity="center" android:id="@id/ppm_value" android:layout_width="0.0sp" android:layout_height="wrap_content" android:text="@string/zero" android:ems="10" android:layout_weight="1.0" />
+            <Button android:id="@id/ppm_right" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minWidth="0.0dip" android:text="@string/scroll_right_symbol" />
+            <Button android:id="@id/ppm_fast_right" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minWidth="0.0dip" android:text="@string/scroll_fast_right_symbol" />
+        </LinearLayout>
+        <TextView android:textAppearance="?android:textAppearanceMedium" android:id="@id/srp_antenna_label" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/srp_antenna" />
+        <Spinner android:entries="@array/srp_antenna" android:id="@id/srp_antenna" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+        <CheckBox android:id="@id/srp_biast" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/srp_biast" />
+    </LinearLayout>
+</ScrollView>

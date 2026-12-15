@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:background="@color/busher_black_pure" android:padding="8.0dip" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="@color/busher_yellow" android:id="@id/tvTitleService" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:text="SAMSUNG V3 IR" />
+    <TextView android:textSize="10.0sp" android:textColor="@color/text_white" android:gravity="center" android:id="@id/tvEstadoIR" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="4.0dip" android:text="Detectando emisor IR..." />
+    <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:background="@drawable/remote_body_bg" android:padding="12.0dip" android:layout_width="260.0dip" android:layout_height="wrap_content" android:elevation="8.0dip">
+        <LinearLayout android:gravity="center" android:orientation="horizontal" android:paddingBottom="8.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <Button android:textSize="10.0sp" android:id="@id/btnPower" android:background="@drawable/remote_button_circular_red" android:layout_width="54.0dip" android:layout_height="54.0dip" android:text="PWR" style="@style/BusherButton.Red" />
+            <Space android:layout_width="0.0dip" android:layout_height="0.0dip" android:layout_weight="1.0" />
+            <ImageButton android:id="@id/btnRotateScreen" android:background="@drawable/remote_button_circular" android:padding="10.0dip" android:layout_width="48.0dip" android:layout_height="48.0dip" android:src="@android:drawable/ic_menu_rotate" android:scaleType="fitCenter" app:tint="@color/busher_yellow" />
+        </LinearLayout>
+        <GridLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:columnCount="3" android:useDefaultMargins="false">
+            <Button android:id="@id/btn1" android:text="1" style="@style/RemoteNumberButtonCompact" />
+            <Button android:id="@id/btn2" android:text="2" style="@style/RemoteNumberButtonCompact" />
+            <Button android:id="@id/btn3" android:text="3" style="@style/RemoteNumberButtonCompact" />
+            <Button android:id="@id/btn4" android:text="4" style="@style/RemoteNumberButtonCompact" />
+            <Button android:id="@id/btn5" android:text="5" style="@style/RemoteNumberButtonCompact" />
+            <Button android:id="@id/btn6" android:text="6" style="@style/RemoteNumberButtonCompact" />
+            <Button android:id="@id/btn7" android:text="7" style="@style/RemoteNumberButtonCompact" />
+            <Button android:id="@id/btn8" android:text="8" style="@style/RemoteNumberButtonCompact" />
+            <Button android:id="@id/btn9" android:text="9" style="@style/RemoteNumberButtonCompact" />
+            <Button android:textSize="9.0sp" android:id="@id/btnMute" android:text="MUT" style="@style/RemoteNumberButtonCompact" />
+            <Button android:id="@id/btn0" android:text="0" style="@style/RemoteNumberButtonCompact" />
+            <Button android:textSize="9.0sp" android:id="@id/btnReturn" android:text="RET" style="@style/RemoteNumberButtonCompact" />
+        </GridLayout>
+        <RelativeLayout android:background="@drawable/dpad_outer_ring" android:layout_width="160.0dip" android:layout_height="160.0dip" android:layout_marginTop="12.0dip">
+            <Button android:textSize="18.0sp" android:textColor="@color/busher_yellow" android:id="@id/btnUp" android:background="@drawable/remote_button_nav_v" android:layout_width="50.0dip" android:layout_height="50.0dip" android:text="▲" android:layout_alignParentTop="true" android:layout_centerHorizontal="true" />
+            <Button android:textSize="18.0sp" android:textColor="@color/busher_yellow" android:id="@id/btnDown" android:background="@drawable/remote_button_nav_v" android:layout_width="50.0dip" android:layout_height="50.0dip" android:text="▼" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" />
+            <Button android:textSize="18.0sp" android:textColor="@color/busher_yellow" android:id="@id/btnLeft" android:background="@drawable/remote_button_nav_h" android:layout_width="50.0dip" android:layout_height="50.0dip" android:text="◀" android:layout_centerVertical="true" android:layout_alignParentStart="true" />
+            <Button android:textSize="18.0sp" android:textColor="@color/busher_yellow" android:id="@id/btnRight" android:background="@drawable/remote_button_nav_h" android:layout_width="50.0dip" android:layout_height="50.0dip" android:text="▶" android:layout_centerVertical="true" android:layout_alignParentEnd="true" />
+            <Button android:textSize="14.0sp" android:textStyle="bold" android:textColor="@color/text_white" android:id="@id/btnOk" android:background="@drawable/remote_button_ok" android:layout_width="60.0dip" android:layout_height="60.0dip" android:text="OK" android:layout_centerInParent="true" />
+        </RelativeLayout>
+        <GridLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dip" android:columnCount="2">
+            <Button android:id="@id/btnEnter" android:text="ENTER" android:layout_columnWeight="1.0" style="@style/RemoteSpecialButtonCompact" />
+            <Button android:id="@id/btnExit" android:text="EXIT" android:layout_columnWeight="1.0" style="@style/RemoteSpecialButtonCompact" />
+            <Button android:id="@id/btnInfo" android:text="INFO" android:layout_columnWeight="1.0" style="@style/RemoteSpecialButtonCompact.Red" />
+            <Button android:id="@id/btnFactory" android:text="FACT" android:layout_columnWeight="1.0" style="@style/RemoteSpecialButtonCompact.Red" />
+        </GridLayout>
+    </LinearLayout>
+</LinearLayout>

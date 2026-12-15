@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:id="@id/LinearLayout1" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <Button android:id="@id/negate" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/offsetNegate" />
+    <EditText android:id="@id/freq" android:layout_width="0.0sp" android:layout_height="wrap_content" android:ems="10" android:layout_weight="1.0" android:inputType="numberDecimal">
+        <requestFocus />
+    </EditText>
+    <Spinner android:entries="@array/spinner_entries" android:id="@id/frequnit" android:layout_width="100.0sp" android:layout_height="wrap_content" />
+</LinearLayout>

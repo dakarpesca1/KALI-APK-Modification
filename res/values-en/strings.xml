@@ -1,0 +1,408 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="Cancel">Cancel</string>
+    <string name="Next">Next</string>
+    <string name="app_name">KALI TV</string>
+    <string name="bindiff_desc">Forensic comparison of binary files</string>
+    <string name="bindiff_title">BINDIFF V3.0</string>
+    <string name="btn_analyze">ANALYZE</string>
+    <string name="btn_auto_rotate_on">AUTO-ROTATE ON</string>
+    <string name="btn_auto_system">AUTOMATIC SYSTEM</string>
+    <string name="btn_clear_buffer">CLEAR BUFFER</string>
+    <string name="btn_clear_console">CLEAR CONSOLE</string>
+    <string name="btn_clear_log">CLEAR LOG</string>
+    <string name="btn_clear_terminal">CLEAR TERMINAL</string>
+    <string name="btn_close">CLOSE</string>
+    <string name="btn_connect">CONNECT</string>
+    <string name="btn_connect_adb">CONNECT ADB</string>
+    <string name="btn_convert_bin">CONVERT BIN</string>
+    <string name="btn_detect_spi">DETECT SPI</string>
+    <string name="btn_disconnect">DISCONNECT</string>
+    <string name="btn_erase_chip">ERASE CHIP</string>
+    <string name="btn_export_bin">EXPORT EDITED BIN</string>
+    <string name="btn_full_access">[ FULL ACCESS ]</string>
+    <string name="btn_install_apk">INSTALL EXTERNAL APK (.apk)</string>
+    <string name="btn_load_bin">LOAD BIN</string>
+    <string name="btn_load_bin_a">LOAD BINARY A</string>
+    <string name="btn_load_bin_b">LOAD BINARY B</string>
+    <string name="btn_manual_system">MANUAL SYSTEM</string>
+    <string name="btn_mode_25xx_93xx">25XX SPI / 93XX MICROWIRE</string>
+    <string name="btn_new_diff">NEW COMPARISON</string>
+    <string name="btn_off">OFF</string>
+    <string name="btn_one_click_repair">ONE-CLICK REPAIR (4K / DOUBLE)</string>
+    <string name="btn_open_file">OPEN FILE</string>
+    <string name="btn_radar">RADAR</string>
+    <string name="btn_read_chip">READ CHIP</string>
+    <string name="btn_read_pmic">READ PMIC</string>
+    <string name="btn_refresh">REFRESH</string>
+    <string name="btn_restore">RESTORE</string>
+    <string name="btn_restore_original">RESTORE ORIGINAL</string>
+    <string name="btn_save">SAVE</string>
+    <string name="btn_save_bin">SAVE BIN</string>
+    <string name="btn_send">SEND</string>
+    <string name="btn_sop">INSTRUCTIONS FOR USE (SOP)</string>
+    <string name="btn_start">START</string>
+    <string name="btn_start_diff">START COMPARISON</string>
+    <string name="btn_stop">STOP</string>
+    <string name="btn_understood">UNDERSTOOD</string>
+    <string name="btn_verify">VERIFY</string>
+    <string name="btn_write">WRITE</string>
+    <string name="btn_write_chip">WRITE CHIP</string>
+    <string name="btn_write_fix">WRITE FIX</string>
+    <string name="btn_write_pmic">WRITE PMIC</string>
+    <string name="ch_down">CH -</string>
+    <string name="ch_up">CH +</string>
+    <string name="connecting_terramaster_server">Connecting to TerraMaster server...</string>
+    <string name="database_desc">ISP · PMIC Pinouts · Service Codes</string>
+    <string name="database_title">DATABASE</string>
+    <string name="division_repair_desc">Repair of split image failures</string>
+    <string name="division_repair_title">4K DIVISION REPAIR</string>
+    <string name="down">▼</string>
+    <string name="downloads_full_unlimited">[ Mode: FULL UNLIMITED ]</string>
+    <string name="downloads_header_title">[ DOWNLOAD CENTER ]</string>
+    <string name="downloads_today_format">[ Downloads today: %1$d/%2$d ]</string>
+    <string name="emmc_btn_erase_anyway">ERASE ANYWAY</string>
+    <string name="emmc_bus_speed">BUS SPEED</string>
+    <string name="emmc_check_device">CHECK DEVICE</string>
+    <string name="emmc_energy_warning_body">Power the board before clicking CHECK DEVICE to ensure memory detection.</string>
+    <string name="emmc_energy_warning_title">⚠️ POWER WARNING</string>
+    <string name="emmc_erase_confirm_body">This action will perform a TOTAL ERASE of the USER AREA.</string>
+    <string name="emmc_erase_confirm_title">ARE YOU SURE TO ERASE?</string>
+    <string name="emmc_flashing_percent">FLASHING: %1$d%%</string>
+    <string name="emmc_full_access">FULL ACCESS</string>
+    <string name="emmc_guide_step1">1. Connect CLK, CMD, D0, and GND (Cables &lt;15cm).</string>
+    <string name="emmc_guide_step2">2. Power the eMMC (VCC/VCCQ 1.8V/3.3V).</string>
+    <string name="emmc_guide_step3">3. Click CHECK DEVICE to identify.</string>
+    <string name="emmc_guide_step4">4. Use 400 kHz for better stability.</string>
+    <string name="emmc_guide_title">ISP CONNECTION GUIDE</string>
+    <string name="emmc_isp_desc">eMMC read and write via ISP</string>
+    <string name="emmc_isp_title">eMMC ISP PROGRAMMER</string>
+    <string name="emmc_note_diagnostic">• Use only for diagnosing sector failures or total cleanup.</string>
+    <string name="emmc_note_no_erase">• NO need to erase before writing (eMMC overwrites itself).</string>
+    <string name="emmc_note_slow">"• ISP process is SLOW. Don't waste time if you only intend to write!"</string>
+    <string name="emmc_note_technical">💡 TECHNICAL NOTE:</string>
+    <string name="emmc_smart_dump_active">1GB ACTIVE</string>
+    <string name="emmc_source_file">SOURCE FILE</string>
+    <string name="emmc_strategy_full_b">Mandatory use only when REPLACING the physical chip with a new one. Performs a byte-by-byte cloning of the entire user partition.</string>
+    <string name="emmc_strategy_full_h">• FULL ACCESS MODE:</string>
+    <string name="emmc_strategy_smart_b">"Ideal for rescuing TVs in Bootloop or not turning on. Reads only the 'heart' of the system. Saves 80% time. If TV starts with this, finish updating via USB."</string>
+    <string name="emmc_strategy_smart_h">• 1GB MODE (Smart Dump):</string>
+    <string name="emmc_strategy_title">💡 DUMP STRATEGY (1GB vs FULL):</string>
+    <string name="emmc_user_area">USER AREA</string>
+    <string name="esp32_erasing">Erasing memory...</string>
+    <string name="esp32_firmware_origin">FIRMWARE SOURCE</string>
+    <string name="esp32_flasher_desc">Firmware flasher for ESP32 boards</string>
+    <string name="esp32_flasher_title">ESP32 PROGRAMMER</string>
+    <string name="esp32_handshake">Handshake...</string>
+    <string name="esp32_interface_usb">USB INTERFACE</string>
+    <string name="esp32_no_devices">No devices found</string>
+    <string name="esp32_processing">PROCESSING...</string>
+    <string name="esp32_select_bin">Select .bin</string>
+    <string name="esp32_select_device">SELECT DEVICE</string>
+    <string name="esp32_start_flash">START FLASHING</string>
+    <string name="esp32_technical_console">Technical Console</string>
+    <string name="esp32_writing">Writing...</string>
+    <string name="exit">Exit</string>
+    <string name="firmware_downloads_desc">TerraMaster NAS Server · TV Firmware Collection</string>
+    <string name="firmware_downloads_title">FIRMWARE DOWNLOADS</string>
+    <string name="guide_db_item1">• EMMC ISP: High resolution diagrams. Use two fingers to ZOOM.</string>
+    <string name="guide_db_item2">• PMIC PINOUT: OFFLINE database of SCL/SDA pins for PMICs.</string>
+    <string name="guide_db_item3">• SERVICE: Master codes to access TV service menus.</string>
+    <string name="guide_db_search">• SEARCH: The engine ignores dots, dashes, and spaces automatically.</string>
+    <string name="guide_db_title">DATA CENTER GUIDE</string>
+    <string name="guide_esp32_boot_body">• BOOT MODE: No need to press any button on the ESP32, the system enters flash mode automatically.</string>
+    <string name="guide_esp32_conn_body">• CONNECTION: Use a high-quality OTG cable to connect the ESP32 to your mobile.</string>
+    <string name="guide_esp32_drivers_body">• DRIVERS: Supports integrated CH340, CP210X, and FTDI.</string>
+    <string name="guide_esp32_firm_body">• FIRMWARE: You can load .bin files from your internal storage.</string>
+    <string name="guide_esp32_sample_body">• SAMPLE: A pre-loaded firmware (SAMSUNG NU TU) is included and ready to use.</string>
+    <string name="guide_esp32_title">ESP32 DRIVER FLASHER</string>
+    <string name="guide_hdmi_b1">"• PIN 4 (GND) -> Pin 17 HDMI
+• PIN 5 (SDA) -> Pin 16 HDMI
+• PIN 6 (SCL) -> Pin 15 HDMI
+• PIN 8 (VCC) -> Pin 18 HDMI (3.3V / 5V)
+ (⚠️ Recommended: 3.3V)"</string>
+    <string name="guide_hdmi_b2">"• READ: Extracts the port identity.
+• REPAIR: If Checksum fails, the App automatically recalculates it.
+• TEMPLATES: If the chip is empty, it injects a standard resolution (720p/1080p/4K)."</string>
+    <string name="guide_hdmi_b3">"• Scans all addresses (0x01 to 0x7F).
+• Detects if the microprocessor is working (bus activity).
+• ⚠️ Hot-plug: DO NOT connect Pin 8 (VCC)."</string>
+    <string name="guide_hdmi_h1">1. PHYSICAL CONNECTION (24xx Socket):</string>
+    <string name="guide_hdmi_h2">2. OPERATION:</string>
+    <string name="guide_hdmi_h3">3. I2C RADAR (Life Diagnosis):</string>
+    <string name="guide_hdmi_intro">"To repair 'No Signal' HDMI ports:"</string>
+    <string name="guide_hdmi_tip">💡 TIP: Use a cut HDMI cable to make your rescue adapter.</string>
+    <string name="guide_hdmi_title">HDMI REPAIR GUIDE</string>
+    <string name="guide_panel_b1">"• SDA -> VGA Pin 12
+• SCL -> VGA Pin 15
+• GND -> VGA Pin 5"</string>
+    <string name="guide_panel_b2">"• SDA -> SDA Point or Pin 5 (24Cxx)
+• SCL -> SCL Point or Pin 6 (24Cxx)
+• GND -> Pin 4 (24Cxx)"</string>
+    <string name="guide_panel_b3">"• STEP 1: Read memory (EEPROM or I2C) to load the buffer.
+• STEP 2: Press Radar icon on the top right.
+• STEP 3: Link detected candidate to auto-configure bits."</string>
+    <string name="guide_panel_b4">"• Mirror: Inverts image 180°.
+• VESA/JEIDA: Corrects negative/solarized colors.
+• Checksum: The app recalculates integrity automatically."</string>
+    <string name="guide_panel_b5">"• UNKNOWN PANELS: Always use the RADAR to identify DNA by structural symmetry.
+• INSURANCE POLICY: ALWAYS perform a BACKUP (READ + SAVE BIN) before patching. This guarantees full recovery if Checksum or restoration fails."</string>
+    <string name="guide_panel_h1">1. VGA CONNECTION (No open)</string>
+    <string name="guide_panel_h2">2. T-CON CONNECTION (Direct)</string>
+    <string name="guide_panel_h3">3. HEURISTIC SCAN (RADAR)</string>
+    <string name="guide_panel_h4">4. PATCH METHODS</string>
+    <string name="guide_panel_h5">5. SAFETY AND RECOMMENDATIONS</string>
+    <string name="guide_panel_note">⚠️ IMPORTANT: Always analyze in cold mode (Buffer) before writing to the real panel.</string>
+    <string name="guide_panel_title">PANEL MASTER TECHNICAL GUIDE</string>
+    <string name="guide_vga_b1">"• VGA 12 (SDA) -> CH341A Pin 5
+• VGA 15 (SCL) -> CH341A Pin 6
+• VGA 5 (GND) -> CH341A Pin 4
+• Use shielded cables shorter than 20cm."</string>
+    <string name="guide_vga_b2">"Perform the connection of the Ch341A to the TV's VGA port using the physical connection shown in the table. The advantage of this function is to make a Dump of the TV without opening the TV so as not to lose the warranty."</string>
+    <string name="guide_vga_b3">"• MStar (MST) -> 0x49
+• Novatek (NTK) -> 0x6A
+• Realtek (RTK) -> 0x4A
+• Mediatek (MTK) -> 0x58
+• Himax -> 0x6C"</string>
+    <string name="guide_vga_b4">"When connecting the ISP, the App tries to read the real JEDEC ID. If it doesn't respond, it will show 'FLASH: Unknown'. In that case, you can manually select 4MB or 8MB before clicking READ."</string>
+    <string name="guide_vga_h1">1. CONNECTION (VGA PINOUT)</string>
+    <string name="guide_vga_h2">2. LINK PROCESS</string>
+    <string name="guide_vga_h3">3. PROCESSORS AND ADDRESSES</string>
+    <string name="guide_vga_h4">4. MEMORY IDENTITY</string>
+    <string name="guide_vga_note">"⚠️ WARNING: This operation requires the microprocessor's I2C bus to be free. If it fails, try in Standby mode."</string>
+    <string name="guide_vga_title">VGA ISP TECHNICAL GUIDE</string>
+    <string name="hdmi_repair_desc">"Repair 'No Signal' HDMI ports"</string>
+    <string name="hdmi_repair_title">HDMI EDID REPAIR</string>
+    <string name="hex_editor_v2_desc">.BIN Editing, Offset Jump and Split-Screen Comparator in Red</string>
+    <string name="hex_editor_v2_title">HEX EDITOR V2</string>
+    <string name="lang_toggle">Spanish</string>
+    <string name="led_btn_add_strip">ADD STRIP</string>
+    <string name="led_btn_reset_values">RESET VALUES</string>
+    <string name="led_calculator_desc">Real-time voltage and power calculation (3V / 6V)</string>
+    <string name="led_calculator_title">LED DIODE CALCULATOR</string>
+    <string name="led_delete_strip_desc">Delete strip</string>
+    <string name="led_meter_voltage_required">REQUIRED TOTAL VOLTAGE</string>
+    <string name="led_metric_est_power">EST. POWER</string>
+    <string name="led_metric_led_type">LED TYPE</string>
+    <string name="led_metric_strips">STRIPS</string>
+    <string name="led_metric_strips_suffix">strips</string>
+    <string name="led_metric_total_leds">TOTAL LEDS</string>
+    <string name="led_metric_units">pcs</string>
+    <string name="led_screen_subtitle">SYSTEM READY · REAL TIME</string>
+    <string name="led_screen_title">LED DIODE CALCULATION</string>
+    <string name="led_section_config_leds">[03] CONFIGURE LEDS</string>
+    <string name="led_section_strip_count">[02] STRIP COUNT</string>
+    <string name="led_section_type_title">[01] LED TYPE (BASE VOLTAGE)</string>
+    <string name="led_strip_label_format">STRIP #%02d</string>
+    <string name="led_strip_units_format">%d LEDs</string>
+    <string name="led_terminal_header">REAL TIME BREAKDOWN · TERMINAL</string>
+    <string name="led_terminal_mode_format">> MODE: %s PER LED</string>
+    <string name="led_terminal_strip_format" formatted="false">> STRIP_%02d: %3d LEDs x %.0fV = %5.1f Volts</string>
+    <string name="led_terminal_sum_format" formatted="false">> TOTAL SUM: %d LEDs => %.1f TOTAL VOLTS</string>
+    <string name="left">◄</string>
+    <string name="manual_93xx_note">⚠️ NOTE: Pin 2 (SK) MUST go to Socket Pin 6 to activate the hardware engine.</string>
+    <string name="manual_93xx_org_b">"• x8 MODE: Connect Pin 6 to GND (Pin 4).
+• x16 MODE: Connect Pin 6 to VCC (Pin 8)."</string>
+    <string name="manual_93xx_org_h">PIN 6 CONFIGURATION (ORG):</string>
+    <string name="manual_93xx_table">93xx PIN | FUNCTION  | 25 SOCKET ---------|-----------|---------- Pin 1    | CS        | Pin 1 Pin 2    | SK (CLK)  | Pin 6 Pin 3    | DI (MOSI) | Pin 5 Pin 4    | DO (MISO) | Pin 2 Pin 5    | GND       | Pin 4 Pin 8    | VCC       | Pin 8</string>
+    <string name="manual_93xx_title">93XX ADAPTATION → 25 SPI SOCKET</string>
+    <string name="manual_adb_b1">"• Settings > About > Build (Tap 7 times).
+• Enable 'USB Debugging' and 'Network Debugging'.
+• Phone and TV must be on the same WiFi network."</string>
+    <string name="manual_adb_b2">"• Enter IP and Port 5555.
+• Upon CONNECTING, the TV will ask for authorization.
+• Check 'Always allow' and Accept on the TV."</string>
+    <string name="manual_adb_b3">"• FREEZE (Disable): Deactivates bloatware without deleting it. Increases speed instantly.
+• REMOVE: Total uninstallation. Use only if you know the package."</string>
+    <string name="manual_adb_b4">"• Use 'INSTALL EXTERNAL APK' button.
+• Select an .apk file from your phone.
+• The App will send and install it on the TV.
+• Useful for rescue Apps without using USB."</string>
+    <string name="manual_adb_b5">"• getprop: Complete hardware info.
+• input keyevent 26: Simulate Power button.
+• pm list features: Supported functions."</string>
+    <string name="manual_adb_h1">1. INITIAL SETUP (TV)</string>
+    <string name="manual_adb_h2">2. ESTABLISH LINK</string>
+    <string name="manual_adb_h3">3. SYSTEM OPTIMIZATION</string>
+    <string name="manual_adb_h4">4. INSTALL FROM MOBILE</string>
+    <string name="manual_adb_h5">5. MASTER COMMANDS (SHELL)</string>
+    <string name="manual_adb_title">📖 TV ADB TOOLS TECHNICAL GUIDE</string>
+    <string name="manual_led_b1">"• Select the individual nominal voltage for each LED diode (3V or 6V factory standard).
+• The selected voltage automatically applies to all configured LED strips."</string>
+    <string name="manual_led_b2">"• Add or remove strips according to the actual TV panel array layout.
+• Use quick adjustment buttons (-5, -1, +1, +5) or type the LED count per strip directly."</string>
+    <string name="manual_led_b3">"• Total Voltage: Multiplies total LED count by the selected base voltage.
+• Estimated Power (W): Calculates total required power assuming a standard 20mA current per segment."</string>
+    <string name="manual_led_b4">"• Displays the individual formula and voltage consumed per strip (STRIP_01: 10 LEDs x 3V = 30.0 V).
+• Essential for checking if the LED driver/inverter power supply delivers the correct voltage."</string>
+    <string name="manual_led_h1">1. BASE VOLTAGE SELECTION (3V / 6V)</string>
+    <string name="manual_led_h2">2. STRIP &amp; LED CONFIGURATION</string>
+    <string name="manual_led_h3">3. VOLTAGE &amp; POWER CALCULATION</string>
+    <string name="manual_led_h4">4. REAL-TIME TERMINAL BREAKDOWN</string>
+    <string name="manual_led_title">📖 LED DIODE CALCULATOR TECHNICAL GUIDE</string>
+    <string name="manual_prog_b1">"• 24XX (I2C): EEPROM memories. Connect on the side near the lever.
+• 25XX (SPI): Flash memories. Connect at the bottom of the socket."</string>
+    <string name="manual_prog_b2">The DOT (Pin 1) of the chip or adapter must always face towards the programmer lever. Check the diagram printed on the CH341A board.</string>
+    <string name="manual_prog_b3">"1. DETECT: Automatically identifies 25XX memories.
+2. READ: Extracts data from the chip to the buffer.
+3. WRITE: Records data from the buffer to the chip.
+4. VERIFY: Ensures the chip and buffer are identical."</string>
+    <string name="manual_prog_b4">Allows viewing and modifying the file before recording. To edit a byte, DOUBLE TAP on the desired hexadecimal value.</string>
+    <string name="manual_prog_b5">"• OPEN: Loads a .bin file from the phone.
+• SAVE: Saves the current reading to the phone."</string>
+    <string name="manual_prog_h1">MEMORY TYPES</string>
+    <string name="manual_prog_h2">CRITICAL ORIENTATION</string>
+    <string name="manual_prog_h3">OPERATIONS</string>
+    <string name="manual_prog_h4">HEX EDITOR</string>
+    <string name="manual_prog_h5">FILE MANAGEMENT</string>
+    <string name="manual_prog_title">CH341A PROGRAMMER MANUAL</string>
+    <string name="manual_smd_b1">"• 3-DIGIT: 2 base digits + 10^X multiplier. E.g.: 472 = 4.7 kΩ.
+• 4-DIGIT: 1% precision. 3 digits + multiplier. E.g.: 1001 = 1 kΩ.
+• R/L NOTATION: R = decimal point in Ohms (4R7 = 4.7 Ω, R05 = 0.05 Ω) and L = decimal point in microHenries (2L2 = 2.2 µH)."</string>
+    <string name="manual_smd_b2">"• STRUCTURE: 2 numbers (lookup table code 01-96) + 1 multiplier letter (Z, Y/R, X/S, A, B/H, C, D, E, F).
+• EXAMPLE: 01A = 100 Ω; 01C = 10 kΩ; 68X = 49.9 Ω."</string>
+    <string name="manual_smd_b3" formatted="false">"• BANDS: Base digits + Multiplier + Tolerance (Gold ±5%, Brown ±1%).
+• 6TH BAND (PPM): Temperature coefficient (Brown 100, Red 50 PPM/°C).
+• STANDARD SERIES: Automatically suggests the closest commercial E24 and E96 value."</string>
+    <string name="manual_smd_b4">• CODE IN pF: Expressed in picoFarads. E.g.: 104 = 100 nF = 0.1 µF; 223 = 22 nF; 471 = 470 pF.</string>
+    <string name="manual_smd_b5">• VALUE IN µH: Computes inductance in microHenries and tolerance according to color band codes.</string>
+    <string name="manual_smd_h1">1. SMD RESISTORS (3-DIGIT, 4-DIGIT &amp; R/L)</string>
+    <string name="manual_smd_h2">2. EIA-96 CODE (1% PRECISION)</string>
+    <string name="manual_smd_h3">3. RESISTOR COLOR CODES (3, 4, 5 &amp; 6 BANDS)</string>
+    <string name="manual_smd_h4">4. CERAMIC CAPACITORS (3-DIGIT)</string>
+    <string name="manual_smd_h5">5. AXIAL LEAD INDUCTORS (3 &amp; 4 BANDS)</string>
+    <string name="manual_smd_title">📖 TECHNICAL GUIDE SMD &amp; COLOR CODES</string>
+    <string name="menu">Menu</string>
+    <string name="multi_editor_desc">LG and Chinese PMIC programming</string>
+    <string name="multi_editor_title">I2C MULTI-EDITOR</string>
+    <string name="no_command_intro">"When you see the lying Android mascot and the phrase \"No command\", it means your TV successfully entered the recovery environment, but is hiding the option menu for safety to prevent accidental system wipes.
+
+To \"wake up\" the real recovery menu from that screen, try these methods:"</string>
+    <string name="no_command_m1_desc">"In many TVs, the system needs to receive a combined command between internal hardware and the IR receiver.
+
+👉 How to do it: While on the robot screen, hold down the physical Power button on the TV and give a firm single tap to the Volume (+) button on the remote, then release both."</string>
+    <string name="no_command_m1_title">1. The remote &amp; TV trick (Chinese Brands / Generic Boards)</string>
+    <string name="no_command_m2_desc">"If your Smart TV uses a native or clean Android system, the classic physical button combination usually works:
+
+👉 How to do it: Hold down the Power button on the TV (for 1 or 2 seconds) and, without releasing it, quickly tap the Volume (+) button on the TV itself. Then release both immediately."</string>
+    <string name="no_command_m2_title">2. Standard Android Method (Native)</string>
+    <string name="no_command_m3_desc">"If the remote buttons do not respond on that screen (since Bluetooth is often disabled in recovery mode), there is a trick that works on 90% of TVs and TV Boxes:
+
+👉 How to do it: Connect any standard wired computer keyboard to one of the TV's USB ports.
+As soon as you see the \"No command\" robot, hold down the Alt key on the keyboard and press F10 once (or simply press the arrow keys / Enter). The blue &amp; white Recovery menu will appear instantly on screen."</string>
+    <string name="no_command_m3_title">3. The Lifesaver: Connect a USB Computer Keyboard</string>
+    <string name="no_command_title">🤖 \"NO COMMAND\" RECOVERY MENU</string>
+    <string name="num_0">0</string>
+    <string name="num_1">1</string>
+    <string name="num_2">2</string>
+    <string name="num_3">3</string>
+    <string name="num_4">4</string>
+    <string name="num_5">5</string>
+    <string name="num_7">7</string>
+    <string name="num_8">8</string>
+    <string name="num_9">9</string>
+    <string name="panel_label_addr">ADDR (HEX)</string>
+    <string name="panel_label_bit_mirror">MIRR BIT</string>
+    <string name="panel_label_bit_vesa">VESA BIT</string>
+    <string name="panel_label_reg">REG (HEX)</string>
+    <string name="panel_master_desc">Mirror and VESA/JEIDA correction via I2C</string>
+    <string name="panel_master_title">PANEL MASTER</string>
+    <string name="panel_mode_manual">MANUAL MODE</string>
+    <string name="pattern_azul">Pure Blue Color</string>
+    <string name="pattern_blanco">Pure White (100% Backlight)</string>
+    <string name="pattern_generator_btn_back">[◄ BACK]</string>
+    <string name="pattern_generator_btn_fullscreen">🖥️ TEST SCREEN IN FULLSCREEN MODE</string>
+    <string name="pattern_generator_desc">Screen, color, COF, CKV, and geometry HD test patterns</string>
+    <string name="pattern_generator_fullscreen_toast">💡 1 tap: Change pattern | 2 taps / Back: Exit</string>
+    <string name="pattern_generator_header">👾 [SCREEN PATTERNS]</string>
+    <string name="pattern_generator_help_body">"🎮 FULLSCREEN CONTROLS:
+ • 1 tap: Switch to the next pattern.
+ • 2 taps: Exit fullscreen mode.
+ • Back Button: Return to main screen without closing the app.
+
+📺 HOW TO PROJECT ON TV?
+ 1️⃣ CABLE C-HDMI / MHL:
+ • Connect phone to TV via USB-C/HDMI.
+ • Start Fullscreen to view defects at native resolution.
+
+ 2️⃣ WIRELESS SCREEN CASTING:
+ • Use Smart View / Mirroring on your Android device.
+ • Project SMPTE bars, grid, or pure colors.
+
+ 3️⃣ WORKBENCH &amp; COF TESTING:
+ • Use H &amp; V Lines to test COF ICs and CKV/CKVB signals on the T-CON.
+
+📋 DIAGNOSTICS BY PATTERN:
+ • Pure Colors (R,G,B,W,B): Dead pixels and backlight bleed.
+ • SMPTE / Grayscale: White balance, gamma, and T-CON performance.
+ • Grid: Geometry, framing, and distortions.
+ • H &amp; V Lines: COF (Tab Bonding) faults and CKV short circuits."</string>
+    <string name="pattern_generator_help_title">[?] GUIDE &amp; DIAGNOSTICS</string>
+    <string name="pattern_generator_preview_label">PATTERN PREVIEW:</string>
+    <string name="pattern_generator_select_header">SELECT DIAGNOSTIC PATTERN:</string>
+    <string name="pattern_generator_title">PATTERN GENERATOR</string>
+    <string name="pattern_grayscale">Grayscale (16 Levels)</string>
+    <string name="pattern_grid">Grid / Geometry &amp; Focus</string>
+    <string name="pattern_lines_h">Horizontal Lines (COF/CKV Test)</string>
+    <string name="pattern_lines_v">Vertical Lines (Source Driver Test)</string>
+    <string name="pattern_negro">Pure Black (Contrast/Leak)</string>
+    <string name="pattern_rojo">Pure Red Color</string>
+    <string name="pattern_smpte">SMPTE HD Color Bars</string>
+    <string name="pattern_verde">Pure Green Color</string>
+    <string name="power">Power</string>
+    <string name="programmer_desc">Manual read/write and auto-detection</string>
+    <string name="programmer_title">SPI / I2C PROGRAMMER</string>
+    <string name="recovery_v3_desc">Advanced console with automatic system</string>
+    <string name="recovery_v3_title">RECOVERY UART V3</string>
+    <string name="recovery_v8_desc">Console access for board recovery</string>
+    <string name="recovery_v8_title">RECOVERY UART V8.0</string>
+    <string name="recovery_v9_desc">Multi-chipset automatic brute force USB &amp; BT</string>
+    <string name="recovery_v9_title">RECOVERY UART V9.0 PRO</string>
+    <string name="reverse_eng_desc">VGH/VGL voltage heuristics in .bin files</string>
+    <string name="reverse_eng_title">REVERSE ENGINEERING</string>
+    <string name="right">►</string>
+    <string name="samsung_live_desc">Real-time VGH/VGL voltage adjustment</string>
+    <string name="samsung_live_title">SAMSUNG LIVE (VPMS2SM)</string>
+    <string name="section_analysis">ANALYSIS CENTER</string>
+    <string name="section_command">COMMAND CENTER</string>
+    <string name="section_data">DATA CENTER</string>
+    <string name="section_downloads">DOWNLOAD CENTER</string>
+    <string name="section_editors">VGH VGL EDITORS</string>
+    <string name="section_programmers">PROGRAMMERS</string>
+    <string name="section_remotes">SERVICE REMOTE CONTROLS</string>
+    <string name="section_repair">REPAIR TOOLS</string>
+    <string name="section_uart">UART RECOVERY CONSOLES</string>
+    <string name="section_verification">VERIFICATION TOOLS</string>
+    <string name="smd_color_desc">SMD resistor, capacitor, color code and inductor calculator</string>
+    <string name="smd_color_title">SMD &amp; COLOR CODES</string>
+    <string name="source">Source</string>
+    <string name="spectrum_analyzer_desc">Real-time SDR Radio, spectrum waterfall and demodulator</string>
+    <string name="spectrum_analyzer_title">SPECTRUM ANALYZER</string>
+    <string name="spi_samsung_desc">Search and edit in SPI Flash memories</string>
+    <string name="spi_samsung_title">SAMSUNG VGH/VGL EDITOR</string>
+    <string name="system_access_toolkit">System Access · Tool Kit</string>
+    <string name="terramaster_full_unlocked_toast">FULL Access activated successfully!</string>
+    <string name="terramaster_status_full_active">FULL Mode Activated: Unlimited Downloads</string>
+    <string name="terramaster_status_loading">[ SYSTEM ] Loading TerraMaster interface...</string>
+    <string name="terramaster_status_online">"[ ONLINE ] Session active. Entering 'public'..."</string>
+    <string name="terramaster_wrong_password_toast">Incorrect password. Please try again.</string>
+    <string name="tools">Tools</string>
+    <string name="tv_adb_desc">Remote control tools via ADB</string>
+    <string name="tv_adb_title">TV ADB TOOLS</string>
+    <string name="uart_conexiones_desc">"UART connectors guide and 'No Command' recovery menu"</string>
+    <string name="uart_conexiones_subtitle">Connectors Guide &amp; Recovery Menu</string>
+    <string name="uart_conexiones_title">UART CONNECTIONS</string>
+    <string name="uart_diagram_title">TV UART CONNECTORS DIAGRAM</string>
+    <string name="up">▲</string>
+    <string name="vga_btn_connect_isp">CONNECT ISP</string>
+    <string name="vga_btn_radar">RADAR</string>
+    <string name="vga_btn_read_flash">READ FLASH</string>
+    <string name="vga_btn_save_bin">SAVE BIN</string>
+    <string name="vga_footer_info">SCHEME: VGA 12=SDA, 15=SCL, 5=GND</string>
+    <string name="vga_isp_desc">Flash reading and saving via VGA port</string>
+    <string name="vga_isp_title">VGA ISP MASTER</string>
+    <string name="vga_msg_connect_ch341">Please connect the CH341A programmer</string>
+    <string name="vga_msg_no_processor">No hardware detected on I2C bus (VGA)</string>
+    <string name="vol_down">VOL -</string>
+    <string name="vol_up">VOL +</string>
+</resources>

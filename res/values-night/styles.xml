@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.KaliTV" parent="@style/Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="android:windowBackground">@color/busher_black</item>
+        <item name="android:statusBarColor">@color/busher_black_pure</item>
+        <item name="colorOnPrimary">@color/busher_black_pure</item>
+        <item name="colorOnSecondary">@color/text_white</item>
+        <item name="colorPrimary">@color/busher_yellow</item>
+        <item name="colorPrimaryVariant">@color/busher_yellow_dark</item>
+        <item name="colorSecondary">@color/busher_red</item>
+        <item name="colorSecondaryVariant">@color/busher_red_dark</item>
+    </style>
+    <style name="Theme.MaterialComponents.DayNight.NoActionBar" parent="@style/Theme.MaterialComponents.NoActionBar" />
+</resources>

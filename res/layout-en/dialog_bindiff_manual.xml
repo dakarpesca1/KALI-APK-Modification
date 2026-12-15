@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:background="@color/busher_black_pure" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:padding="16.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <TextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="@color/busher_yellow" android:gravity="center" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="16.0dip" android:text="BINDIFF V3.0 GUIDE" />
+        <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="@color/busher_yellow" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="Objective:" />
+        <TextView android:textColor="@color/text_white" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="12.0dip" android:text="Forensic byte-by-byte comparison of firmware files to detect failures or changes." />
+        <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="@color/busher_red" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="OPERATING LIMITS (⚠️ IMPORTANT):" />
+        <TextView android:textColor="@color/text_white" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:layout_marginBottom="12.0dip" android:text="• Optimized for: BIOS, SPI, and EEPROM.\n• Recommended maximum size: 16 MB.\n• ❌ DO NOT use with eMMC dumps of several GBs to avoid system freezes." />
+        <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="@color/busher_yellow" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="How to Use:" />
+        <TextView android:textColor="@color/text_white" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="12.0dip" android:text="1. LOAD BIN A: Healthy reference file.\n2. LOAD BIN B: File read from the chip.\n3. START: Deep scan of the structure." />
+        <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="@color/busher_yellow" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="Interpretation:" />
+        <TextView android:textColor="@color/text_white" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="12.0dip" android:text="• GREEN (EQUAL): Perfect recording or identical firmware.\n• RED (DIFFERENT): Data corruption, recording noise, or version change." />
+        <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="@color/busher_yellow" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="💡 Professional TIP:" />
+        <TextView android:textColor="@color/text_white" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="If BinDiff shows RED after recording a new SPI, suspect worn-out sectors in the physical chip even if the App gives no error during recording." />
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ListPreference android:entries="@array/supportedFftSizesNames" android:title="@string/prefs_fft_size_title" android:key="prefFftSizes" android:summary="@string/prefs_fft_size_summary" android:entryValues="@array/supportedFftSizesValues" />
+    <ListPreference android:entries="@array/supportedSampleratesNames" android:title="@string/prefs_samplerate_title" android:key="prefSamplerate" android:summary="@string/prefs_samplerate_summary" android:entryValues="@array/supportedSampleratesValues" />
+    <ListPreference android:entries="@array/samplingModeNames" android:title="@string/prefs_sampling_mode_title" android:key="prefDirectSampling" android:summary="@string/prefs_sampling_mode_summary" android:entryValues="@array/samplingModeValues" />
+    <ListPreference android:entries="@array/tuningStepNames" android:title="@string/prefs_freq_step_title" android:key="prefTuningStep" android:summary="@string/prefs_freq_step_summary" android:entryValues="@array/tuningStepValues" />
+    <CheckBoxPreference android:title="@string/pref_filter_width_on_long_click_title" android:key="pref_filter_width_on_long_click" android:summary="@string/pref_filter_width_on_long_click_summary" android:defaultValue="false" />
+    <EditTextPreference android:numeric="integer" android:title="@string/prefs_filter_bandwidth_title" android:key="pref_bandwidthSize" android:summary="@string/prefs_filter_bandwidth_summary" />
+</PreferenceScreen>

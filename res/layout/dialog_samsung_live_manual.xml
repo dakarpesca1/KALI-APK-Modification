@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:background="@color/busher_black_pure" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:padding="16.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <TextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="@color/busher_yellow" android:gravity="center" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="16.0dip" android:text="MANUAL SAMSUNG LIVE (VPMS2SM)" />
+        <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="@color/busher_yellow" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="¿Qué es exactamente?" />
+        <TextView android:textColor="@color/text_white" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="12.0dip" android:text="Es una herramienta de ajuste dinámico por I2C. Permite modificar los voltajes críticos del panel LCD (VGH/VGL) en TIEMPO REAL mientras la pantalla está encendida." />
+        <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="@color/busher_yellow" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="Conexión Física (CH341A):" />
+        <TextView android:textColor="@color/text_white" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="Conecte los cables desde el programador a los puntos SDA/SCL de la T-CON o COF:" />
+        <TextView android:textStyle="bold" android:textColor="@color/busher_red" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:layout_marginBottom="12.0dip" android:text="• SDA: Pin 5 (Programador)\n• SCL: Pin 6 (Programador)\n• GND: Pin 4 (Programador)" />
+        <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="@color/busher_yellow" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="Ubicación:" />
+        <TextView android:textColor="@color/text_white" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="12.0dip" android:text="Se conecta en el socket dedicado a 24XX I2C, posición más cercana a la palanca del CH341A." />
+        <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="@color/busher_yellow" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="Uso Práctico:" />
+        <TextView android:textColor="@color/text_white" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="• Diagnóstico: Ajuste el VGH mientras observa la imagen para eliminar saltos o líneas.\n• Reparación: Una vez estable, deje el valor grabado o realice el bypass físico basado en el voltaje hallado." />
+    </LinearLayout>
+</ScrollView>

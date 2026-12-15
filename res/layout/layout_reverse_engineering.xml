@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:background="#ff121212" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:padding="16.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="16.0dip">
+            <com.google.android.material.button.MaterialButton android:textSize="22.0sp" android:textStyle="bold" android:textColor="#ff000000" android:id="@id/btn_help_report" android:padding="0.0dip" android:layout_width="44.0dip" android:layout_height="44.0dip" android:text="\?" android:insetLeft="0.0dip" android:insetRight="0.0dip" android:insetTop="0.0dip" android:insetBottom="0.0dip" app:backgroundTint="#ffffd600" app:cornerRadius="22.0dip" app:rippleColor="#ffffffff" />
+            <TextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="#ffffd600" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="HEURÍSTICA DE VOLTAJES VGH / VGL (ADN SAMSUNG)" android:layout_marginStart="8.0dip" />
+        </LinearLayout>
+        <com.google.android.material.card.MaterialCardView android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="16.0dip" app:cardBackgroundColor="#ff252525" app:cardCornerRadius="8.0dip">
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:padding="12.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <TextView android:textStyle="bold" android:textColor="#ffffffff" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="MODO SELECCIÓN" android:layout_weight="1.0" />
+                <com.google.android.material.switchmaterial.SwitchMaterial android:textSize="12.0sp" android:textColor="#ffaaaaaa" android:id="@id/switch_reverse_mode" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="MODO EXPERTO" app:thumbTint="#ffffd600" app:trackTint="#ff555555" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+        <com.google.android.material.card.MaterialCardView android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="16.0dip" app:cardBackgroundColor="#ff1e1e1e" app:cardCornerRadius="12.0dip" app:strokeColor="#ffffd600" app:strokeWidth="1.0dip">
+            <LinearLayout android:orientation="vertical" android:padding="16.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <LinearLayout android:orientation="vertical" android:id="@id/container_factory_mode" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                    <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="#ffffd600" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="8.0dip" android:text="MODO FÁBRICA: VALORES ESTÁNDAR" />
+                    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                        <LinearLayout android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginEnd="8.0dip">
+                            <TextView android:textSize="12.0sp" android:textColor="#ffffffff" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="VGH Fábrica" />
+                            <Spinner android:gravity="center" android:id="@id/spinner_factory_vgh" android:background="@android:drawable/editbox_background_normal" android:padding="0.0dip" android:layout_width="fill_parent" android:layout_height="55.0dip" android:backgroundTint="#ffffd600" />
+                        </LinearLayout>
+                        <LinearLayout android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+                            <TextView android:textSize="12.0sp" android:textColor="#ffffffff" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="VGL Fábrica" />
+                            <Spinner android:gravity="center" android:id="@id/spinner_factory_vgl" android:background="@android:drawable/editbox_background_normal" android:padding="0.0dip" android:layout_width="fill_parent" android:layout_height="55.0dip" android:backgroundTint="#ffffd600" />
+                        </LinearLayout>
+                    </LinearLayout>
+                </LinearLayout>
+                <LinearLayout android:orientation="vertical" android:id="@id/container_expert_mode" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                    <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="#ffffd600" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="8.0dip" android:text="MODO EXPERTO: AJUSTE DE PRECISIÓN" />
+                    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                        <LinearLayout android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+                            <TextView android:textSize="12.0sp" android:textColor="#ffffffff" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="VGH Medido" />
+                            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                                <com.google.android.material.button.MaterialButton android:textStyle="bold" android:textColor="#ff000000" android:id="@id/btn_target_vgh_minus" android:padding="0.0dip" android:layout_width="32.0dip" android:layout_height="32.0dip" android:text="-" android:insetLeft="0.0dip" android:insetRight="0.0dip" android:insetTop="0.0dip" android:insetBottom="0.0dip" android:backgroundTint="#ffffd600" app:cornerRadius="4.0dip" app:iconPadding="0.0dip" style="?materialButtonStyle" />
+                                <SeekBar android:id="@id/seek_target_vgh" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" android:progressTint="#ffffd600" android:thumbTint="#ffffd600" />
+                                <com.google.android.material.button.MaterialButton android:textStyle="bold" android:textColor="#ff000000" android:id="@id/btn_target_vgh_plus" android:padding="0.0dip" android:layout_width="32.0dip" android:layout_height="32.0dip" android:text="+" android:insetLeft="0.0dip" android:insetRight="0.0dip" android:insetTop="0.0dip" android:insetBottom="0.0dip" android:backgroundTint="#ffffd600" app:cornerRadius="4.0dip" app:iconPadding="0.0dip" style="?materialButtonStyle" />
+                            </LinearLayout>
+                            <TextView android:textSize="12.0sp" android:textStyle="bold" android:textColor="#ffffd600" android:id="@id/tv_val_target_vgh" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Medido: -- V" />
+                        </LinearLayout>
+                        <LinearLayout android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginStart="8.0dip">
+                            <TextView android:textSize="12.0sp" android:textColor="#ffffffff" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="VGL Medido" />
+                            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                                <com.google.android.material.button.MaterialButton android:textStyle="bold" android:textColor="#ff000000" android:id="@id/btn_target_vgl_minus" android:padding="0.0dip" android:layout_width="32.0dip" android:layout_height="32.0dip" android:text="-" android:insetLeft="0.0dip" android:insetRight="0.0dip" android:insetTop="0.0dip" android:insetBottom="0.0dip" android:backgroundTint="#ffffd600" app:cornerRadius="4.0dip" app:iconPadding="0.0dip" style="?materialButtonStyle" />
+                                <SeekBar android:id="@id/seek_target_vgl" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" android:progressTint="#ffffd600" android:thumbTint="#ffffd600" />
+                                <com.google.android.material.button.MaterialButton android:textStyle="bold" android:textColor="#ff000000" android:id="@id/btn_target_vgl_plus" android:padding="0.0dip" android:layout_width="32.0dip" android:layout_height="32.0dip" android:text="+" android:insetLeft="0.0dip" android:insetRight="0.0dip" android:insetTop="0.0dip" android:insetBottom="0.0dip" android:backgroundTint="#ffffd600" app:cornerRadius="4.0dip" app:iconPadding="0.0dip" style="?materialButtonStyle" />
+                            </LinearLayout>
+                            <TextView android:textSize="12.0sp" android:textStyle="bold" android:textColor="#ffffd600" android:id="@id/tv_val_target_vgl" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Medido: -- V" />
+                        </LinearLayout>
+                    </LinearLayout>
+                </LinearLayout>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="8.0dip">
+            <Button android:enabled="false" android:textColor="#ff555555" android:id="@id/btn_load_bin" android:layout_width="0.0dip" android:layout_height="60.0dip" android:text="ANÁLISIS CON VOLTAJE" android:layout_weight="1.0" android:layout_marginEnd="4.0dip" android:backgroundTint="#ff222222" />
+            <Button android:textColor="#ff000000" android:id="@id/btn_brute_force" android:layout_width="0.0dip" android:layout_height="60.0dip" android:text="FUERZA BRUTA (ADN)" android:layout_weight="1.0" android:layout_marginStart="4.0dip" android:backgroundTint="#ffffd600" />
+        </LinearLayout>
+        <TextView android:textColor="#ffffd600" android:gravity="center" android:id="@id/tv_file_info" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="16.0dip" android:text="Esperando voltajes de referencia..." />
+        <FrameLayout android:background="#ff000000" android:layout_width="fill_parent" android:layout_height="150.0dip" android:layout_marginBottom="16.0dip">
+            <ImageView android:padding="20.0dip" android:layout_width="fill_parent" android:layout_height="fill_parent" android:src="@drawable/kali" android:scaleType="centerInside" android:alpha="0.15" />
+            <ScrollView android:id="@id/reverse_log_scroll" android:layout_width="fill_parent" android:layout_height="fill_parent">
+                <TextView android:textSize="10.0sp" android:textColor="#ff00ff00" android:id="@id/tv_reverse_log" android:padding="8.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:fontFamily="monospace" />
+            </ScrollView>
+        </FrameLayout>
+        <TextView android:textStyle="bold" android:textColor="#ffffffff" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="8.0dip" android:text="RESULTADOS ENCONTRADOS (MÁX. 3)" />
+        <LinearLayout android:orientation="vertical" android:id="@id/container_candidates" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+        <Button android:enabled="false" android:textColor="#ff000000" android:id="@id/btn_save_patched_bin" android:layout_width="fill_parent" android:layout_height="60.0dip" android:layout_marginTop="16.0dip" android:text="GUARDAR ARCHIVO PARCHEADO" android:backgroundTint="#ffffd600" />
+    </LinearLayout>
+</ScrollView>

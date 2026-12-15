@@ -1,0 +1,192 @@
+.class Lmarto/androsdr2/SDRTouchMain$5;
+.super Ljava/lang/Object;
+.source "r8-map-id-21ed215efc842f0e6cefb35def418839acedab0bd7edaf3702d9db371525694a"
+
+# interfaces
+.implements Landroid/content/DialogInterface$OnClickListener;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lmarto/androsdr2/SDRTouchMain;->showWaterfallPaletteDialog()V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x1
+    name = null
+.end annotation
+
+
+# instance fields
+.field final synthetic this$0:Lmarto/androsdr2/SDRTouchMain;
+
+
+# direct methods
+.method public constructor <init>(Lmarto/androsdr2/SDRTouchMain;)V
+    .locals 0
+
+    .line 1
+    iput-object p1, p0, Lmarto/androsdr2/SDRTouchMain$5;->this$0:Lmarto/androsdr2/SDRTouchMain;
+
+    .line 2
+    .line 3
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 4
+    .line 5
+    .line 6
+    return-void
+    .line 7
+    .line 8
+    .line 9
+    .line 10
+    .line 11
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+.end method
+
+
+# virtual methods
+.method public onClick(Landroid/content/DialogInterface;I)V
+    .locals 2
+
+    .line 1
+    iget-object v0, p0, Lmarto/androsdr2/SDRTouchMain$5;->this$0:Lmarto/androsdr2/SDRTouchMain;
+
+    .line 2
+    .line 3
+    invoke-static {v0}, Lmarto/androsdr2/SDRTouchMain;->u(Lmarto/androsdr2/SDRTouchMain;)Lmarto/tools/gui/SDRAreaDisplay_Android;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
+
+    .line 7
+    if-eqz v0, :cond_0
+
+    .line 8
+    .line 9
+    iget-object v0, p0, Lmarto/androsdr2/SDRTouchMain$5;->this$0:Lmarto/androsdr2/SDRTouchMain;
+
+    .line 10
+    .line 11
+    invoke-static {v0}, Lmarto/androsdr2/SDRTouchMain;->u(Lmarto/androsdr2/SDRTouchMain;)Lmarto/tools/gui/SDRAreaDisplay_Android;
+
+    .line 12
+    .line 13
+    .line 14
+    move-result-object v0
+
+    .line 15
+    invoke-virtual {v0, p2}, Lmarto/tools/gui/SDRAreaDisplay_Android;->setWaterfallPalette(I)V
+
+    .line 16
+    .line 17
+    .line 18
+    iget-object p0, p0, Lmarto/androsdr2/SDRTouchMain$5;->this$0:Lmarto/androsdr2/SDRTouchMain;
+
+    .line 19
+    .line 20
+    const-string v0, "SDRTouchMain"
+
+    .line 21
+    .line 22
+    const/4 v1, 0x0
+
+    .line 23
+    invoke-virtual {p0, v0, v1}, Landroid/content/Context;->getSharedPreferences(Ljava/lang/String;I)Landroid/content/SharedPreferences;
+
+    .line 24
+    .line 25
+    .line 26
+    move-result-object p0
+
+    .line 27
+    invoke-interface {p0}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+
+    .line 28
+    .line 29
+    .line 30
+    move-result-object p0
+
+    .line 31
+    const-string v0, "waterfall_palette_idx"
+
+    .line 32
+    .line 33
+    invoke-interface {p0, v0, p2}, Landroid/content/SharedPreferences$Editor;->putInt(Ljava/lang/String;I)Landroid/content/SharedPreferences$Editor;
+
+    .line 34
+    .line 35
+    .line 36
+    move-result-object p0
+
+    .line 37
+    invoke-interface {p0}, Landroid/content/SharedPreferences$Editor;->apply()V
+
+    .line 38
+    .line 39
+    .line 40
+    :cond_0
+    invoke-interface {p1}, Landroid/content/DialogInterface;->dismiss()V
+
+    .line 41
+    .line 42
+    .line 43
+    return-void
+    .line 44
+    .line 45
+    .line 46
+    .line 47
+    .line 48
+    .line 49
+    .line 50
+    .line 51
+    .line 52
+    .line 53
+    .line 54
+    .line 55
+    .line 56
+    .line 57
+    .line 58
+    .line 59
+    .line 60
+    .line 61
+    .line 62
+    .line 63
+    .line 64
+    .line 65
+    .line 66
+    .line 67
+    .line 68
+    .line 69
+    .line 70
+    .line 71
+.end method

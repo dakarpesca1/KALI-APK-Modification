@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:background="@color/busher_black_pure" android:layout_width="fill_parent" android:layout_height="fill_parent" android:fillViewport="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:padding="16.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dip">
+            <ImageButton android:id="@id/btnHelpBinDiff" android:background="?selectableItemBackgroundBorderless" android:layout_width="40.0dip" android:layout_height="40.0dip" android:src="@android:drawable/ic_menu_help" android:contentDescription="Ayuda BinDiff" android:layout_alignParentStart="true" app:tint="@color/busher_yellow" />
+            <TextView android:textSize="22.0sp" android:textStyle="bold" android:textColor="@color/busher_yellow" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="BINDIFF V3.0" android:layout_centerInParent="true" />
+        </RelativeLayout>
+        <TextView android:textSize="12.0sp" android:textColor="@color/text_white" android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Comparador Binario Forense" android:alpha="0.7" />
+        <LinearLayout android:orientation="vertical" android:background="@color/busher_black" android:padding="12.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="24.0dip">
+            <Button android:id="@id/btnLoadBin1" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/btn_load_bin_a" style="@style/BusherButton" />
+            <TextView android:textSize="11.0sp" android:textColor="@color/text_white" android:id="@id/tvBin1Info" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:text="Archivo A: No seleccionado" />
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:background="@color/busher_black" android:padding="12.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dip">
+            <Button android:id="@id/btnLoadBin2" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/btn_load_bin_b" style="@style/BusherButton" />
+            <TextView android:textSize="11.0sp" android:textColor="@color/text_white" android:id="@id/tvBin2Info" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:text="Archivo B: No seleccionado" />
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:id="@id/containerDiffProgress" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="24.0dip">
+            <TextView android:textSize="14.0sp" android:textColor="@color/busher_yellow" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Progreso de Análisis:" />
+            <ProgressBar android:id="@id/progressDiff1" android:layout_width="fill_parent" android:layout_height="8.0dip" android:layout_marginTop="8.0dip" android:progressDrawable="@drawable/progress_custom" style="?android:progressBarStyleHorizontal" />
+            <ProgressBar android:id="@id/progressDiff2" android:layout_width="fill_parent" android:layout_height="4.0dip" android:layout_marginTop="4.0dip" android:progressDrawable="@drawable/progress_custom" android:alpha="0.7" style="?android:progressBarStyleHorizontal" />
+            <TextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="@color/white" android:gravity="center" android:id="@id/tvDiffStatus" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dip" android:text="ESPERANDO..." />
+        </LinearLayout>
+        <Button android:enabled="false" android:id="@id/btnStartDiff" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="24.0dip" android:text="@string/btn_start_diff" android:backgroundTint="@color/busher_red" style="@style/BusherButton" />
+        <Button android:id="@id/btnResetDiff" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:text="@string/btn_new_diff" style="@style/BusherButton.Red" />
+    </LinearLayout>
+</ScrollView>

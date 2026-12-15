@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="#ff051205" android:padding="16.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="11.0sp" android:textStyle="bold" android:textColor="#ff00ff41" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="NOMBRE DEL ARCHIVO .BIN A GUARDAR:" android:fontFamily="monospace" />
+    <EditText android:textSize="12.0sp" android:textColor="#ff00ff41" android:textColorHint="#ff009922" android:id="@id/etSaveName" android:background="@drawable/bg_console_box" android:paddingLeft="10.0dip" android:paddingRight="10.0dip" android:layout_width="fill_parent" android:layout_height="40.0dip" android:layout_marginTop="6.0dip" android:hint="MODIFIED_archivo.bin" android:inputType="text" android:fontFamily="monospace" android:paddingHorizontal="10.0dip" />
+</LinearLayout>

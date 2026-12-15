@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/layout_firmware_downloads" android:background="#ff0a0e0a" android:padding="12.0dip" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="#ff00ff66" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/downloads_header_title" android:fontFamily="monospace" />
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:background="#ff121a12" android:padding="8.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dip">
+        <TextView android:textSize="13.0sp" android:textStyle="bold" android:textColor="#ff00ff66" android:id="@id/tvDownloadCount" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/downloads_today_format" android:layout_weight="1.0" android:fontFamily="monospace" />
+        <Button android:textSize="11.0sp" android:textStyle="bold" android:textColor="#ff00ff66" android:id="@id/btnFullDownload" android:layout_width="wrap_content" android:layout_height="38.0dip" android:text="@string/btn_full_access" android:fontFamily="monospace" android:backgroundTint="#ff121a12" />
+    </LinearLayout>
+    <ProgressBar android:id="@id/progressBar" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="4.0dip" android:layout_marginTop="6.0dip" android:indeterminate="true" android:indeterminateTint="#ff00ff66" style="?android:progressBarStyleHorizontal" />
+    <TextView android:textSize="11.0sp" android:textColor="#ff66cc88" android:id="@id/tvStatus" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:text="@string/connecting_terramaster_server" android:fontFamily="monospace" />
+    <FrameLayout android:background="#ff0a0e0a" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_marginTop="6.0dip" android:layout_weight="1.0">
+        <WebView android:id="@id/webView" android:background="#ff0a0e0a" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    </FrameLayout>
+</LinearLayout>

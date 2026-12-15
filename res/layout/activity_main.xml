@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="@color/busher_black_pure" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include android:id="@id/layout_home" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="fill_parent" layout="@layout/activity_home" />
+    <ScrollView android:id="@id/layout_i2c" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" android:fillViewport="true">
+        <LinearLayout android:orientation="vertical" android:padding="12.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dip">
+                <ImageButton android:id="@id/btnHelpSamsungLive" android:background="@drawable/remote_button_circular" android:padding="6.0dip" android:layout_width="32.0dip" android:layout_height="32.0dip" android:src="@android:drawable/ic_menu_help" android:scaleType="fitCenter" android:layout_centerVertical="true" android:layout_alignParentStart="true" app:tint="@color/busher_yellow" />
+                <TextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="@color/busher_yellow" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="SAMSUNG LIVE" android:layout_centerInParent="true" android:fontFamily="monospace" />
+            </RelativeLayout>
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dip">
+                <View android:layout_width="0.0dip" android:layout_height="0.0dip" android:layout_weight="1.0" />
+                <Button android:id="@id/connectButton" android:paddingLeft="24.0dip" android:paddingRight="24.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/btn_connect" android:paddingHorizontal="24.0dip" style="@style/BusherButton" />
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:background="@color/busher_black" android:padding="12.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="24.0dip">
+                <TextView android:textSize="22.0sp" android:textStyle="bold" android:textColor="@color/busher_yellow" android:id="@id/vghLabel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="VGH: -- V" />
+                <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dip">
+                    <Button android:textSize="24.0sp" android:id="@id/btnVghMinus" android:layout_width="0.0dip" android:layout_height="50.0dip" android:text="-" android:layout_weight="1.0" style="@style/BusherButton" />
+                    <View android:layout_width="12.0dip" android:layout_height="0.0dip" />
+                    <Button android:textSize="24.0sp" android:id="@id/btnVghPlus" android:layout_width="0.0dip" android:layout_height="50.0dip" android:text="+" android:layout_weight="1.0" style="@style/BusherButton" />
+                </LinearLayout>
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:background="@color/busher_black" android:padding="12.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dip">
+                <TextView android:textSize="22.0sp" android:textStyle="bold" android:textColor="@color/busher_yellow" android:id="@id/vglLabel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="VGL: -- V" />
+                <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dip">
+                    <Button android:textSize="24.0sp" android:id="@id/btnVglMinus" android:layout_width="0.0dip" android:layout_height="50.0dip" android:text="-" android:layout_weight="1.0" style="@style/BusherButton" />
+                    <View android:layout_width="12.0dip" android:layout_height="0.0dip" />
+                    <Button android:textSize="24.0sp" android:id="@id/btnVglPlus" android:layout_width="0.0dip" android:layout_height="50.0dip" android:text="+" android:layout_weight="1.0" style="@style/BusherButton" />
+                </LinearLayout>
+            </LinearLayout>
+            <Button android:id="@id/clearLogButton" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dip" android:text="@string/btn_clear_log" style="@style/BusherButton.Red" />
+            <FrameLayout android:background="@color/log_bg" android:layout_width="fill_parent" android:layout_height="150.0dip" android:layout_marginTop="12.0dip">
+                <ImageView android:padding="12.0dip" android:layout_width="fill_parent" android:layout_height="fill_parent" android:src="@drawable/kali_hacker" android:scaleType="centerInside" android:alpha="0.1" />
+                <ScrollView android:id="@id/logScroll" android:layout_width="fill_parent" android:layout_height="fill_parent">
+                    <TextView android:textSize="10.0sp" android:textColor="@color/busher_yellow" android:id="@id/logText" android:padding="10.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:fontFamily="monospace" />
+                </ScrollView>
+            </FrameLayout>
+        </LinearLayout>
+    </ScrollView>
+    <ScrollView android:id="@id/layout_multi_editor" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" android:fillViewport="true">
+        <LinearLayout android:orientation="vertical" android:padding="12.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dip">
+                <ImageButton android:id="@id/btnHelpMultiEditor" android:background="@drawable/remote_button_circular" android:padding="6.0dip" android:layout_width="32.0dip" android:layout_height="32.0dip" android:src="@android:drawable/ic_menu_help" android:scaleType="fitCenter" android:layout_centerVertical="true" android:layout_alignParentStart="true" app:tint="@color/busher_yellow" />
+                <TextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="@color/busher_yellow" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="MULTI-EDITOR I2C" android:layout_centerInParent="true" android:fontFamily="monospace" />
+            </RelativeLayout>
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dip">
+                <ImageButton android:id="@id/btnMultiDetect" android:background="@android:color/transparent" android:padding="0.0dip" android:layout_width="0.0dip" android:layout_height="48.0dip" android:src="@drawable/radar" android:scaleType="fitCenter" android:layout_weight="1.0" android:contentDescription="Lanzar Radar I2C" android:layout_marginEnd="8.0dip" />
+                <Button android:id="@id/btnMultiConnect" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/btn_connect" android:layout_weight="1.0" style="@style/BusherButton" />
+            </LinearLayout>
+            <com.google.android.material.textfield.TextInputLayout android:textColorHint="@color/busher_yellow" android:id="@id/tilPmicSelector" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dip" android:hint="Seleccione Chip PMIC" app:boxBackgroundColor="@color/busher_black" app:boxStrokeColor="@color/busher_yellow" app:boxStrokeWidth="2.0dip" app:boxStrokeWidthFocused="2.0dip" app:hintTextColor="@color/busher_yellow" style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox.ExposedDropdownMenu">
+                <AutoCompleteTextView android:textColor="@color/busher_yellow" android:id="@id/autoPmicChip" android:background="@null" android:padding="16.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:inputType="text" android:dropDownAnchor="@id/tilPmicSelector" android:dropDownHeight="300.0dip" />
+            </com.google.android.material.textfield.TextInputLayout>
+            <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dip">
+                <Button android:id="@id/btnMultiRead" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/btn_read_pmic" android:layout_weight="1.0" android:layout_marginEnd="4.0dip" style="@style/BusherButton" />
+                <Button android:enabled="false" android:id="@id/btnMultiWrite" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/btn_write_pmic" android:layout_weight="1.0" android:layout_marginStart="4.0dip" style="@style/BusherButton" />
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:id="@id/containerMultiSliders" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="24.0dip">
+                <TextView android:textColor="@color/white" android:id="@id/tvMultiVgh" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:text="VGH: --" />
+                <SeekBar android:id="@id/seekMultiVgh" android:layout_width="fill_parent" android:layout_height="wrap_content" android:progressTint="@color/busher_red" android:thumbTint="@color/busher_yellow" />
+                <TextView android:textColor="@color/white" android:id="@id/tvMultiVgl" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:text="VGL: --" />
+                <SeekBar android:id="@id/seekMultiVgl" android:layout_width="fill_parent" android:layout_height="wrap_content" android:progressTint="@color/busher_yellow" android:thumbTint="@color/busher_red" />
+                <TextView android:textColor="@color/white" android:id="@id/tvMultiVgl2" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:text="VGL2: --" />
+                <SeekBar android:id="@id/seekMultiVgl2" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:progressTint="@color/white" android:thumbTint="@color/busher_yellow" />
+                <TextView android:textColor="@color/white" android:id="@id/tvMultiVcom" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:text="VCOM: --" />
+                <SeekBar android:id="@id/seekMultiVcom" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:progressTint="@color/busher_yellow" android:thumbTint="@color/busher_red" />
+            </LinearLayout>
+            <Button android:id="@id/btnMultiClearLog" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dip" android:text="@string/btn_clear_log" style="@style/BusherButton.Red" />
+            <FrameLayout android:background="@color/log_bg" android:layout_width="fill_parent" android:layout_height="150.0dip" android:layout_marginTop="12.0dip">
+                <ImageView android:padding="12.0dip" android:layout_width="fill_parent" android:layout_height="fill_parent" android:src="@drawable/kali_hacker" android:scaleType="centerInside" android:alpha="0.1" />
+                <ScrollView android:id="@id/multiLogScroll" android:layout_width="fill_parent" android:layout_height="fill_parent">
+                    <TextView android:textSize="10.0sp" android:textColor="@color/busher_yellow" android:id="@id/tvMultiLog" android:padding="10.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:fontFamily="monospace" />
+                </ScrollView>
+            </FrameLayout>
+            <View android:layout_width="fill_parent" android:layout_height="200.0dip" />
+        </LinearLayout>
+    </ScrollView>
+    <LinearLayout android:orientation="vertical" android:id="@id/layout_spi" android:padding="12.0dip" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dip">
+            <ImageButton android:id="@id/btnHelpSpiEditor" android:background="@drawable/remote_button_circular" android:padding="6.0dip" android:layout_width="32.0dip" android:layout_height="32.0dip" android:src="@android:drawable/ic_menu_help" android:scaleType="fitCenter" android:layout_centerVertical="true" android:layout_alignParentStart="true" app:tint="@color/busher_yellow" />
+            <TextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="@color/busher_yellow" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="SAMSUNG SPI VGH / VGL EDITOR" android:layout_centerInParent="true" android:fontFamily="monospace" />
+        </RelativeLayout>
+        <LinearLayout android:gravity="end" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip">
+            <Button android:id="@id/btnSpiConnect" android:paddingLeft="24.0dip" android:paddingRight="24.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/btn_connect" android:paddingHorizontal="24.0dip" style="@style/BusherButton" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dip">
+            <Button android:textSize="10.0sp" android:id="@id/btnSpiRead" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="🔎 AUTO DETECTAR" android:layout_weight="1.0" android:layout_marginEnd="2.0dip" style="@style/BusherButton" />
+            <Button android:textSize="10.0sp" android:id="@id/btnSpiSelectModel" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="📋 ELEGIR MODELO" android:layout_weight="1.0" android:layout_marginStart="2.0dip" android:layout_marginEnd="2.0dip" style="@style/BusherButton" />
+            <Button android:textSize="10.0sp" android:id="@id/btnSpiRestore" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/btn_restore" android:layout_weight="1.0" android:layout_marginStart="2.0dip" style="@style/BusherButton" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dip">
+            <Button android:textSize="11.0sp" android:id="@id/btnSpiLoadBin" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="📂 CARGAR BIN" android:layout_weight="1.0" android:layout_marginEnd="4.0dip" style="@style/BusherButton" />
+            <Button android:textSize="11.0sp" android:id="@id/btnSpiSaveBin" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="💾 GUARDAR BIN" android:layout_weight="1.0" android:layout_marginStart="4.0dip" style="@style/BusherButton" />
+        </LinearLayout>
+        <TextView android:textSize="12.0sp" android:textStyle="italic" android:textColor="@color/text_white" android:id="@id/tvModelInfo" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:text="" />
+        <LinearLayout android:orientation="vertical" android:id="@id/container_spi_vgh" android:background="@color/busher_black" android:padding="10.0dip" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dip">
+            <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="@color/busher_yellow" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="VGH" />
+            <TextView android:textSize="17.0sp" android:textStyle="bold" android:textColor="@color/text_white" android:id="@id/tvVghValue" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="-- V   (Hex: --)" />
+            <SeekBar android:enabled="false" android:id="@id/seekVgh" android:layout_width="fill_parent" android:layout_height="wrap_content" android:max="113" android:progressTint="@color/busher_red" android:thumbTint="@color/busher_yellow" />
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:id="@id/container_spi_vgl" android:background="@color/busher_black" android:padding="10.0dip" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip">
+            <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="@color/busher_yellow" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="VGL" />
+            <TextView android:textSize="17.0sp" android:textStyle="bold" android:textColor="@color/text_white" android:id="@id/tvVglValue" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="-- V   (Hex: --)" />
+            <SeekBar android:enabled="false" android:id="@id/seekVgl" android:layout_width="fill_parent" android:layout_height="wrap_content" android:max="53" android:progressTint="@color/busher_yellow" android:thumbTint="@color/busher_red" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dip">
+            <Button android:enabled="false" android:id="@id/btnWrite" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/btn_write" android:layout_weight="1.0" android:layout_marginEnd="4.0dip" style="@style/BusherButton" />
+            <Button android:id="@id/btnSpiClearLog" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/btn_clear_log" android:layout_weight="1.0" android:layout_marginStart="4.0dip" style="@style/BusherButton.Red" />
+        </LinearLayout>
+        <FrameLayout android:background="@color/log_bg" android:layout_width="fill_parent" android:layout_height="150.0dip" android:layout_marginTop="12.0dip">
+            <ImageView android:padding="12.0dip" android:layout_width="fill_parent" android:layout_height="fill_parent" android:src="@drawable/kali_hacker" android:scaleType="centerInside" android:alpha="0.1" />
+            <ScrollView android:id="@id/spiLogScroll" android:layout_width="fill_parent" android:layout_height="fill_parent">
+                <TextView android:textSize="10.0sp" android:textColor="@color/busher_yellow" android:id="@id/tvLog" android:padding="10.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:fontFamily="monospace" />
+            </ScrollView>
+        </FrameLayout>
+    </LinearLayout>
+    <include android:id="@id/layout_programador" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" layout="@layout/layout_programador" />
+    <include android:id="@id/layout_samsung_service" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" layout="@layout/activity_samsung_service" />
+    <include android:id="@id/layout_uart_recovery" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" layout="@layout/activity_uart_recovery" />
+    <include android:id="@id/layout_recovery_v9" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" layout="@layout/layout_recovery_v9_pro" />
+    <androidx.compose.ui.platform.ComposeView android:id="@id/layout_esp32_flasher" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <androidx.compose.ui.platform.ComposeView android:id="@id/layout_emmc_isp" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <include android:id="@id/layout_reverse_engineering" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" layout="@layout/layout_reverse_engineering" />
+    <include android:id="@id/layout_bindiff" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" layout="@layout/layout_bindiff" />
+    <androidx.compose.ui.platform.ComposeView android:id="@id/layout_led_calculator" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <include android:id="@id/layout_division_repair" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" layout="@layout/layout_division_repair" />
+    <include android:id="@id/layout_pmic_db" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" layout="@layout/layout_pmic_database" />
+    <androidx.compose.ui.platform.ComposeView android:id="@id/layout_universal_database" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <androidx.compose.ui.platform.ComposeView android:id="@id/layout_hdmi_repair" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <include android:id="@id/layout_adb_tools" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" layout="@layout/layout_adb_tools" />
+    <androidx.compose.ui.platform.ComposeView android:id="@id/layout_vga_isp" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <androidx.compose.ui.platform.ComposeView android:id="@id/layout_panel_master" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <include android:id="@id/layout_firmware_downloads" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" layout="@layout/layout_firmware_downloads" />
+    <include android:id="@id/layout_hex_editor_v2" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" layout="@layout/layout_hex_editor_v2" />
+</FrameLayout>

@@ -1,0 +1,364 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:background="@color/busher_black_pure" android:layout_width="fill_parent" android:layout_height="fill_parent" android:fillViewport="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <FrameLayout android:layout_width="fill_parent" android:layout_height="240.0dip">
+            <ImageView android:id="@id/imgHeaderLogo" android:padding="16.0dip" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="fill_parent" android:src="@drawable/kali_hacker" android:scaleType="centerInside" android:alpha="1.0" />
+            <View android:background="@drawable/header_gradient_overlay" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+            <Button android:textSize="9.0sp" android:textColor="@color/white" android:id="@id/btnLanguageSwitch" android:paddingLeft="6.0dip" android:paddingRight="6.0dip" android:layout_width="wrap_content" android:layout_height="28.0dip" android:layout_margin="12.0dip" android:minWidth="0.0dip" android:minHeight="0.0dip" android:text="@string/lang_toggle" android:insetTop="0.0dip" android:insetBottom="0.0dip" android:fontFamily="monospace" android:backgroundTint="@color/busher_yellow_dark" android:paddingHorizontal="6.0dip" />
+            <LinearLayout android:gravity="bottom|center" android:orientation="vertical" android:padding="24.0dip" android:layout_width="fill_parent" android:layout_height="fill_parent">
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                    <ImageView android:id="@id/imgMainAnchor" android:background="?selectableItemBackgroundBorderless" android:focusable="true" android:clickable="true" android:layout_width="28.0dip" android:layout_height="28.0dip" android:src="@drawable/ic_anchor" android:layout_marginEnd="8.0dip" />
+                    <TextView android:textSize="28.0sp" android:textStyle="bold" android:textColor="@color/busher_yellow" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="KALI TV" android:layout_weight="1.0" android:fontFamily="monospace" />
+                </LinearLayout>
+                <TextView android:textSize="13.0sp" android:textColor="@color/text_white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dip" android:text="@string/system_access_toolkit" android:alpha="0.7" android:fontFamily="monospace" />
+            </LinearLayout>
+        </FrameLayout>
+        <View android:background="@color/busher_yellow" android:layout_width="fill_parent" android:layout_height="2.0dip" android:alpha="0.3" />
+        <LinearLayout android:orientation="vertical" android:padding="20.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="@color/busher_yellow" android:id="@id/headerKit" android:background="?selectableItemBackground" android:padding="8.0dip" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="8.0dip" android:text="@string/section_editors" />
+            <LinearLayout android:orientation="vertical" android:id="@id/containerKit" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <LinearLayout android:orientation="horizontal" android:id="@id/cardSamsungLive" android:background="@color/busher_black" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="6.0dip">
+                    <View android:background="@color/busher_yellow" android:layout_width="6.0dip" android:layout_height="fill_parent" />
+                    <LinearLayout android:orientation="vertical" android:padding="16.0dip" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+                        <TextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="@color/text_white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/samsung_live_title" />
+                        <TextView android:textSize="13.0sp" android:textColor="@color/text_white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:text="@string/samsung_live_desc" android:alpha="0.6" />
+                    </LinearLayout>
+                </LinearLayout>
+                <LinearLayout android:orientation="horizontal" android:id="@id/cardMultiEditor" android:background="@color/busher_black" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dip">
+                    <View android:background="@color/busher_red" android:layout_width="6.0dip" android:layout_height="fill_parent" />
+                    <LinearLayout android:orientation="vertical" android:padding="16.0dip" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+                        <TextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="@color/text_white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/multi_editor_title" />
+                        <TextView android:textSize="13.0sp" android:textColor="@color/text_white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:text="@string/multi_editor_desc" android:alpha="0.6" />
+                    </LinearLayout>
+                </LinearLayout>
+                <LinearLayout android:orientation="horizontal" android:id="@id/cardSpiSamsung" android:background="@color/busher_black" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dip">
+                    <View android:background="@color/busher_yellow" android:layout_width="6.0dip" android:layout_height="fill_parent" />
+                    <LinearLayout android:orientation="vertical" android:padding="16.0dip" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+                        <TextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="@color/text_white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/spi_samsung_title" />
+                        <TextView android:textSize="13.0sp" android:textColor="@color/text_white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:text="@string/spi_samsung_desc" android:alpha="0.6" />
+                    </LinearLayout>
+                </LinearLayout>
+            </LinearLayout>
+            <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="@color/busher_yellow" android:id="@id/headerProgramadores" android:background="?selectableItemBackground" android:padding="8.0dip" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" android:layout_marginBottom="8.0dip" android:text="@string/section_programmers" />
+            <LinearLayout android:orientation="vertical" android:id="@id/containerProgramadores" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <LinearLayout android:orientation="horizontal" android:id="@id/cardProgramador" android:background="@color/busher_black" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="6.0dip">
+                    <View android:background="@color/busher_red" android:layout_width="6.0dip" android:layout_height="fill_parent" />
+                    <LinearLayout android:orientation="vertical" android:padding="16.0dip" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+                        <TextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="@color/text_white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/programmer_title" />
+                        <TextView android:textSize="13.0sp" android:textColor="@color/text_white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:text="@string/programmer_desc" android:alpha="0.6" />
+                    </LinearLayout>
+                </LinearLayout>
+                <LinearLayout android:orientation="horizontal" android:id="@id/cardEmmcIsp" android:background="@color/busher_black" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dip">
+                    <View android:background="@color/busher_yellow" android:layout_width="6.0dip" android:layout_height="fill_parent" />
+                    <LinearLayout android:orientation="vertical" android:padding="16.0dip" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+                        <TextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="@color/text_white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/emmc_isp_title" />
+                        <TextView android:textSize="13.0sp" android:textColor="@color/text_white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:text="@string/emmc_isp_desc" android:alpha="0.6" />
+                    </LinearLayout>
+                </LinearLayout>
+                <LinearLayout android:orientation="horizontal" android:id="@id/cardEsp32Flasher" android:background="@color/busher_black" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dip">
+                    <View android:background="@color/busher_red" android:layout_width="6.0dip" android:layout_height="fill_parent" />
+                    <LinearLayout android:orientation="vertical" android:padding="16.0dip" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+                        <TextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="@color/text_white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/esp32_flasher_title" />
+                        <TextView android:textSize="13.0sp" android:textColor="@color/text_white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:text="@string/esp32_flasher_desc" android:alpha="0.6" />
+                    </LinearLayout>
+                </LinearLayout>
+            </LinearLayout>
+            <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="@color/busher_yellow" android:id="@id/headerVerificacion" android:background="?selectableItemBackground" android:padding="8.0dip" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" android:layout_marginBottom="8.0dip" android:text="@string/section_verification" />
+            <LinearLayout android:orientation="vertical" android:id="@id/containerVerificacion" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <LinearLayout android:orientation="horizontal" android:id="@id/cardBinDiff" android:background="@color/busher_black" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dip">
+                    <View android:background="@color/busher_yellow" android:layout_width="6.0dip" android:layout_height="fill_parent" />
+                    <LinearLayout android:orientation="vertical" android:padding="16.0dip" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+                        <TextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="@color/text_white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/bindiff_title" />
+                        <TextView android:textSize="13.0sp" android:textColor="@color/text_white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:text="@string/bindiff_desc" android:alpha="0.6" />
+                    </LinearLayout>
+                </LinearLayout>
+                <LinearLayout android:orientation="horizontal" android:id="@id/cardLedCalculator" android:background="@color/busher_black" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dip">
+                    <View android:background="@color/busher_red" android:layout_width="6.0dip" android:layout_height="fill_parent" />
+                    <LinearLayout android:orientation="vertical" android:padding="16.0dip" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+                        <TextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="@color/text_white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/led_calculator_title" />
+                        <TextView android:textSize="13.0sp" android:textColor="@color/text_white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:text="@string/led_calculator_desc" android:alpha="0.6" />
+                    </LinearLayout>
+                </LinearLayout>
+                <LinearLayout android:orientation="horizontal" android:id="@id/cardSmdColorCodes" android:background="@color/busher_black" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dip">
+                    <View android:background="@color/busher_yellow" android:layout_width="6.0dip" android:layout_height="fill_parent" />
+                    <LinearLayout android:orientation="vertical" android:padding="16.0dip" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+                        <TextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="@color/text_white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/smd_color_title" />
+                        <TextView android:textSize="13.0sp" android:textColor="@color/text_white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:text="@string/smd_color_desc" android:alpha="0.6" />
+                    </LinearLayout>
+                </LinearLayout>
+                <LinearLayout android:orientation="horizontal" android:id="@id/cardPatternGenerator" android:background="@color/busher_black" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dip">
+                    <View android:background="@color/busher_yellow" android:layout_width="6.0dip" android:layout_height="fill_parent" />
+                    <LinearLayout android:orientation="vertical" android:padding="16.0dip" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+                        <TextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="@color/text_white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/pattern_generator_title" />
+                        <TextView android:textSize="13.0sp" android:textColor="@color/text_white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:text="@string/pattern_generator_desc" android:alpha="0.6" />
+                    </LinearLayout>
+                </LinearLayout>
+                <LinearLayout android:orientation="horizontal" android:id="@id/cardHexEditorV2" android:background="@color/busher_black" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dip">
+                    <View android:background="#ff00ff41" android:layout_width="6.0dip" android:layout_height="fill_parent" />
+                    <LinearLayout android:orientation="vertical" android:padding="16.0dip" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+                        <TextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="@color/text_white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/hex_editor_v2_title" />
+                        <TextView android:textSize="13.0sp" android:textColor="@color/text_white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:text="@string/hex_editor_v2_desc" android:alpha="0.6" />
+                    </LinearLayout>
+                </LinearLayout>
+            </LinearLayout>
+            <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="@color/busher_yellow" android:id="@id/headerReparacion" android:background="?selectableItemBackground" android:padding="8.0dip" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" android:layout_marginBottom="8.0dip" android:text="@string/section_repair" />
+            <LinearLayout android:orientation="vertical" android:id="@id/containerReparacion" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <LinearLayout android:orientation="horizontal" android:id="@id/cardHdmiRepair" android:background="@color/busher_black" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="6.0dip">
+                    <View android:background="#ff00b0ff" android:layout_width="6.0dip" android:layout_height="fill_parent" />
+                    <LinearLayout android:orientation="vertical" android:padding="16.0dip" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+                        <TextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="@color/text_white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/hdmi_repair_title" />
+                        <TextView android:textSize="13.0sp" android:textColor="@color/text_white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:text="@string/hdmi_repair_desc" android:alpha="0.6" />
+                    </LinearLayout>
+                </LinearLayout>
+                <LinearLayout android:orientation="horizontal" android:id="@id/cardTvAdbTools" android:background="@color/busher_black" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dip">
+                    <View android:background="#ff00ff00" android:layout_width="6.0dip" android:layout_height="fill_parent" />
+                    <LinearLayout android:orientation="vertical" android:padding="16.0dip" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+                        <TextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="@color/text_white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/tv_adb_title" />
+                        <TextView android:textSize="13.0sp" android:textColor="@color/text_white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:text="@string/tv_adb_desc" android:alpha="0.6" />
+                    </LinearLayout>
+                </LinearLayout>
+                <LinearLayout android:orientation="horizontal" android:id="@id/cardDivisionRepair" android:background="@color/busher_black" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dip">
+                    <View android:background="@color/busher_yellow" android:layout_width="6.0dip" android:layout_height="fill_parent" />
+                    <LinearLayout android:orientation="vertical" android:padding="16.0dip" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+                        <TextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="@color/text_white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/division_repair_title" />
+                        <TextView android:textSize="13.0sp" android:textColor="@color/text_white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:text="@string/division_repair_desc" android:alpha="0.6" />
+                    </LinearLayout>
+                </LinearLayout>
+                <LinearLayout android:orientation="horizontal" android:id="@id/cardVgaIsp" android:background="@color/busher_black" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dip">
+                    <View android:background="#ff00ff00" android:layout_width="6.0dip" android:layout_height="fill_parent" />
+                    <LinearLayout android:orientation="vertical" android:padding="16.0dip" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+                        <TextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="@color/text_white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/vga_isp_title" />
+                        <TextView android:textSize="13.0sp" android:textColor="@color/text_white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:text="@string/vga_isp_desc" android:alpha="0.6" />
+                    </LinearLayout>
+                </LinearLayout>
+                <LinearLayout android:orientation="horizontal" android:id="@id/cardPanelMaster" android:background="@color/busher_black" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dip">
+                    <View android:background="#ff00ff00" android:layout_width="6.0dip" android:layout_height="fill_parent" />
+                    <LinearLayout android:orientation="vertical" android:padding="16.0dip" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+                        <TextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="@color/text_white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/panel_master_title" />
+                        <TextView android:textSize="13.0sp" android:textColor="@color/text_white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:text="@string/panel_master_desc" android:alpha="0.6" />
+                    </LinearLayout>
+                </LinearLayout>
+            </LinearLayout>
+            <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="@color/busher_yellow" android:id="@id/headerUart" android:background="?selectableItemBackground" android:padding="8.0dip" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" android:layout_marginBottom="8.0dip" android:text="@string/section_uart" />
+            <LinearLayout android:orientation="vertical" android:id="@id/containerUart" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <LinearLayout android:orientation="horizontal" android:id="@id/cardRecoveryV3" android:background="@color/busher_black" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="6.0dip">
+                    <View android:background="#ffff6600" android:layout_width="6.0dip" android:layout_height="fill_parent" />
+                    <LinearLayout android:orientation="vertical" android:padding="16.0dip" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+                        <TextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="@color/text_white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/recovery_v3_title" />
+                        <TextView android:textSize="13.0sp" android:textColor="@color/text_white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:text="@string/recovery_v3_desc" android:alpha="0.6" />
+                    </LinearLayout>
+                </LinearLayout>
+                <LinearLayout android:orientation="horizontal" android:id="@id/cardRecovery" android:background="@color/busher_black" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dip">
+                    <View android:background="@color/busher_yellow" android:layout_width="6.0dip" android:layout_height="fill_parent" />
+                    <LinearLayout android:orientation="vertical" android:padding="16.0dip" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+                        <TextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="@color/text_white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/recovery_v8_title" />
+                        <TextView android:textSize="13.0sp" android:textColor="@color/text_white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:text="@string/recovery_v8_desc" android:alpha="0.6" />
+                    </LinearLayout>
+                </LinearLayout>
+                <LinearLayout android:orientation="horizontal" android:id="@id/cardRecoveryV9" android:background="@color/busher_black" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dip">
+                    <View android:background="#ffd50000" android:layout_width="6.0dip" android:layout_height="fill_parent" />
+                    <LinearLayout android:orientation="vertical" android:padding="16.0dip" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+                        <TextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="@color/text_white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/recovery_v9_title" />
+                        <TextView android:textSize="13.0sp" android:textColor="@color/text_white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:text="@string/recovery_v9_desc" android:alpha="0.6" />
+                    </LinearLayout>
+                </LinearLayout>
+                <LinearLayout android:orientation="horizontal" android:id="@id/cardUartConexiones" android:background="@color/busher_black" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dip">
+                    <View android:background="#ff00e676" android:layout_width="6.0dip" android:layout_height="fill_parent" />
+                    <LinearLayout android:orientation="vertical" android:padding="16.0dip" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+                        <TextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="@color/text_white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/uart_conexiones_title" />
+                        <TextView android:textSize="13.0sp" android:textColor="@color/text_white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:text="@string/uart_conexiones_desc" android:alpha="0.6" />
+                    </LinearLayout>
+                </LinearLayout>
+            </LinearLayout>
+            <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="@color/busher_yellow" android:id="@id/headerComando" android:background="?selectableItemBackground" android:padding="8.0dip" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" android:layout_marginBottom="8.0dip" android:text="@string/section_command" />
+            <LinearLayout android:orientation="vertical" android:id="@id/containerComando" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/cardIngenieriaInversa" android:background="@color/busher_black" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="6.0dip">
+                    <View android:background="#ff00e676" android:layout_width="6.0dip" android:layout_height="fill_parent" />
+                    <LinearLayout android:orientation="vertical" android:padding="16.0dip" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+                        <TextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="@color/text_white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/reverse_eng_title" />
+                        <TextView android:textSize="13.0sp" android:textColor="@color/text_white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:text="@string/reverse_eng_desc" android:alpha="0.6" />
+                    </LinearLayout>
+                    <ImageView android:layout_width="45.0dip" android:layout_height="45.0dip" android:layout_marginRight="16.0dip" android:src="@drawable/kali_hacker" android:scaleType="fitCenter" />
+                </LinearLayout>
+            </LinearLayout>
+            <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="@color/busher_yellow" android:id="@id/headerAnalisis" android:background="?selectableItemBackground" android:padding="8.0dip" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" android:layout_marginBottom="8.0dip" android:text="@string/section_analysis" />
+            <LinearLayout android:orientation="vertical" android:id="@id/containerAnalisis" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <LinearLayout android:orientation="horizontal" android:id="@id/cardSpectrumAnalyzer" android:background="@color/busher_black" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="6.0dip">
+                    <View android:background="#ff00b0ff" android:layout_width="6.0dip" android:layout_height="fill_parent" />
+                    <LinearLayout android:orientation="vertical" android:padding="16.0dip" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+                        <TextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="@color/text_white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/spectrum_analyzer_title" />
+                        <TextView android:textSize="13.0sp" android:textColor="@color/text_white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:text="@string/spectrum_analyzer_desc" android:alpha="0.6" />
+                    </LinearLayout>
+                </LinearLayout>
+            </LinearLayout>
+            <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="@color/busher_yellow" android:id="@id/headerDatos" android:background="?selectableItemBackground" android:padding="8.0dip" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" android:layout_marginBottom="8.0dip" android:text="@string/section_data" />
+            <LinearLayout android:orientation="vertical" android:id="@id/containerDatos" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <LinearLayout android:orientation="horizontal" android:id="@id/cardUniversalDatabase" android:background="@color/busher_black" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="6.0dip">
+                    <View android:background="#ff00b0ff" android:layout_width="6.0dip" android:layout_height="fill_parent" />
+                    <LinearLayout android:orientation="vertical" android:padding="16.0dip" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+                        <TextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="@color/text_white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/database_title" />
+                        <TextView android:textSize="13.0sp" android:textColor="@color/text_white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:text="@string/database_desc" android:alpha="0.6" />
+                    </LinearLayout>
+                    <ImageView android:layout_gravity="center_vertical" android:layout_width="32.0dip" android:layout_height="32.0dip" android:layout_marginRight="16.0dip" android:src="@android:drawable/ic_menu_search" app:tint="#ff00b0ff" />
+                </LinearLayout>
+            </LinearLayout>
+            <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="@color/busher_yellow" android:id="@id/headerDescargas" android:background="?selectableItemBackground" android:padding="8.0dip" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" android:layout_marginBottom="8.0dip" android:text="@string/section_downloads" />
+            <LinearLayout android:orientation="vertical" android:id="@id/containerDescargas" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <LinearLayout android:orientation="horizontal" android:id="@id/cardFirmwareDownloads" android:background="@color/busher_black" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="6.0dip">
+                    <View android:background="#ff00ff66" android:layout_width="6.0dip" android:layout_height="fill_parent" />
+                    <LinearLayout android:orientation="vertical" android:padding="16.0dip" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+                        <TextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="@color/text_white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/firmware_downloads_title" />
+                        <TextView android:textSize="13.0sp" android:textColor="@color/text_white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:text="@string/firmware_downloads_desc" android:alpha="0.6" />
+                    </LinearLayout>
+                    <ImageView android:layout_gravity="center_vertical" android:layout_width="32.0dip" android:layout_height="32.0dip" android:layout_marginRight="16.0dip" android:src="@android:drawable/stat_sys_download" app:tint="#ff00ff66" />
+                </LinearLayout>
+            </LinearLayout>
+            <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="@color/busher_yellow" android:id="@id/headerRemotos" android:background="?selectableItemBackground" android:padding="8.0dip" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="24.0dip" android:layout_marginBottom="8.0dip" android:text="@string/section_remotes" />
+            <LinearLayout android:orientation="vertical" android:id="@id/containerRemotos" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <LinearLayout android:orientation="horizontal" android:id="@id/cardSamsungIR" android:background="@color/busher_black" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="6.0dip">
+                    <View android:background="#ffa8dadc" android:layout_width="6.0dip" android:layout_height="fill_parent" />
+                    <LinearLayout android:orientation="vertical" android:padding="16.0dip" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+                        <TextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="@color/text_white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="SAMSUNG IR" />
+                    </LinearLayout>
+                </LinearLayout>
+                <LinearLayout android:orientation="horizontal" android:id="@id/cardSamsungV2IR" android:background="@color/busher_black" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dip">
+                    <View android:background="#fff1faee" android:layout_width="6.0dip" android:layout_height="fill_parent" />
+                    <LinearLayout android:orientation="vertical" android:padding="16.0dip" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+                        <TextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="@color/text_white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="SAMSUNG V2 IR" />
+                    </LinearLayout>
+                </LinearLayout>
+                <LinearLayout android:orientation="horizontal" android:id="@id/cardSamsungService" android:background="@color/busher_black" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dip">
+                    <View android:background="#ffe63946" android:layout_width="6.0dip" android:layout_height="fill_parent" />
+                    <LinearLayout android:orientation="vertical" android:padding="16.0dip" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+                        <TextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="@color/text_white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="SAMSUNG V3 IR" />
+                    </LinearLayout>
+                </LinearLayout>
+                <LinearLayout android:orientation="horizontal" android:id="@id/cardSamsungV4IR" android:background="@color/busher_black" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dip">
+                    <View android:background="#ffa8dadc" android:layout_width="6.0dip" android:layout_height="fill_parent" />
+                    <LinearLayout android:orientation="vertical" android:padding="16.0dip" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+                        <TextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="@color/text_white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="SAMSUNG V4 IR" />
+                    </LinearLayout>
+                </LinearLayout>
+                <LinearLayout android:orientation="horizontal" android:id="@id/cardLgIR" android:background="@color/busher_black" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dip">
+                    <View android:background="#ffe63946" android:layout_width="6.0dip" android:layout_height="fill_parent" />
+                    <LinearLayout android:orientation="vertical" android:padding="16.0dip" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+                        <TextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="@color/text_white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="LG IR" />
+                    </LinearLayout>
+                </LinearLayout>
+                <LinearLayout android:orientation="horizontal" android:id="@id/cardLgV2IR" android:background="@color/busher_black" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dip">
+                    <View android:background="#ff457b9d" android:layout_width="6.0dip" android:layout_height="fill_parent" />
+                    <LinearLayout android:orientation="vertical" android:padding="16.0dip" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+                        <TextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="@color/text_white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="LG V2 IR" />
+                    </LinearLayout>
+                </LinearLayout>
+                <LinearLayout android:orientation="horizontal" android:id="@id/cardHisenseIR" android:background="@color/busher_black" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dip">
+                    <View android:background="#ff457b9d" android:layout_width="6.0dip" android:layout_height="fill_parent" />
+                    <LinearLayout android:orientation="vertical" android:padding="16.0dip" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+                        <TextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="@color/text_white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="HISENSE IR" />
+                    </LinearLayout>
+                </LinearLayout>
+                <LinearLayout android:orientation="horizontal" android:id="@id/cardHisenseV2IR" android:background="@color/busher_black" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dip">
+                    <View android:background="#ff1d3557" android:layout_width="6.0dip" android:layout_height="fill_parent" />
+                    <LinearLayout android:orientation="vertical" android:padding="16.0dip" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+                        <TextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="@color/text_white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="HISENSE V2 IR" />
+                    </LinearLayout>
+                </LinearLayout>
+                <LinearLayout android:orientation="horizontal" android:id="@id/cardSharpIR" android:background="@color/busher_black" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dip">
+                    <View android:background="#ff1d3557" android:layout_width="6.0dip" android:layout_height="fill_parent" />
+                    <LinearLayout android:orientation="vertical" android:padding="16.0dip" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+                        <TextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="@color/text_white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="SHARP IR" />
+                    </LinearLayout>
+                </LinearLayout>
+                <LinearLayout android:orientation="horizontal" android:id="@id/cardXiaomiIR" android:background="@color/busher_black" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dip">
+                    <View android:background="#ffff6d00" android:layout_width="6.0dip" android:layout_height="fill_parent" />
+                    <LinearLayout android:orientation="vertical" android:padding="16.0dip" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+                        <TextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="@color/text_white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="XIAOMI IR" />
+                    </LinearLayout>
+                </LinearLayout>
+                <LinearLayout android:orientation="horizontal" android:id="@id/cardKodakIR" android:background="@color/busher_black" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dip">
+                    <View android:background="#ffffd600" android:layout_width="6.0dip" android:layout_height="fill_parent" />
+                    <LinearLayout android:orientation="vertical" android:padding="16.0dip" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+                        <TextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="@color/text_white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="KODAK IR" />
+                    </LinearLayout>
+                </LinearLayout>
+                <LinearLayout android:orientation="horizontal" android:id="@id/cardPanasonicIR" android:background="@color/busher_black" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dip">
+                    <View android:background="#ff0040ff" android:layout_width="6.0dip" android:layout_height="fill_parent" />
+                    <LinearLayout android:orientation="vertical" android:padding="16.0dip" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+                        <TextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="@color/text_white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="PANASONIC IR" />
+                    </LinearLayout>
+                </LinearLayout>
+                <LinearLayout android:orientation="horizontal" android:id="@id/cardRealmeIR" android:background="@color/busher_black" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dip">
+                    <View android:background="#ffffd600" android:layout_width="6.0dip" android:layout_height="fill_parent" />
+                    <LinearLayout android:orientation="vertical" android:padding="16.0dip" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+                        <TextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="@color/text_white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="REALME IR" />
+                    </LinearLayout>
+                </LinearLayout>
+                <LinearLayout android:orientation="horizontal" android:id="@id/cardOnePlusIR" android:background="@color/busher_black" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dip">
+                    <View android:background="#fff44336" android:layout_width="6.0dip" android:layout_height="fill_parent" />
+                    <LinearLayout android:orientation="vertical" android:padding="16.0dip" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+                        <TextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="@color/text_white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="ONEPLUS IR" />
+                    </LinearLayout>
+                </LinearLayout>
+                <LinearLayout android:orientation="horizontal" android:id="@id/cardThomsonIR" android:background="@color/busher_black" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dip">
+                    <View android:background="#ff00b0ff" android:layout_width="6.0dip" android:layout_height="fill_parent" />
+                    <LinearLayout android:orientation="vertical" android:padding="16.0dip" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+                        <TextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="@color/text_white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="THOMSON IR" />
+                    </LinearLayout>
+                </LinearLayout>
+                <LinearLayout android:orientation="horizontal" android:id="@id/cardTclIR" android:background="@color/busher_black" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dip">
+                    <View android:background="#fff44336" android:layout_width="6.0dip" android:layout_height="fill_parent" />
+                    <LinearLayout android:orientation="vertical" android:padding="16.0dip" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+                        <TextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="@color/text_white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="TCL IR" />
+                    </LinearLayout>
+                </LinearLayout>
+                <LinearLayout android:orientation="horizontal" android:id="@id/cardNokiaIR" android:background="@color/busher_black" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dip">
+                    <View android:background="#ff0056d2" android:layout_width="6.0dip" android:layout_height="fill_parent" />
+                    <LinearLayout android:orientation="vertical" android:padding="16.0dip" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+                        <TextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="@color/text_white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="NOKIA IR" />
+                    </LinearLayout>
+                </LinearLayout>
+                <LinearLayout android:orientation="horizontal" android:id="@id/cardAcerIR" android:background="@color/busher_black" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dip">
+                    <View android:background="#ff83b81a" android:layout_width="6.0dip" android:layout_height="fill_parent" />
+                    <LinearLayout android:orientation="vertical" android:padding="16.0dip" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+                        <TextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="@color/text_white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="ACER IR" />
+                    </LinearLayout>
+                </LinearLayout>
+                <LinearLayout android:orientation="horizontal" android:id="@id/cardSansuiIR" android:background="@color/busher_black" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dip">
+                    <View android:background="#fff44336" android:layout_width="6.0dip" android:layout_height="fill_parent" />
+                    <LinearLayout android:orientation="vertical" android:padding="16.0dip" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+                        <TextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="@color/text_white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="SANSUI IR" />
+                    </LinearLayout>
+                </LinearLayout>
+                <LinearLayout android:orientation="horizontal" android:id="@id/cardVconIR" android:background="@color/busher_black" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dip">
+                    <View android:background="#ff00b0ff" android:layout_width="6.0dip" android:layout_height="fill_parent" />
+                    <LinearLayout android:orientation="vertical" android:padding="16.0dip" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+                        <TextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="@color/text_white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="VIDEOCON IR" />
+                    </LinearLayout>
+                </LinearLayout>
+                <LinearLayout android:orientation="horizontal" android:id="@id/cardHyundaiIR" android:background="@color/busher_black" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dip">
+                    <View android:background="#ff003478" android:layout_width="6.0dip" android:layout_height="fill_parent" />
+                    <LinearLayout android:orientation="vertical" android:padding="16.0dip" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+                        <TextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="@color/text_white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="HYUNDAI IR" />
+                    </LinearLayout>
+                </LinearLayout>
+                <LinearLayout android:orientation="horizontal" android:id="@id/cardSonyIR" android:background="@color/busher_black" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dip">
+                    <View android:background="#ffffffff" android:layout_width="6.0dip" android:layout_height="fill_parent" />
+                    <LinearLayout android:orientation="vertical" android:padding="16.0dip" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+                        <TextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="@color/text_white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="SONY IR" />
+                    </LinearLayout>
+                </LinearLayout>
+                <LinearLayout android:orientation="horizontal" android:id="@id/cardLloydIR" android:background="@color/busher_black" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dip">
+                    <View android:background="#fff44336" android:layout_width="6.0dip" android:layout_height="fill_parent" />
+                    <LinearLayout android:orientation="vertical" android:padding="16.0dip" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+                        <TextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="@color/text_white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="LLOYD IR" />
+                    </LinearLayout>
+                </LinearLayout>
+            </LinearLayout>
+            <LinearLayout android:gravity="center_vertical" android:layout_gravity="center_horizontal" android:orientation="horizontal" android:paddingBottom="24.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="32.0dip">
+                <TextView android:textSize="12.0sp" android:textColor="@color/busher_yellow" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="KALI TV · 2026" android:fontFamily="monospace" android:letterSpacing="0.2" />
+                <ImageButton android:id="@id/btnTelegram" android:background="?selectableItemBackgroundBorderless" android:layout_width="32.0dip" android:layout_height="32.0dip" android:src="@drawable/telegram" android:scaleType="centerInside" android:contentDescription="Telegram Group" android:layout_marginStart="12.0dip" />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/linLayotRes" android:background="#ff000000" android:layout_width="fill_parent" android:layout_height="fill_parent" android:foregroundGravity="center"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:ads="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="horizontal" android:id="@id/line1" android:layout_width="wrap_content" android:layout_height="100.0dip" android:layout_marginTop="10.0dip">
+        <com.amigo.kalitv.rc.resistor_view.ResistorView android:id="@id/resistorView" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center_horizontal" android:orientation="horizontal" android:id="@id/LvLcD" android:layout_width="fill_parent" android:layout_height="wrap_content" android:foregroundGravity="center_horizontal">
+        <TextView android:textSize="16.0sp" android:textColor="#ff00ff00" android:gravity="center" android:id="@id/tVLCD_R" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="10.0dip" android:text=" " />
+    </LinearLayout>
+    <androidx.constraintlayout.widget.ConstraintLayout android:layout_gravity="center" android:orientation="horizontal" android:id="@id/LinLayoutColor" android:paddingBottom="10.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:foregroundGravity="center">
+        <ListView android:id="@id/listView" android:visibility="gone" android:layout_width="0.0dip" android:layout_height="0.0dip" ads:layout_constraintBottom_toBottomOf="parent" ads:layout_constraintEnd_toEndOf="parent" ads:layout_constraintStart_toStartOf="parent" ads:layout_constraintTop_toTopOf="parent" />
+        <com.google.android.material.floatingactionbutton.FloatingActionButton android:id="@id/fab_2" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8.0dip" android:layout_marginTop="8.0dip" ads:backgroundTint="@color/colorAccent" ads:layout_constraintBottom_toBottomOf="@id/LinLayoutColor" ads:layout_constraintEnd_toEndOf="parent" ads:layout_constraintHorizontal_bias="0.99" ads:layout_constraintStart_toStartOf="parent" ads:layout_constraintTop_toTopOf="@id/rcView" ads:layout_constraintVertical_bias="0.99" ads:srcCompat="@drawable/ic_close_black_24dp" />
+        <com.amigo.kalitv.rc.resistor_view.RcView android:id="@id/rcView" android:layout_width="wrap_content" android:layout_height="wrap_content" ads:layout_constraintStart_toStartOf="parent" ads:layout_constraintTop_toTopOf="parent" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <LinearLayout android:gravity="bottom" android:orientation="horizontal" android:id="@id/LinLayAdview" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginBottom="10.0dip">
+        <View android:id="@id/adView" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    </LinearLayout>
+</LinearLayout>

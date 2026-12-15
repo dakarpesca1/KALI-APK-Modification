@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:background="@color/busher_black" android:padding="12.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="8.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+        <TextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="@color/white" android:id="@id/tvDbChipName" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="SW5084A" />
+        <TextView android:textSize="12.0sp" android:textColor="@color/busher_yellow" android:id="@id/tvDbChipAddr" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="I2C: 0x20" />
+    </LinearLayout>
+    <LinearLayout android:gravity="end" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <TextView android:textSize="11.0sp" android:textColor="@color/busher_red" android:id="@id/tvDbChipVgh" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="VGH: Reg 3" />
+        <TextView android:textSize="11.0sp" android:textColor="@color/busher_yellow" android:id="@id/tvDbChipVgl" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="VGL: Reg 4" />
+        <TextView android:textSize="11.0sp" android:textColor="#ffffffff" android:id="@id/tvDbChipVgl2" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="VGL2: N/A" />
+    </LinearLayout>
+</LinearLayout>

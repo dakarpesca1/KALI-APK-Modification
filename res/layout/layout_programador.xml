@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/busher_black_pure" android:padding="12.0dip" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dip">
+        <ImageButton android:id="@id/btnHelpProgramador" android:background="@drawable/remote_button_circular" android:padding="6.0dip" android:layout_width="32.0dip" android:layout_height="32.0dip" android:src="@android:drawable/ic_menu_help" android:scaleType="fitCenter" android:layout_centerVertical="true" android:layout_alignParentStart="true" app:tint="@color/busher_yellow" />
+        <TextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="@color/busher_yellow" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="PROGRAMADOR SPI / I2C" android:layout_centerInParent="true" />
+    </RelativeLayout>
+    <ScrollView android:id="@id/progControlsScroll" android:layout_width="fill_parent" android:layout_height="0.0dip" android:fillViewport="true" android:layout_weight="1.0">
+        <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip">
+                <Button android:id="@id/btnProgDetect" android:paddingLeft="16.0dip" android:paddingRight="16.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/btn_detect_spi" android:paddingHorizontal="16.0dip" style="@style/BusherButton" />
+                <View android:layout_width="0.0dip" android:layout_height="0.0dip" android:layout_weight="1.0" />
+                <Button android:id="@id/btnProgConnect" android:paddingLeft="24.0dip" android:paddingRight="24.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/btn_connect" android:paddingHorizontal="24.0dip" style="@style/BusherButton" />
+            </LinearLayout>
+            <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dip">
+                <Button android:textSize="9.0sp" android:id="@id/btnMode25xx" android:padding="0.0dip" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_margin="3.0dip" android:minHeight="48.0dip" android:text="@string/btn_mode_25xx_93xx" android:layout_weight="1.0" android:insetTop="0.0dip" android:insetBottom="0.0dip" style="@style/BusherButton" />
+                <Button android:textSize="9.0sp" android:id="@id/btnMode24xx" android:padding="0.0dip" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_margin="3.0dip" android:minHeight="48.0dip" android:text="24XX I2C" android:layout_weight="1.0" android:insetTop="0.0dip" android:insetBottom="0.0dip" style="@style/BusherButton" />
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:id="@id/progProgressContainer" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dip">
+                <ProgressBar android:id="@id/progProgressBar" android:layout_width="fill_parent" android:layout_height="wrap_content" android:progressTint="@color/busher_yellow" android:backgroundTint="@color/busher_black" style="?android:progressBarStyleHorizontal" />
+                <TextView android:textSize="12.0sp" android:textColor="@color/white" android:gravity="center" android:id="@id/tvProgProgress" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="Procesando: 0%" />
+            </LinearLayout>
+            <GridLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" android:columnCount="2">
+                <Button android:id="@id/btnProgRead" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_margin="3.0dip" android:text="@string/btn_read_chip" android:layout_columnWeight="1.0" style="@style/BusherButton" />
+                <Button android:enabled="true" android:id="@id/btnProgWrite" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_margin="3.0dip" android:text="@string/btn_write" android:layout_columnWeight="1.0" style="@style/BusherButton" />
+                <Button android:enabled="true" android:id="@id/btnProgVerify" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_margin="3.0dip" android:text="@string/btn_verify" android:layout_columnWeight="1.0" style="@style/BusherButton" />
+                <Button android:enabled="true" android:id="@id/btnProgSave" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_margin="3.0dip" android:text="@string/btn_save" android:layout_columnWeight="1.0" style="@style/BusherButton" />
+                <Button android:id="@id/btnProgOpen" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_margin="3.0dip" android:text="@string/btn_open_file" android:layout_columnWeight="1.0" style="@style/BusherButton" />
+                <Button android:id="@id/btnProgErase" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_margin="3.0dip" android:text="@string/btn_erase_chip" android:layout_columnWeight="1.0" style="@style/BusherButton.Red" />
+                <Button android:id="@id/btnProgHexEditor" android:visibility="gone" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_margin="3.0dip" android:text="HEX EDITOR" android:layout_columnWeight="1.0" style="@style/BusherButton" />
+                <Button android:id="@id/btnProgClearBuffer" android:visibility="gone" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_margin="3.0dip" android:text="@string/btn_clear_buffer" android:layout_columnWeight="1.0" style="@style/BusherButton.Red" />
+                <Button android:id="@id/btnProgClearLog" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_margin="3.0dip" android:text="@string/btn_clear_log" android:layout_columnWeight="1.0" style="@style/BusherButton.Red" />
+            </GridLayout>
+            <LinearLayout android:orientation="vertical" android:id="@id/container93xxSchema" android:background="@color/busher_black" android:padding="10.0dip" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dip">
+                <TextView android:textSize="12.0sp" android:textStyle="bold" android:textColor="@color/busher_yellow" android:gravity="center" android:id="@id/tv93xxSchemaTitle" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="ADAPTACIÓN 93XX → ZÓCALO 25" />
+                <TextView android:textSize="10.0sp" android:textColor="@color/white" android:id="@id/tv93xxTable" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:fontFamily="monospace" />
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+    <TextView android:textStyle="bold" android:textColor="@color/busher_yellow" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.0dip" android:text="Consola de Registro:" />
+    <FrameLayout android:background="@color/log_bg" android:layout_width="fill_parent" android:layout_height="180.0dip" android:layout_marginTop="4.0dip">
+        <ImageView android:padding="20.0dip" android:layout_width="fill_parent" android:layout_height="fill_parent" android:src="@drawable/kali_hacker" android:scaleType="centerInside" android:alpha="0.1" />
+        <ScrollView android:id="@id/progLogScroll" android:padding="8.0dip" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <TextView android:textSize="11.0sp" android:textColor="@color/busher_yellow" android:id="@id/tvProgLog" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="" android:fontFamily="monospace" />
+        </ScrollView>
+    </FrameLayout>
+</LinearLayout>

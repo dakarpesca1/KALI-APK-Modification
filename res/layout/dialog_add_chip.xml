@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/terminal_bg" android:padding="20.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:divider="?android:listDivider" android:showDividers="middle"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="20.0sp" android:textStyle="bold" android:textColor="@color/terminal_green" android:gravity="center" android:id="@id/tv_add_chip_title" android:paddingBottom="15.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="CHIP DETAILS" />
+    <TextView android:textSize="12.0sp" android:textColor="@color/white" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="JEDEC ID (Auto-detected):" />
+    <EditText android:enabled="false" android:textColor="@color/terminal_green" android:id="@id/et_chip_id" android:layout_width="fill_parent" android:layout_height="wrap_content" android:hint="Ex: 0xEF4017" android:backgroundTint="@color/terminal_green" />
+    <TextView android:textSize="12.0sp" android:textColor="@color/white" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:text="MODEL NAME:" />
+    <EditText android:textColor="@color/terminal_green" android:id="@id/et_chip_name" android:layout_width="fill_parent" android:layout_height="wrap_content" android:hint="Ex: W25Q64_NEW" android:backgroundTint="@color/terminal_green" />
+    <TextView android:textSize="12.0sp" android:textColor="@color/white" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:text="CAPACITY / SIZE:" />
+    <Spinner android:id="@id/spinner_chip_capacity" android:layout_width="fill_parent" android:layout_height="wrap_content" android:backgroundTint="@color/terminal_green" />
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="20.0dip">
+        <Button android:id="@id/btn_cancel_add" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginRight="5.0dip" android:text="CANCEL" android:layout_weight="1.0" style="@style/BusherButton" />
+        <Button android:id="@id/btn_save_custom_chip" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="5.0dip" android:text="SAVE TO DB" android:layout_weight="1.0" style="@style/BusherButton" />
+    </LinearLayout>
+</LinearLayout>

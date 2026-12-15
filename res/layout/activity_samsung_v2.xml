@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:background="@color/busher_black_pure" android:layout_width="fill_parent" android:layout_height="fill_parent" android:fillViewport="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:padding="8.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <TextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="@color/busher_yellow" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="SAMSUNG V2 SERVICE IR" />
+        <TextView android:textSize="10.0sp" android:textColor="@color/text_white" android:gravity="center" android:id="@id/tvEstadoIR" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="8.0dip" android:text="Detectando emisor IR..." />
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="8.0dip">
+            <Button android:textSize="13.0sp" android:id="@id/btnV2Power" android:layout_width="0.0dip" android:layout_height="54.0dip" android:text="POWER" android:layout_weight="1.0" style="@style/PowerButton" />
+            <Space android:layout_width="12.0dip" android:layout_height="0.0dip" />
+            <ImageButton android:id="@id/btnRotateScreen" android:background="@drawable/remote_button_circular" android:padding="12.0dip" android:layout_width="54.0dip" android:layout_height="54.0dip" android:src="@android:drawable/ic_menu_rotate" android:scaleType="fitCenter" app:tint="@color/busher_yellow" />
+            <Space android:layout_width="12.0dip" android:layout_height="0.0dip" />
+            <Button android:textSize="13.0sp" android:id="@id/btnV2Bluetooth" android:layout_width="0.0dip" android:layout_height="54.0dip" android:text="BT" android:layout_weight="1.0" android:backgroundTint="@color/gray_dark" style="@style/SecondaryButton" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="4.0dip">
+            <Button android:textSize="12.0sp" android:id="@id/btnV2Energy" android:layout_width="0.0dip" android:layout_height="50.0dip" android:text="ENERGY" android:layout_weight="1.0" android:layout_marginEnd="4.0dip" style="@style/MenuButton" />
+            <Button android:textSize="13.0sp" android:id="@id/btnV2Mute" android:layout_width="0.0dip" android:layout_height="50.0dip" android:text="MUTE" android:layout_weight="1.0" android:layout_marginEnd="4.0dip" android:backgroundTint="@color/gray_button" style="@style/SecondaryButton" />
+            <Button android:textSize="13.0sp" android:id="@id/btnV2Enter" android:layout_width="0.0dip" android:layout_height="50.0dip" android:text="ENTER" android:layout_weight="1.0" android:backgroundTint="@color/gray_button" style="@style/NavButton" />
+        </LinearLayout>
+        <GridLayout android:background="@color/gray_dark" android:padding="6.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="4.0dip" android:rowCount="4" android:columnCount="3">
+            <Button android:textSize="16.0sp" android:id="@id/btnV21" android:layout_width="0.0dip" android:layout_height="50.0dip" android:layout_margin="2.0dip" android:text="1" android:layout_columnWeight="1.0" style="@style/NumButton" />
+            <Button android:textSize="16.0sp" android:id="@id/btnV22" android:layout_width="0.0dip" android:layout_height="50.0dip" android:layout_margin="2.0dip" android:text="2" android:layout_columnWeight="1.0" style="@style/NumButton" />
+            <Button android:textSize="16.0sp" android:id="@id/btnV23" android:layout_width="0.0dip" android:layout_height="50.0dip" android:layout_margin="2.0dip" android:text="3" android:layout_columnWeight="1.0" style="@style/NumButton" />
+            <Button android:textSize="16.0sp" android:id="@id/btnV24" android:layout_width="0.0dip" android:layout_height="50.0dip" android:layout_margin="2.0dip" android:text="4" android:layout_columnWeight="1.0" style="@style/NumButton" />
+            <Button android:textSize="16.0sp" android:id="@id/btnV25" android:layout_width="0.0dip" android:layout_height="50.0dip" android:layout_margin="2.0dip" android:text="5" android:layout_columnWeight="1.0" style="@style/NumButton" />
+            <Button android:textSize="16.0sp" android:id="@id/btnV26" android:layout_width="0.0dip" android:layout_height="50.0dip" android:layout_margin="2.0dip" android:text="6" android:layout_columnWeight="1.0" style="@style/NumButton" />
+            <Button android:textSize="16.0sp" android:id="@id/btnV27" android:layout_width="0.0dip" android:layout_height="50.0dip" android:layout_margin="2.0dip" android:text="7" android:layout_columnWeight="1.0" style="@style/NumButton" />
+            <Button android:textSize="16.0sp" android:id="@id/btnV28" android:layout_width="0.0dip" android:layout_height="50.0dip" android:layout_margin="2.0dip" android:text="8" android:layout_columnWeight="1.0" style="@style/NumButton" />
+            <Button android:textSize="16.0sp" android:id="@id/btnV29" android:layout_width="0.0dip" android:layout_height="50.0dip" android:layout_margin="2.0dip" android:text="9" android:layout_columnWeight="1.0" style="@style/NumButton" />
+            <Button android:textSize="12.0sp" android:id="@id/btnV2Info" android:layout_width="0.0dip" android:layout_height="50.0dip" android:layout_margin="2.0dip" android:text="INFO" android:layout_columnWeight="1.0" android:backgroundTint="@color/gray_button" style="@style/NumButton" />
+            <Button android:textSize="16.0sp" android:id="@id/btnV20" android:layout_width="0.0dip" android:layout_height="50.0dip" android:layout_margin="2.0dip" android:text="0" android:layout_columnWeight="1.0" style="@style/NumButton" />
+            <Button android:textSize="12.0sp" android:id="@id/btnV2Exit" android:layout_width="0.0dip" android:layout_height="50.0dip" android:layout_margin="2.0dip" android:text="EXIT" android:layout_columnWeight="1.0" android:backgroundTint="@color/gray_button" style="@style/NumButton" />
+        </GridLayout>
+        <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="@color/white_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:layout_marginBottom="4.0dip" android:text="Secuencias Especiales" />
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="4.0dip">
+            <Button android:textSize="11.0sp" android:id="@id/btnV2Factory" android:layout_width="0.0dip" android:layout_height="50.0dip" android:text="FACTORY" android:layout_weight="1.0" android:layout_marginEnd="4.0dip" android:backgroundTint="@color/gray_button" style="@style/SecondaryButton" />
+            <Button android:textSize="10.0sp" android:id="@id/btnV2InfoFactory" android:layout_width="0.0dip" android:layout_height="50.0dip" android:text="INFO+FACT" android:layout_weight="1.0" android:backgroundTint="@color/gray_button" style="@style/SecondaryButton" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="4.0dip">
+            <Button android:textSize="10.0sp" android:id="@id/btnV2PatronMain" android:layout_width="0.0dip" android:layout_height="50.0dip" android:text="PATRON MAIN" android:layout_weight="1.0" android:layout_marginEnd="4.0dip" android:backgroundTint="#ff4a5568" style="@style/SecondaryButton" />
+            <Button android:textSize="10.0sp" android:id="@id/btnV2PatronTcon" android:layout_width="0.0dip" android:layout_height="50.0dip" android:text="PATRON TCON" android:layout_weight="1.0" android:backgroundTint="#ff4a5568" style="@style/SecondaryButton" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="4.0dip">
+            <Button android:textSize="10.0sp" android:id="@id/btnV2Watchdog" android:layout_width="0.0dip" android:layout_height="50.0dip" android:text="WATCHDOG" android:layout_weight="1.0" android:layout_marginEnd="4.0dip" android:backgroundTint="#ff4a5568" style="@style/SecondaryButton" />
+            <Button android:textSize="11.0sp" android:id="@id/btnV2RS232" android:layout_width="0.0dip" android:layout_height="50.0dip" android:text="RS232" android:layout_weight="1.0" android:backgroundTint="#ff4a5568" style="@style/SecondaryButton" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="4.0dip">
+            <Button android:textSize="11.0sp" android:id="@id/btnV2Dimming" android:layout_width="0.0dip" android:layout_height="50.0dip" android:text="DIMMING" android:layout_weight="1.0" android:layout_marginEnd="4.0dip" android:backgroundTint="#ff4a5568" style="@style/SecondaryButton" />
+            <Button android:textSize="11.0sp" android:id="@id/btnV2Hotel" android:layout_width="0.0dip" android:layout_height="50.0dip" android:text="HOTEL" android:layout_weight="1.0" android:backgroundTint="#ff4a5568" style="@style/SecondaryButton" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="4.0dip" android:baselineAligned="false">
+            <Button android:textSize="10.0sp" android:id="@id/btnV2AutoescanOn" android:layout_width="0.0dip" android:layout_height="50.0dip" android:text="ACTIVAR AUTOESCAN" android:layout_weight="1.0" android:layout_marginEnd="4.0dip" android:backgroundTint="#ff4a5568" style="@style/SecondaryButton" />
+            <Button android:textSize="10.0sp" android:id="@id/btnV2AutoescanOff" android:layout_width="0.0dip" android:layout_height="50.0dip" android:text="DESACTIVAR AUTOESCAN" android:layout_weight="1.0" android:backgroundTint="#ff4a5568" style="@style/SecondaryButton" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="4.0dip" android:baselineAligned="false">
+            <Button android:textSize="10.0sp" android:id="@id/btnV2LedBar1" android:layout_width="0.0dip" android:layout_height="50.0dip" android:text="LED BAR 1" android:layout_weight="1.0" android:layout_marginEnd="4.0dip" android:backgroundTint="#ff4a5568" style="@style/SecondaryButton" />
+            <Button android:textSize="10.0sp" android:id="@id/btnV2LedBar2" android:layout_width="0.0dip" android:layout_height="50.0dip" android:text="LED BAR 2" android:layout_weight="1.0" android:layout_marginEnd="4.0dip" android:backgroundTint="#ff4a5568" style="@style/SecondaryButton" />
+            <Button android:textSize="10.0sp" android:id="@id/btnV2LedBar3" android:layout_width="0.0dip" android:layout_height="50.0dip" android:text="LED BAR 3" android:layout_weight="1.0" android:layout_marginEnd="4.0dip" android:backgroundTint="#ff4a5568" style="@style/SecondaryButton" />
+        </LinearLayout>
+        <Button android:textSize="11.0sp" android:id="@id/btnV2Sonido" android:layout_width="fill_parent" android:layout_height="50.0dip" android:layout_marginBottom="8.0dip" android:text="SONIDO (▶ ⏸ ⏪ ⏩)" android:backgroundTint="#ff2d3748" style="@style/SecondaryButton" />
+        <TextView android:textSize="10.0sp" android:textColor="@color/white_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:text="⚠️ Códigos de servicio técnico Samsung" android:alpha="0.7" />
+    </LinearLayout>
+</ScrollView>

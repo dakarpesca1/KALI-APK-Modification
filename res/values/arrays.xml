@@ -1,0 +1,228 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <integer-array name="eia96">
+        <item>0</item>
+        <item>100</item>
+        <item>102</item>
+        <item>105</item>
+        <item>107</item>
+        <item>110</item>
+        <item>113</item>
+        <item>115</item>
+        <item>118</item>
+        <item>121</item>
+        <item>124</item>
+        <item>127</item>
+        <item>130</item>
+        <item>133</item>
+        <item>137</item>
+        <item>140</item>
+        <item>143</item>
+        <item>147</item>
+        <item>150</item>
+        <item>154</item>
+        <item>158</item>
+        <item>162</item>
+        <item>165</item>
+        <item>169</item>
+        <item>174</item>
+        <item>178</item>
+        <item>182</item>
+        <item>187</item>
+        <item>191</item>
+        <item>196</item>
+        <item>200</item>
+        <item>205</item>
+        <item>210</item>
+        <item>215</item>
+        <item>221</item>
+        <item>226</item>
+        <item>232</item>
+        <item>237</item>
+        <item>243</item>
+        <item>249</item>
+        <item>255</item>
+        <item>261</item>
+        <item>267</item>
+        <item>274</item>
+        <item>280</item>
+        <item>287</item>
+        <item>294</item>
+        <item>301</item>
+        <item>309</item>
+        <item>316</item>
+        <item>324</item>
+        <item>332</item>
+        <item>340</item>
+        <item>348</item>
+        <item>357</item>
+        <item>365</item>
+        <item>374</item>
+        <item>383</item>
+        <item>392</item>
+        <item>402</item>
+        <item>412</item>
+        <item>422</item>
+        <item>432</item>
+        <item>442</item>
+        <item>453</item>
+        <item>464</item>
+        <item>475</item>
+        <item>487</item>
+        <item>499</item>
+        <item>511</item>
+        <item>523</item>
+        <item>536</item>
+        <item>549</item>
+        <item>562</item>
+        <item>576</item>
+        <item>590</item>
+        <item>604</item>
+        <item>619</item>
+        <item>634</item>
+        <item>649</item>
+        <item>665</item>
+        <item>681</item>
+        <item>698</item>
+        <item>715</item>
+        <item>732</item>
+        <item>750</item>
+        <item>768</item>
+        <item>787</item>
+        <item>806</item>
+        <item>825</item>
+        <item>845</item>
+        <item>866</item>
+        <item>887</item>
+        <item>909</item>
+        <item>931</item>
+        <item>953</item>
+        <item>976</item>
+        <item>-1</item>
+        <item>-1</item>
+        <item>-1</item>
+    </integer-array>
+    <string-array name="eia96KEY">
+        <item>Z</item>
+        <item>Y</item>
+        <item>R</item>
+        <item>X</item>
+        <item>S</item>
+        <item>A</item>
+        <item>B</item>
+        <item>C</item>
+        <item>D</item>
+        <item>E</item>
+        <item>F</item>
+    </string-array>
+    <array name="eia96Value">
+        <item>0.001</item>
+        <item>0.01</item>
+        <item>0.01</item>
+        <item>0.1</item>
+        <item>0.1</item>
+        <item>1</item>
+        <item>10</item>
+        <item>100</item>
+        <item>1000</item>
+        <item>10000</item>
+        <item>100000</item>
+    </array>
+    <string-array name="samplingModeNames">
+        <item>@string/common_disabled</item>
+        <item>@string/sampling_i_branch</item>
+        <item>@string/sampling_q_branch</item>
+    </string-array>
+    <string-array name="samplingModeValues">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+    <string-array name="spinner_entries">
+        <item>@string/common_mhz</item>
+        <item>@string/common_khz</item>
+        <item>@string/common_hz</item>
+    </string-array>
+    <string-array name="srp_antenna">
+        <item>Antenna A</item>
+        <item>Antenna B</item>
+    </string-array>
+    <string-array name="supportedFftSizesNames">
+        <item>@string/sampling_rate_512</item>
+        <item>@string/sampling_rate_1024</item>
+        <item>@string/sampling_rate_2048</item>
+        <item>@string/sampling_rate_4096</item>
+        <item>@string/sampling_rate_8192</item>
+    </string-array>
+    <string-array name="supportedFftSizesValues">
+        <item>FFT_512</item>
+        <item>FFT_1024</item>
+        <item>FFT_2048</item>
+        <item>FFT_4096</item>
+        <item>FFT_8192</item>
+    </string-array>
+    <string-array name="supportedSampleratesNames">
+        <item>0.256 msps</item>
+        <item>1.024 msps</item>
+        <item>2.048 msps</item>
+    </string-array>
+    <string-array name="supportedSampleratesValues">
+        <item>256000</item>
+        <item>1024000</item>
+        <item>2048000</item>
+    </string-array>
+    <string-array name="tuningStepNames">
+        <item>@string/common_disabled</item>
+        <item>100 Hz</item>
+        <item>500 Hz</item>
+        <item>1 KHz</item>
+        <item>2.5 KHz</item>
+        <item>5 KHz</item>
+        <item>6.25 KHz</item>
+        <item>7.5 KHz</item>
+        <item>8.33 KHz</item>
+        <item>9 KHz</item>
+        <item>10 KHz</item>
+        <item>12.5 KHz</item>
+        <item>15 KHz</item>
+        <item>20 KHz</item>
+        <item>25 KHz</item>
+        <item>30 KHz</item>
+        <item>50 KHz</item>
+        <item>100 KHz</item>
+        <item>150 KHz</item>
+        <item>200 KHz</item>
+        <item>250 KHz</item>
+        <item>300 KHz</item>
+        <item>350 KHz</item>
+        <item>500 KHz</item>
+        <item>1 MHz</item>
+    </string-array>
+    <string-array name="tuningStepValues">
+        <item>1</item>
+        <item>100</item>
+        <item>500</item>
+        <item>1000</item>
+        <item>2500</item>
+        <item>5000</item>
+        <item>6250</item>
+        <item>7500</item>
+        <item>8333</item>
+        <item>9000</item>
+        <item>10000</item>
+        <item>12500</item>
+        <item>15000</item>
+        <item>20000</item>
+        <item>25000</item>
+        <item>30000</item>
+        <item>50000</item>
+        <item>100000</item>
+        <item>150000</item>
+        <item>200000</item>
+        <item>250000</item>
+        <item>300000</item>
+        <item>350000</item>
+        <item>500000</item>
+        <item>1000000</item>
+    </string-array>
+</resources>

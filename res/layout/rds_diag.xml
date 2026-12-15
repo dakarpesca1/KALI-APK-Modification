@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:id="@id/scrollView1" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:padding="10.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <marto.tools.gui.QualityIndicator android:id="@id/rds_quality_indicator" android:background="@android:color/transparent" android:layout_width="fill_parent" android:layout_height="30.0dip" />
+        <marto.tools.gui.LabelValueLayout android:label="@string/rds_txt_QTY" android:id="@id/rds_text_QTY" android:background="@android:color/transparent" android:paddingTop="10.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+        <marto.tools.gui.LabelValueLayout android:label="@string/rds_txt_PI" android:id="@id/rds_text_pi" android:background="@android:color/transparent" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+        <marto.tools.gui.LabelValueLayout android:label="@string/rds_txt_PS" android:id="@id/rds_text_ps" android:background="@android:color/transparent" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+        <marto.tools.gui.LabelValueLayout android:label="@string/rds_txt_RT" android:id="@id/rds_text_rt" android:background="@android:color/transparent" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+        <marto.tools.gui.LabelValueLayout android:label="@string/rds_txt_PTY" android:id="@id/rds_text_pty" android:background="@android:color/transparent" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+        <marto.tools.gui.LabelValueLayout android:label="@string/rds_txt_Country" android:id="@id/rds_text_country" android:background="@android:color/transparent" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+        <marto.tools.gui.LabelValueLayout android:label="@string/rds_txt_CT" android:id="@id/rds_text_ct" android:background="@android:color/transparent" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+        <TextView android:textAppearance="?android:textAppearanceMedium" android:paddingTop="10.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/rds_af_label" />
+        <TextView android:id="@id/rds_afs" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/rds_af_no_afs" />
+        <marto.tools.gui.ConstellationDisplay android:id="@id/rds_constellation_display" android:background="@android:color/transparent" android:layout_width="fill_parent" android:layout_height="150.0dip" />
+        <TextView android:textAppearance="?android:textAppearanceMedium" android:paddingTop="10.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/rds_groups_label" />
+        <TextView android:id="@id/rds_active_groups" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/rds_active_groups_no_active" />
+    </LinearLayout>
+</ScrollView>

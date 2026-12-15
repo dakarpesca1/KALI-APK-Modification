@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/busher_black_pure" android:padding="8.0dip" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="4.0dip">
+        <ImageButton android:id="@id/btnHelpUartRecovery" android:background="@drawable/remote_button_circular" android:padding="5.0dip" android:layout_width="28.0dip" android:layout_height="28.0dip" android:src="@android:drawable/ic_menu_help" android:scaleType="fitCenter" android:layout_centerVertical="true" android:layout_alignParentStart="true" app:tint="@color/busher_yellow" />
+        <TextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="@color/busher_yellow" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="CONSOLA RECOVERY V8.0" android:layout_centerInParent="true" />
+    </RelativeLayout>
+    <LinearLayout android:orientation="vertical" android:background="@color/busher_black" android:padding="8.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dip">
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="12.0sp" android:textStyle="bold" android:textColor="@color/busher_yellow" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Dispositivo:" android:layout_marginEnd="8.0dip" />
+            <Spinner android:id="@id/spinnerPorts" android:background="@null" android:layout_width="0.0dip" android:layout_height="44.0dip" android:popupBackground="@color/busher_black" android:layout_weight="1.0" />
+            <Button android:id="@id/btnRefresh" android:layout_width="wrap_content" android:layout_height="44.0dip" android:text="@string/btn_refresh" android:layout_marginStart="4.0dip" style="@style/BusherButton" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="6.0dip">
+            <TextView android:textSize="12.0sp" android:textStyle="bold" android:textColor="@color/busher_yellow" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Baudios:" android:layout_marginEnd="8.0dip" />
+            <Spinner android:id="@id/spinnerBaudrates" android:background="@null" android:layout_width="110.0dip" android:layout_height="44.0dip" android:popupBackground="@color/busher_black" />
+            <Button android:id="@id/btnConnectUart" android:layout_width="0.0dip" android:layout_height="44.0dip" android:text="@string/btn_connect" android:layout_weight="1.0" android:layout_marginStart="4.0dip" style="@style/BusherButton" />
+            <Button android:id="@id/btnDisconnectUart" android:layout_width="0.0dip" android:layout_height="44.0dip" android:text="@string/btn_off" android:layout_weight="1.0" android:layout_marginStart="4.0dip" style="@style/BusherButton.Red" />
+        </LinearLayout>
+    </LinearLayout>
+    <HorizontalScrollView android:scrollbars="none" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dip">
+        <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <Button android:textSize="10.0sp" android:textColor="@color/text_white" android:id="@id/btnAT1" android:paddingLeft="12.0dip" android:paddingRight="12.0dip" android:layout_width="wrap_content" android:layout_height="36.0dip" android:layout_margin="2.0dip" android:text="ENTER" android:backgroundTint="#ff9c27b0" android:paddingHorizontal="12.0dip" style="@style/BusherButton" />
+            <Button android:textSize="10.0sp" android:textColor="@color/text_white" android:id="@id/btnAT2" android:paddingLeft="12.0dip" android:paddingRight="12.0dip" android:layout_width="wrap_content" android:layout_height="36.0dip" android:layout_margin="2.0dip" android:text="ESC" android:backgroundTint="#ff3f51b5" android:paddingHorizontal="12.0dip" style="@style/BusherButton" />
+            <Button android:textSize="10.0sp" android:textColor="@color/text_white" android:id="@id/btnAT3" android:paddingLeft="12.0dip" android:paddingRight="12.0dip" android:layout_width="wrap_content" android:layout_height="36.0dip" android:layout_margin="2.0dip" android:text="CTRL+C" android:backgroundTint="#ff009688" android:paddingHorizontal="12.0dip" style="@style/BusherButton" />
+            <Button android:textSize="10.0sp" android:textColor="@color/text_white" android:id="@id/btnAT4" android:paddingLeft="12.0dip" android:paddingRight="12.0dip" android:layout_width="wrap_content" android:layout_height="36.0dip" android:layout_margin="2.0dip" android:text="SPACE" android:backgroundTint="#ffff9800" android:paddingHorizontal="12.0dip" style="@style/BusherButton" />
+            <Button android:textSize="10.0sp" android:textColor="@color/text_white" android:id="@id/btnAT5" android:paddingLeft="12.0dip" android:paddingRight="12.0dip" android:layout_width="wrap_content" android:layout_height="36.0dip" android:layout_margin="2.0dip" android:text="TAB" android:backgroundTint="#ffe91e63" android:paddingHorizontal="12.0dip" style="@style/BusherButton" />
+            <Button android:textSize="10.0sp" android:textColor="@color/text_white" android:id="@id/btnAT6" android:paddingLeft="12.0dip" android:paddingRight="12.0dip" android:layout_width="wrap_content" android:layout_height="36.0dip" android:layout_margin="2.0dip" android:text="CTRL+Q+C" android:backgroundTint="#ff4caf50" android:paddingHorizontal="12.0dip" style="@style/BusherButton" />
+        </LinearLayout>
+    </HorizontalScrollView>
+    <TextView android:textSize="12.0sp" android:textStyle="bold" android:textColor="@color/busher_yellow" android:id="@id/tvRecoveryTitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:text="RECOVERY COMMANDS" />
+    <ScrollView android:background="@color/busher_black" android:padding="4.0dip" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_marginTop="4.0dip" android:layout_weight="5.0">
+        <com.google.android.material.chip.ChipGroup android:id="@id/layoutRecoveryV2" android:layout_width="fill_parent" android:layout_height="wrap_content" app:chipSpacing="4.0dip" app:itemSpacing="4.0dip" />
+    </ScrollView>
+    <LinearLayout android:orientation="vertical" android:id="@id/terminalContainer" android:background="@color/log_bg" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_marginTop="4.0dip" android:layout_weight="5.0">
+        <TextView android:textSize="10.0sp" android:textStyle="bold" android:textColor="@color/busher_yellow" android:gravity="center" android:padding="2.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="Terminal" />
+        <HorizontalScrollView android:background="@color/busher_black_pure" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <FrameLayout android:layout_width="wrap_content" android:layout_height="fill_parent">
+                <ImageView android:padding="20.0dip" android:layout_width="fill_parent" android:layout_height="fill_parent" android:src="@drawable/kali_hacker" android:scaleType="centerInside" android:alpha="0.1" />
+                <ScrollView android:id="@id/uartScroll" android:padding="8.0dip" android:layout_width="wrap_content" android:layout_height="fill_parent">
+                    <TextView android:textSize="9.0sp" android:textColor="@color/busher_yellow" android:id="@id/tvUartTerminal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:fontFamily="monospace" />
+                </ScrollView>
+            </FrameLayout>
+        </HorizontalScrollView>
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/layoutAutoMenu" android:background="@color/busher_black" android:padding="8.0dip" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dip">
+        <TextView android:textSize="11.0sp" android:textStyle="bold" android:textColor="@color/busher_yellow" android:id="@id/tvModeTitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="RECOVERY V8.0 - SISTEMA MANUAL" />
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dip">
+            <Spinner android:id="@id/spinnerChipsets" android:background="@null" android:layout_width="0.0dip" android:layout_height="44.0dip" android:popupBackground="@color/busher_black" android:layout_weight="1.0" />
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/containerManual" android:visibility="visible" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="2.0">
+                <EditText android:textSize="12.0sp" android:textColor="@color/white" android:textColorHint="#ff888888" android:id="@id/etManualCommand" android:background="@drawable/toast_background" android:paddingLeft="8.0dip" android:paddingRight="8.0dip" android:layout_width="0.0dip" android:layout_height="44.0dip" android:hint="Comando..." android:singleLine="true" android:layout_weight="1.0" android:inputType="textVisiblePassword|textNoSuggestions" android:imeOptions="actionSend" android:backgroundTint="#ff222222" android:paddingHorizontal="8.0dip" />
+                <Button android:id="@id/btnSendManual" android:layout_width="wrap_content" android:layout_height="44.0dip" android:text="@string/btn_send" android:layout_marginStart="4.0dip" style="@style/BusherButton" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/containerAuto" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <Button android:id="@id/btnStartRecovery" android:layout_width="wrap_content" android:layout_height="44.0dip" android:text="@string/btn_start" android:layout_marginStart="8.0dip" style="@style/BusherButton" />
+                <Button android:enabled="false" android:id="@id/btnStopRecovery" android:layout_width="wrap_content" android:layout_height="44.0dip" android:text="@string/btn_stop" android:layout_marginStart="4.0dip" style="@style/BusherButton.Red" />
+                <ProgressBar android:id="@id/progressAutoSystem" android:visibility="gone" android:layout_width="32.0dip" android:layout_height="32.0dip" android:layout_marginStart="8.0dip" android:indeterminateTint="@color/busher_yellow" style="?android:progressBarStyleSmall" />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+    <Button android:textSize="10.0sp" android:id="@id/btnToggleSystemMode" android:layout_width="fill_parent" android:layout_height="35.0dip" android:layout_marginTop="4.0dip" android:text="@string/btn_auto_system" style="@style/BusherButton" />
+    <Button android:id="@id/btnUartClear" android:layout_width="fill_parent" android:layout_height="32.0dip" android:layout_marginTop="4.0dip" android:text="@string/btn_clear_terminal" style="@style/BusherButton.Red" />
+</LinearLayout>

@@ -1,0 +1,36 @@
+{
+	"GOOGLE": {
+		"SDR_TOUCH_KEY": {
+			"GOOGLE": "marto.androsdr.key"
+		},
+		"RTL2832U_DRIVER": {
+			"GOOGLE": "marto.rtl_tcp_andro"
+		},
+		"SDR_TOUCH": {
+			"GOOGLE": "marto.androsdr2"
+		},
+		"AERIAL_TV": {
+			"GOOGLE": "info.martinmarinov.aerialtv"
+		},
+		"DVBT_DRIVER": {
+			"GOOGLE": "info.martinmarinov.dvbdriver"
+		}
+	},
+	"AMAZON": {
+		"SDR_TOUCH_KEY": {
+			"AMAZON": "marto.androsdr.key"
+		},
+		"RTL2832U_DRIVER": {
+			"AMAZON": "marto.rtl_tcp_andro"
+		},
+		"SDR_TOUCH": {
+			"AMAZON": "marto.androsdr2.a"
+		},
+		"AERIAL_TV": {
+			"AMAZON": "info.martinmarinov.aerialtv.a"
+		},
+		"DVBT_DRIVER": {
+			"AMAZON": "info.martinmarinov.dvbdriver"
+		}
+	}
+}

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:layout_gravity="right" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent" style="@style/ForeBackground"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:marto="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:layout_gravity="right" android:orientation="horizontal" android:id="@id/inventory" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <HorizontalScrollView android:gravity="bottom" android:background="@drawable/inventory" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <LinearLayout android:orientation="horizontal" android:id="@id/buttonplace" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <marto.tools.gui.SDRControlButton android:id="@id/onoffbutton" android:padding="0.0px" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textOn="" android:textOff="" android:contentDescription="@string/accessible_onoff_button" marto:foreground="@drawable/power_icon" marto:message="PLAYING" style="@style/button" />
+                <Button android:id="@id/modulation" android:layout_width="wrap_content" android:layout_height="wrap_content" android:contentDescription="@string/accessible_modulation_button" style="@style/button" />
+                <Button android:id="@id/advancedrds" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/btn_advancedrds" style="@style/button" />
+                <marto.tools.gui.SDRControlButton android:id="@id/fftbtn" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textOn="@string/spectrum_button" android:textOff="@string/spectrum_button" marto:message="FFT_ENABLED" style="@style/button" />
+                <marto.tools.gui.SDRControlButton android:layout_width="wrap_content" android:layout_height="wrap_content" android:textOn="@string/snr_button" android:textOff="@string/snr_button" marto:message="SQUELCH" style="@style/button" />
+                <Button android:id="@id/jumpfreq" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/jump_btn" style="@style/button" />
+                <ToggleButton android:id="@id/scan" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textOn="@string/scan_btn" android:textOff="@string/scan_btn" style="@style/button" />
+                <Button android:id="@id/offsetbtn" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/btn_offset" style="@style/button" />
+                <ToggleButton android:id="@id/recbtn" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textOn="@string/rec_button" android:textOff="@string/rec_button" style="@style/button" />
+                <Button android:id="@id/openbtn" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/open_btn" style="@style/button" />
+                <Button android:id="@id/gainsbtn" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/btn_gains" style="@style/button" />
+                <Button android:id="@id/prefsbutton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/btn_prefs" style="@style/button" />
+                <Button android:id="@id/helpbtn" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/about_btn" style="@style/button" />
+            </LinearLayout>
+        </HorizontalScrollView>
+        <Button android:gravity="center" android:id="@id/hide_menu" android:background="@android:color/transparent" android:layout_width="40.0sp" android:layout_height="fill_parent" android:text="@string/scroll_up_symbol" style="@style/button" />
+    </LinearLayout>
+    <Button android:gravity="center" android:id="@id/show_menu" android:background="@drawable/inventory" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="20.0sp" android:text="@string/scroll_down_symbol" style="@style/button" />
+    <RelativeLayout android:layout_gravity="right" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0">
+        <marto.tools.gui.SDRsnrDisplay android:id="@id/snrdisplay" android:visibility="gone" android:layout_width="60.0sp" android:layout_height="fill_parent" android:layout_alignParentRight="true" marto:backColor="@color/sdrtouch_background" marto:foreColor="@color/sdrtouch_foreground" marto:shadedColor="@color/sdrtouch_hard_shading" />
+        <marto.tools.gui.SDRAreaDisplay_Android android:id="@id/sdrareadisplay" android:focusableInTouchMode="true" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_toLeftOf="@id/snrdisplay" marto:backColor="@color/sdrtouch_background" marto:foreColor="@color/sdrtouch_foreground" marto:shadedColor="@color/sdrtouch_hard_shading" />
+    </RelativeLayout>
+    <Button android:gravity="center" android:id="@id/show_favs" android:background="@drawable/inventory" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="20.0sp" android:text="@string/scroll_up_symbol" style="@style/button" />
+    <LinearLayout android:layout_gravity="left" android:orientation="horizontal" android:id="@id/presets" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <Button android:id="@id/categorybtn" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/button" />
+        <HorizontalScrollView android:gravity="right" android:background="@drawable/inventory" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <LinearLayout android:orientation="horizontal" android:id="@id/presetsplace" android:layout_width="wrap_content" android:layout_height="fill_parent" />
+        </HorizontalScrollView>
+        <Button android:gravity="center" android:id="@id/hide_favs" android:background="@android:color/transparent" android:layout_width="40.0sp" android:layout_height="fill_parent" android:text="@string/scroll_down_symbol" style="@style/button" />
+    </LinearLayout>
+</LinearLayout>

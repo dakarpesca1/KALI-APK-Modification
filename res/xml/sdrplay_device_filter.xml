@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <usb-device product-id="0x00002500" vendor-id="0x00001DF7" />
+    <usb-device product-id="0x00003010" vendor-id="0x00001DF7" />
+    <usb-device product-id="0x00003000" vendor-id="0x00001DF7" />
+    <usb-device product-id="0x00003020" vendor-id="0x00001DF7" />
+</resources>
