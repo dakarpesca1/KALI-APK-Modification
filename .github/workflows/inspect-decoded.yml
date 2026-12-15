@@ -1,5 +1,5 @@
 
-name: Inspect KALI APK
+name: Build KALI Test APK
 
 on:
   workflow_dispatch:
@@ -7,20 +7,24 @@ on:
     branches:
       - main
     paths:
-      - "*.apk"
+      - "apktool.yml"
+      - "AndroidManifest.xml"
+      - "smali/**"
+      - "smali_classes*/**"
+      - "res/**"
+      - "assets/**"
+      - "lib/**"
 
 permissions:
   contents: read
 
 jobs:
-  inspect:
+  build:
     runs-on: ubuntu-latest
 
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
-        with:
-          lfs: false
 
       - name: Set up Java
         uses: actions/setup-java@v4
@@ -28,107 +32,67 @@ jobs:
           distribution: temurin
           java-version: "17"
 
-      - name: Install tools
-        run: |
-          sudo apt-get update
-          sudo apt-get install -y apktool unzip
+      - name: Install Android SDK
+        uses: android-actions/setup-android@v4
+        with:
+          packages: "platform-tools"
 
-      - name: Find APK
+      - name: Install build tools
         run: |
-          echo "Repository files:"
+          sdkmanager "build-tools;35.0.0"
+
+      - name: Install Apktool 3.0.3
+        run: |
+          sudo curl -fsSL \
+            https://raw.githubusercontent.com/iBotPeaches/Apktool/master/scripts/linux/apktool \
+            -o /usr/local/bin/apktool
+
+          sudo chmod +x /usr/local/bin/apktool
+
+          sudo curl -fL \
+            https://bitbucket.org/iBotPeaches/apktool/downloads/apktool_3.0.3.jar \
+            -o /usr/local/bin/apktool_3.0.3.jar
+
+          apktool --version
+
+      - name: Check decoded project
+        run: |
+          test -f apktool.yml
+          test -f AndroidManifest.xml
+          echo "Decoded project found."
           ls -lah
 
-          APK=$(find . -maxdepth 1 -type f -iname "*.apk" | head -n 1)
-
-          if [ -z "$APK" ]; then
-            echo "ERROR: No APK found!"
-            exit 1
-          fi
-
-          echo "Selected APK: $APK"
-          echo "APK_PATH=$APK" >> "$GITHUB_ENV"
-
-      - name: Inspect uploaded file
+      - name: Build APK
         run: |
-          echo "File information:"
-          file "$APK_PATH"
+          apktool b . -o "$RUNNER_TEMP/KALI-Test-unsigned.apk"
 
-          echo "File size:"
-          wc -c "$APK_PATH"
-
-          echo "First 200 bytes:"
-          head -c 200 "$APK_PATH"
-          echo ""
-
-      - name: Validate APK archive
+      - name: Generate test certificate
         run: |
-          echo "Checking ZIP integrity..."
-          unzip -t "$APK_PATH"
+          keytool -genkeypair \
+            -keystore "$RUNNER_TEMP/test-key.jks" \
+            -alias kali-test \
+            -keyalg RSA \
+            -keysize 2048 \
+            -validity 3650 \
+            -storepass testpassword \
+            -keypass testpassword \
+            -dname "CN=KALI Test"
 
-          echo "Calculating SHA256..."
-          sha256sum "$APK_PATH"
-
-      - name: Decode APK
+      - name: Sign APK
         run: |
-          apktool d -f "$APK_PATH" -o decoded
+          "$ANDROID_HOME/build-tools/35.0.0/apksigner" sign \
+            --ks "$RUNNER_TEMP/test-key.jks" \
+            --ks-key-alias kali-test \
+            --ks-pass pass:testpassword \
+            --key-pass pass:testpassword \
+            --out KALI-Test.apk \
+            "$RUNNER_TEMP/KALI-Test-unsigned.apk"
 
-      - name: Generate inspection report
-        run: |
-          REPORT="inspection-report.txt"
+          "$ANDROID_HOME/build-tools/35.0.0/apksigner" verify KALI-Test.apk
 
-          echo "========== ANDROID MANIFEST ==========" > "$REPORT"
-          cat decoded/AndroidManifest.xml >> "$REPORT"
-
-          echo "" >> "$REPORT"
-          echo "========== ACCESS RELATED FILES ==========" >> "$REPORT"
-          grep -RilE "access code|access denied|blocked access|enter code|password|pin" decoded/smali* 2>/dev/null | head -100 >> "$REPORT" || true
-
-          echo "" >> "$REPORT"
-          echo "========== RELATED TEXT IN SMALI ==========" >> "$REPORT"
-          grep -RinE "access code|access denied|blocked access|enter code|password|pin" decoded/smali* 2>/dev/null | head -200 >> "$REPORT" || true
-
-          echo "" >> "$REPORT"
-          echo "========== DECODED FILE STRUCTURE ==========" >> "$REPORT"
-          find decoded -maxdepth 3 -type f | head -200 >> "$REPORT"
-
-          echo "Report generated:"
-          ls -lh "$REPORT"
-
-      - name: Upload inspection report
+      - name: Upload test APK
         uses: actions/upload-artifact@v4
         with:
-          name: KALI-inspection-report
-          path: inspection-report.txt
-          retention-days: 7
-
-      - name: Inspect launch activities
-        run: |
-          REPORT="launch-activities.txt"
-
-          echo "========== SPLASH ACTIVITY ==========" > "$REPORT"
-          find decoded/smali* -name "SplashActivity.smali" -exec cat {} \; >> "$REPORT"
-
-          echo "" >> "$REPORT"
-          echo "========== MAIN ACTIVITY ==========" >> "$REPORT"
-          find decoded/smali* -name "MainActivity.smali" -exec cat {} \; >> "$REPORT"
-
-          echo "" >> "$REPORT"
-          echo "========== STARTUP AND ACCESS REFERENCES ==========" >> "$REPORT"
-          grep -RinE "SplashActivity|access code|access denied|license|licence|activation|authentication|login|password|blocked access" decoded/smali* 2>/dev/null | head -300 >> "$REPORT" || true
-
-          echo "Launch activity report generated:"
-          ls -lh "$REPORT"
-
-      - name: Upload launch activity report
-        uses: actions/upload-artifact@v4
-        with:
-          name: KALI-launch-activities
-          path: launch-activities.txt
-          retention-days: 7
-
-      - name: Upload decoded APK
-        uses: actions/upload-artifact@v4
-        with:
-          name: KALI-decoded-files
-          path: decoded/
+          name: KALI-Test-APK
+          path: KALI-Test.apk
           retention-days: 7
