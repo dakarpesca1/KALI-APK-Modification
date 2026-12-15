@@ -1,0 +1,59 @@
+
+name: Inspect KALI blocked screen
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  inspect:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Java
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+
+      - name: Install Apktool
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y apktool
+
+      - name: Decode original APK
+        run: |
+          APK=$(find . -maxdepth 1 -iname "*.apk" -type f | head -n 1)
+          test -n "$APK"
+          apktool d -f "$APK" -o decoded
+
+      - name: Inspect blocked screen calls
+        run: |
+          mkdir -p report
+          {
+            echo "=== BLOCKED SCREEN CLASS ==="
+            find decoded/smali* -name "z81.smali" -exec cat {} \;
+
+            echo "=== REFERENCES TO Z81 ==="
+            grep -Rni -B 35 -A 35 'Lz81;' decoded/smali* || true
+
+            echo "=== BLOCKED ACCESS TEXT ==="
+            grep -Rni -B 5 -A 5 \
+              'ACCESO BLOQUEADO\|LICENCIA HA SIDO CANCELADA' \
+              decoded/res decoded/smali* || true
+
+            echo "=== SPLASH ACTIVITY ==="
+            find decoded/smali* -name "SplashActivity.smali" \
+              -exec cat {} \;
+          } > report/blocked-screen-report.txt
+
+      - name: Upload inspection report
+        uses: actions/upload-artifact@v4
+        with:
+          name: KALI-blocked-screen-report
+          path: report/blocked-screen-report.txt
