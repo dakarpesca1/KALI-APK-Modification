@@ -1,5 +1,5 @@
 
-name: Inspect KALI blocked screen
+name: Inspect KALI Blocked Screen
 
 on:
   workflow_dispatch:
@@ -26,30 +26,66 @@ jobs:
           sudo apt-get update
           sudo apt-get install -y apktool
 
-      - name: Decode original APK
+      - name: Find original APK
+        id: apk
         run: |
-          APK=$(find . -maxdepth 1 -iname "*.apk" -type f | head -n 1)
-          test -n "$APK"
-          apktool d -f "$APK" -o decoded
+          APK=$(find . -maxdepth 2 -type f -iname "*.apk" | head -n 1)
+          if [ -z "$APK" ]; then
+            echo "ERROR: Original APK not found."
+            exit 1
+          fi
+          echo "path=$APK" >> "$GITHUB_OUTPUT"
+          echo "Found: $APK"
 
-      - name: Inspect blocked screen calls
+      - name: Decode APK
+        run: |
+          apktool d -f "${{ steps.apk.outputs.path }}" -o decoded
+
+      - name: Create inspection report
         run: |
           mkdir -p report
+
           {
+            echo "======================================"
+            echo "KALI BLOCKED SCREEN INSPECTION"
+            echo "======================================"
+
+            echo
             echo "=== BLOCKED SCREEN CLASS ==="
-            find decoded/smali* -name "z81.smali" -exec cat {} \;
+            find decoded -name "z81.smali" -exec cat {} \;
 
-            echo "=== REFERENCES TO Z81 ==="
-            grep -Rni -B 35 -A 35 'Lz81;' decoded/smali* || true
+            echo
+            echo "=== ALL REFERENCES TO Z81 ==="
+            grep -Rni -B 40 -A 40 \
+              'Lz81;-><init>' decoded/smali* || true
 
+            echo
+            echo "=== ALL REFERENCES TO BLOCKED DIALOG ==="
+            grep -Rni -B 15 -A 15 \
+              'Lz81;' decoded/smali* || true
+
+            echo
             echo "=== BLOCKED ACCESS TEXT ==="
-            grep -Rni -B 5 -A 5 \
-              'ACCESO BLOQUEADO\|LICENCIA HA SIDO CANCELADA' \
+            grep -Rni -B 10 -A 10 \
+              'ACCESO BLOQUEADO\|ACCESO DENEGADO\|LICENCIA HA SIDO CANCELADA' \
               decoded/res decoded/smali* || true
 
+            echo
             echo "=== SPLASH ACTIVITY ==="
-            find decoded/smali* -name "SplashActivity.smali" \
+            find decoded -name "SplashActivity.smali" \
               -exec cat {} \;
+
+            echo
+            echo "=== MAIN ACTIVITY REFERENCES ==="
+            grep -Rni -B 15 -A 15 \
+              'Lcom/amigo/kalitv/MainActivity;' \
+              decoded/smali*/com/amigo/kalitv \
+              2>/dev/null | head -n 1500 || true
+
+            echo
+            echo "=== ANDROID MANIFEST ==="
+            cat decoded/AndroidManifest.xml
+
           } > report/blocked-screen-report.txt
 
       - name: Upload inspection report
@@ -57,3 +93,4 @@ jobs:
         with:
           name: KALI-blocked-screen-report
           path: report/blocked-screen-report.txt
+          retention-days: 7
