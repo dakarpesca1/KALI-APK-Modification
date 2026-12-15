@@ -1,3 +1,4 @@
+
 name: KALI Test APK Build
 
 on:
@@ -17,7 +18,7 @@ jobs:
       - name: Install dependencies
         run: |
           sudo apt-get update
-          sudo apt-get install -y apktool p7zip-full
+          sudo apt-get install -y p7zip-full curl
 
       - name: Install Java
         uses: actions/setup-java@v4
@@ -33,6 +34,20 @@ jobs:
       - name: Install Android build tools
         run: |
           sdkmanager "build-tools;35.0.0"
+
+      - name: Install current Apktool
+        run: |
+          sudo curl -fsSL \
+            https://raw.githubusercontent.com/iBotPeaches/Apktool/master/scripts/linux/apktool \
+            -o /usr/local/bin/apktool
+
+          sudo chmod +x /usr/local/bin/apktool
+
+          sudo curl -fL \
+            https://bitbucket.org/iBotPeaches/Apktool/downloads/apktool_3.0.3.jar \
+            -o /usr/local/bin/apktool_3.0.3.jar
+
+          apktool --version
 
       - name: Extract decoded project
         run: |
