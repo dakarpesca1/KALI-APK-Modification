@@ -1,0 +1,90 @@
+name: KALI Test APK Build
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y apktool p7zip-full
+
+      - name: Install Java
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Install Android SDK
+        uses: android-actions/setup-android@v3
+
+      - name: Install Android build tools
+        run: |
+          sdkmanager "build-tools;35.0.0"
+
+      - name: Extract decoded project
+        run: |
+          mkdir -p "$RUNNER_TEMP/decoded"
+          7z x "KALI-decoded-files.7z" -o"$RUNNER_TEMP/decoded" -y
+
+      - name: Locate APKTool project
+        id: locate
+        run: |
+          PROJECT=$(find "$RUNNER_TEMP/decoded" -type f -name apktool.yml -print -quit | xargs -r dirname)
+
+          if [ -z "$PROJECT" ]; then
+            echo "ERROR: apktool.yml not found in the extracted archive"
+            exit 1
+          fi
+
+          echo "project=$PROJECT" >> "$GITHUB_OUTPUT"
+          echo "Found project: $PROJECT"
+
+      - name: Rebuild APK
+        run: |
+          apktool b "${{ steps.locate.outputs.project }}" \
+            -o "$RUNNER_TEMP/KALI-test-unsigned.apk"
+
+      - name: Generate temporary test certificate
+        run: |
+          keytool -genkeypair \
+            -keystore "$RUNNER_TEMP/test-key.jks" \
+            -alias kali-test \
+            -keyalg RSA \
+            -keysize 2048 \
+            -validity 3650 \
+            -storepass testpassword \
+            -keypass testpassword \
+            -dname "CN=KALI Test"
+
+      - name: Sign APK
+        run: |
+          "$ANDROID_HOME/build-tools/35.0.0/apksigner" sign \
+            --ks "$RUNNER_TEMP/test-key.jks" \
+            --ks-key-alias kali-test \
+            --ks-pass pass:testpassword \
+            --key-pass pass:testpassword \
+            --out "$RUNNER_TEMP/KALI-test-signed.apk" \
+            "$RUNNER_TEMP/KALI-test-unsigned.apk"
+
+      - name: Verify signature
+        run: |
+          "$ANDROID_HOME/build-tools/35.0.0/apksigner" verify \
+            --verbose "$RUNNER_TEMP/KALI-test-signed.apk"
+
+      - name: Upload test APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: KALI-Test-APK
+          path: ${{ runner.temp }}/KALI-test-signed.apk
+          retention-days: 7
