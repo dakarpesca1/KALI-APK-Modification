@@ -1,5 +1,5 @@
 
-name: KALI Test APK Build
+name: KALI Yellow APK Build
 
 on:
   workflow_dispatch:
@@ -15,11 +15,6 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Install dependencies
-        run: |
-          sudo apt-get update
-          sudo apt-get install -y p7zip-full curl
-
       - name: Install Java
         uses: actions/setup-java@v4
         with:
@@ -32,51 +27,31 @@ jobs:
           packages: 'platform-tools'
 
       - name: Install Android build tools
-        run: |
-          sdkmanager "build-tools;35.0.0"
+        run: sdkmanager "build-tools;35.0.0"
 
-      - name: Install current Apktool
+      - name: Install Apktool
         run: |
           sudo curl -fsSL \
             https://raw.githubusercontent.com/iBotPeaches/Apktool/master/scripts/linux/apktool \
             -o /usr/local/bin/apktool
-
           sudo chmod +x /usr/local/bin/apktool
-
           sudo curl -fL \
             https://bitbucket.org/iBotPeaches/apktool/downloads/apktool_3.0.3.jar \
             -o /usr/local/bin/apktool_3.0.3.jar
-
           apktool --version
 
-      - name: Extract decoded project
+      - name: Check decoded project
         run: |
-          mkdir -p "$RUNNER_TEMP/decoded"
-          7z x "KALI-decoded-files.7z" -o"$RUNNER_TEMP/decoded" -y
-
-      - name: Locate APKTool project
-        id: locate
-        run: |
-          PROJECT=$(find "$RUNNER_TEMP/decoded" -type f -name apktool.yml -print -quit | xargs -r dirname)
-
-          if [ -z "$PROJECT" ]; then
-            echo "ERROR: apktool.yml not found in the extracted archive"
-            exit 1
-          fi
-
-          echo "project=$PROJECT" >> "$GITHUB_OUTPUT"
-          echo "Found project: $PROJECT"
-
-      - name: Display apktool.yml
-        run: |
-          echo "===== APKTOOL.YML CONTENTS ====="
-          cat "${{ steps.locate.outputs.project }}/apktool.yml"
-          echo "===== END OF FILE ====="
+          test -f apktool.yml
+          test -f AndroidManifest.xml
+          test -f res/drawable-nodpi/kali_splash.png
+          test -f res/drawable/kali_splash_background.xml
+          echo "KALI project and splash image verified."
 
       - name: Rebuild APK
         run: |
-          apktool b "${{ steps.locate.outputs.project }}" \
-            -o "$RUNNER_TEMP/KALI-test-unsigned.apk"
+          apktool b . \
+            -o "$RUNNER_TEMP/KALI-YELLOW-unsigned.apk"
 
       - name: Generate temporary test certificate
         run: |
@@ -97,17 +72,17 @@ jobs:
             --ks-key-alias kali-test \
             --ks-pass pass:testpassword \
             --key-pass pass:testpassword \
-            --out "$RUNNER_TEMP/KALI-test-signed.apk" \
-            "$RUNNER_TEMP/KALI-test-unsigned.apk"
+            --out "$RUNNER_TEMP/KALI-YELLOW.apk" \
+            "$RUNNER_TEMP/KALI-YELLOW-unsigned.apk"
 
       - name: Verify signature
         run: |
           "$ANDROID_HOME/build-tools/35.0.0/apksigner" verify \
-            --verbose "$RUNNER_TEMP/KALI-test-signed.apk"
+            --verbose "$RUNNER_TEMP/KALI-YELLOW.apk"
 
-      - name: Upload test APK
+      - name: Upload KALI-YELLOW APK
         uses: actions/upload-artifact@v4
         with:
-          name: KALI-Test-APK
-          path: ${{ runner.temp }}/KALI-test-signed.apk
+          name: KALI-YELLOW-APK
+          path: ${{ runner.temp }}/KALI-YELLOW.apk
           retention-days: 7
