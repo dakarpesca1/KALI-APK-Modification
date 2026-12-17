@@ -651,7 +651,7 @@
     move-result-object v3
 
     .line 310
-    const-wide v20, 0xff003b00L
+    const-wide v20, 0xffffc107L
 
     .line 311
     .line 312
