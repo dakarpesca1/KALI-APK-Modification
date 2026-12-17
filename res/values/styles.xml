@@ -1652,7 +1652,7 @@
         <item name="windowNoTitle">true</item>
     </style>
     <style name="Theme.KaliTV" parent="@style/Theme.MaterialComponents.DayNight.NoActionBar">
-        <item name="android:windowBackground">@color/busher_black_pure</item>
+        <item name="android:windowBackground">@drawable/kali_splash_background</item>
         <item name="android:fontFamily">monospace</item>
         <item name="android:statusBarColor">@color/busher_black_pure</item>
         <item name="colorOnPrimary">@color/busher_black_pure</item>
